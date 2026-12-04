@@ -5870,13 +5870,6 @@
     },
     {
       "type": "research",
-      "slug": "delegation-limit-change-coverage",
-      "title": "Delegation limit change coverage",
-      "path": "content/research/delegation-limit-change-coverage.mdx",
-      "featuredImage": "/blog/images/delegation-limit-change-coverage.webp"
-    },
-    {
-      "type": "research",
       "slug": "delegation-matrix-update-coverage",
       "title": "Delegation matrix update coverage",
       "path": "content/research/delegation-matrix-update-coverage.mdx",
