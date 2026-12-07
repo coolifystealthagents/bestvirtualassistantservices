@@ -1,9 +1,4 @@
-import { hireVirtualAssistantPhilippinesPost } from './research/hire-virtual-assistant-philippines-data';
-import { philippinesVirtualAssistantDataEntryQualityControlPost } from './research/philippines-virtual-assistant-data-entry-quality-control-data';
-import { virtualAssistantPhilippinesCustomerInboxSupportPost } from './research/virtual-assistant-philippines-customer-inbox-support-data';
-import { virtualAssistantPhilippinesExecutiveCalendarManagementPost } from './research/virtual-assistant-philippines-executive-calendar-management-data';
-import { virtualAssistantPhilippinesTravelPlanningAssistancePost } from './research/virtual-assistant-philippines-travel-planning-assistance-data';
-import { virtualAssistantPhilippinesCrmAdministrationPost } from './research/virtual-assistant-philippines-crm-administration-data';
+
 import { researchBatch20260729Posts } from './research/research-batch-2026-07-29-data';
 
 export type FleetService = {
@@ -435,13 +430,7 @@ export const fleetServices: readonly FleetService[] = [
 ];
 
 export const researchPosts: readonly ResearchPost[] = [
-  ...researchBatch20260729Posts,
-  hireVirtualAssistantPhilippinesPost,
-  philippinesVirtualAssistantDataEntryQualityControlPost,
-  virtualAssistantPhilippinesCustomerInboxSupportPost,
-  virtualAssistantPhilippinesExecutiveCalendarManagementPost,
-  virtualAssistantPhilippinesTravelPlanningAssistancePost,
-  virtualAssistantPhilippinesCrmAdministrationPost
+  ...researchBatch20260729Posts
 ];
 
 export const postsPerPage = 20;
