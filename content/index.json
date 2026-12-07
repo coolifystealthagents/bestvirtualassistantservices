@@ -11,66 +11,10 @@
     },
     {
       "type": "blog",
-      "slug": "virtual-assistant-knowledge-base-maintenance",
-      "title": "Virtual Assistant Knowledge Base Maintenance",
-      "path": "content/blog/virtual-assistant-knowledge-base-maintenance.mdx",
-      "featuredImage": "/blog/images/virtual-assistant-knowledge-base-maintenance.webp"
-    },
-    {
-      "type": "blog",
-      "slug": "virtual-assistant-meeting-notes-workflow",
-      "title": "Virtual Assistant Meeting Notes Workflow",
-      "path": "content/blog/virtual-assistant-meeting-notes-workflow.mdx",
-      "featuredImage": "/blog/images/virtual-assistant-meeting-notes-workflow.webp"
-    },
-    {
-      "type": "blog",
-      "slug": "virtual-assistant-content-approval-workflow",
-      "title": "Virtual Assistant Content Approval Workflow",
-      "path": "content/blog/virtual-assistant-content-approval-workflow.mdx",
-      "featuredImage": "/blog/images/virtual-assistant-content-approval-workflow.webp"
-    },
-    {
-      "type": "blog",
-      "slug": "virtual-assistant-customer-support-escalation",
-      "title": "Virtual Assistant Customer Support Escalation Guide",
-      "path": "content/blog/virtual-assistant-customer-support-escalation.mdx",
-      "featuredImage": "/blog/images/virtual-assistant-customer-support-escalation.webp"
-    },
-    {
-      "type": "blog",
       "slug": "virtual-assistant-research-assistant-workflow",
       "title": "Virtual Assistant Research Assistant Workflow",
       "path": "content/blog/virtual-assistant-research-assistant-workflow.mdx",
       "featuredImage": "/blog/images/virtual-assistant-research-assistant-workflow.webp"
-    },
-    {
-      "type": "research",
-      "slug": "virtual-assistant-content-approval-workflow",
-      "title": "Virtual Assistant Content Approval Workflow: A Research Brief",
-      "path": "content/research/virtual-assistant-content-approval-workflow.mdx",
-      "featuredImage": "/blog/images/virtual-assistant-content-approval-workflow.webp"
-    },
-    {
-      "type": "research",
-      "slug": "virtual-assistant-customer-support-escalation",
-      "title": "Customer Support Escalation Research for Virtual Assistants",
-      "path": "content/research/virtual-assistant-customer-support-escalation.mdx",
-      "featuredImage": "/blog/images/virtual-assistant-customer-support-escalation.webp"
-    },
-    {
-      "type": "research",
-      "slug": "virtual-assistant-knowledge-base-maintenance",
-      "title": "Knowledge Base Maintenance by Virtual Assistants: A Research Brief",
-      "path": "content/research/virtual-assistant-knowledge-base-maintenance.mdx",
-      "featuredImage": "/blog/images/virtual-assistant-knowledge-base-maintenance.webp"
-    },
-    {
-      "type": "research",
-      "slug": "virtual-assistant-meeting-notes-workflow",
-      "title": "Virtual Assistant Meeting Notes Workflow: A Research Brief",
-      "path": "content/research/virtual-assistant-meeting-notes-workflow.mdx",
-      "featuredImage": "/blog/images/virtual-assistant-meeting-notes-workflow.webp"
     }
   ]
 }
