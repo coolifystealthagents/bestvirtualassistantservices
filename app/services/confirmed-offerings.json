@@ -1,0 +1,366 @@
+{
+  "virtual-assistant-lead-generation": {
+    "title": "Lead Generation Virtual Assistant: Qualified Lead Lists and Outreach Templates",
+    "group": "sales",
+    "workflow": [
+      "Lead List Building (sourcing, qualification criteria, data fields included)",
+      "Outreach Templates and Sequences (drafting, personalization approach, approval process)",
+      "Data Quality and Reporting (verification steps, CRM handoff, results tracking)"
+    ],
+    "example": "A metal fabrication business appears in one directory as a manufacturer and elsewhere as an equipment dealer. Keep it in review until the current site confirms the service category.",
+    "deliverable": "A sourced prospect list with fit criteria, exclusion reasons and an approved first-touch template.",
+    "owner": "The growth lead approves audience rules, messaging and sending. Your team reviews consent and suppression records before outreach.",
+    "photo": "/confirmed-services/virtual-assistant-lead-generation.jpg",
+    "alt": "Finishing the last open item before leaving"
+  },
+  "appointment-setter-virtual-assistant": {
+    "title": "Virtual Appointment Setter Assistant: Scheduling and Booking Support",
+    "group": "sales",
+    "workflow": [
+      "What an Appointment Setter VA Handles",
+      "Scheduling Tools and Calendar Coordination",
+      "How to Brief and Onboard a VA"
+    ],
+    "example": "A buyer asks for Tuesday but has the wrong regional calendar link. Confirm the timezone and account owner before sending a replacement invitation.",
+    "deliverable": "A booking checklist, approved script and calendar log with owner and follow-up.",
+    "owner": "The growth lead approves audience rules, messaging and sending. Your team reviews consent and suppression records before outreach.",
+    "photo": "/confirmed-services/appointment-setter-virtual-assistant.jpg",
+    "alt": "An anonymous workstation between appointments"
+  },
+  "cold-calling-virtual-assistant": {
+    "title": "Cold Calling Virtual Assistant: Lead Qualification and Appointment Booking",
+    "group": "sales",
+    "workflow": [
+      "Cold Calling Campaign Scope",
+      "Lead Qualification and Prospect Data Tracking",
+      "Appointment Scheduling Handoff to Sales"
+    ],
+    "example": "A switchboard directs the caller to a departed procurement manager. Close that contact record and queue the account for verification under your call policy.",
+    "deliverable": "An approved call script, disposition register and meeting handoff for qualified calls.",
+    "owner": "The growth lead approves audience rules, messaging and sending. Your team reviews consent and suppression records before outreach.",
+    "photo": "/confirmed-services/cold-calling-virtual-assistant.jpg",
+    "alt": "Preparing an item for handoff"
+  },
+  "social-media-management-virtual-assistant": {
+    "title": "Social Media Management Virtual Assistant",
+    "group": "sales",
+    "workflow": [
+      "Role shapes: Social Media Manager, Content Marketing Coordinator",
+      "Content Calendar Management: scheduling posts and campaigns",
+      "Social Media Monitoring: brand mentions, competitor activity, reporting"
+    ],
+    "example": "A scheduled product mention references a feature delayed by engineering. Flag the caption before publishing and offer substitute post slots for review.",
+    "deliverable": "A content calendar, approval queue and channel performance summary.",
+    "owner": "The growth lead approves audience rules, messaging and sending. Your team reviews consent and suppression records before outreach.",
+    "photo": "/confirmed-services/social-media-management-virtual-assistant.jpg",
+    "alt": "The person responsible taking a call"
+  },
+  "email-marketing-virtual-assistant": {
+    "title": "Email Marketing Coordinator Virtual Assistant",
+    "group": "sales",
+    "workflow": [
+      "Virtual Assistant For Digital Marketing use case",
+      "Email Marketing Coordinator role shape",
+      "How Cherry Assistant helps: executing targeted email campaigns"
+    ],
+    "example": "A product update segment includes customers who unsubscribed after the last export. Compare it with the current suppression list before staging the campaign.",
+    "deliverable": "A send calendar, preflight checklist and campaign activity summary with source links.",
+    "owner": "The growth lead approves audience rules, messaging and sending. Your team reviews consent and suppression records before outreach.",
+    "photo": "/confirmed-services/email-marketing-virtual-assistant.jpg",
+    "alt": "One person reviewing a routine correction"
+  },
+  "virtual-assistant-database-management": {
+    "title": "Database Management Virtual Assistant: Keep Your Business Records Accurate and Current",
+    "group": "admin",
+    "workflow": [
+      "What a Database Management VA Handles (data entry, record updates, deduplication, list cleanup, information gathering)",
+      "How Work Is Scoped and Quality-Checked (access setup, naming and field conventions, update cadence, error review, confidentiality)",
+      "Choosing the Right Support Role (database administration vs. CRM administration vs. general admin support, and when each fits)"
+    ],
+    "example": "Two contacts have identical names but different companies and record histories. Flag them for review and preserve IDs before any merge.",
+    "deliverable": "A reviewed change file, duplicate exception log and repeatable record-update procedure.",
+    "owner": "The functional lead approves edits, access, deadlines and any decision affecting a client. Licensed decisions stay with your authorized professional.",
+    "photo": "/confirmed-services/virtual-assistant-database-management.jpg",
+    "alt": "A detail of the actual tools in use"
+  },
+  "virtual-assistant-research-services": {
+    "title": "Virtual Research Assistant Services: Market Research and Competitor Analysis Support",
+    "group": "admin",
+    "workflow": [
+      "Research Scope and Deliverables (market research reports, competitor analysis, customer interview support)",
+      "Sourcing and Verification Process (how sources are chosen, cited and checked)",
+      "Delivery Format and Turnaround (report structure, review rounds, handoff)"
+    ],
+    "example": "Two competitors list different terms for trial use on separate pages. Capture both URLs, dates and the unresolved discrepancy for the decision owner.",
+    "deliverable": "A short sourced comparison and an optional interview scheduling and notes brief.",
+    "owner": "The functional lead approves edits, access, deadlines and any decision affecting a client. Licensed decisions stay with your authorized professional.",
+    "photo": "/confirmed-services/virtual-assistant-research-services.jpg",
+    "alt": "Someone retrieving an item from its normal storage"
+  },
+  "ecommerce-catalog-management-virtual-assistant": {
+    "title": "Product Catalog & Inventory Management Support",
+    "group": "merch",
+    "workflow": [
+      "Product listing setup and collections",
+      "Discount and inventory updates",
+      "Order fulfillment handoff process"
+    ],
+    "example": "A supplier export gives a finish name that conflicts with the current SKU. Keep that variant in review and attach source evidence before publishing.",
+    "deliverable": "A listing-upload register and a stock or field exception report by SKU.",
+    "owner": "The store owner approves prices, inventory adjustments, refunds and carrier commitments. The assistant hands over the source records and waits for approval on exceptions.",
+    "photo": "/confirmed-services/ecommerce-catalog-management-virtual-assistant.jpg",
+    "alt": "A check before sending something out"
+  },
+  "ecommerce-returns-and-refunds-processing": {
+    "title": "Returns & Refunds Management",
+    "group": "merch",
+    "workflow": [
+      "Return authorization review",
+      "Return policy verification and label issuance",
+      "Restocking detail logging"
+    ],
+    "example": "A return reaches the warehouse after its expected window with the wrong accessory. Record the condition and route approval before posting a refund.",
+    "deliverable": "A returns register with policy checks, inspection status and restocking or refund handoff.",
+    "owner": "The store owner approves prices, inventory adjustments, refunds and carrier commitments. The assistant hands over the source records and waits for approval on exceptions.",
+    "photo": "/confirmed-services/ecommerce-returns-and-refunds-processing.jpg",
+    "alt": "Checking a discrepancy against a second source"
+  },
+  "virtual-assistant-product-research": {
+    "title": "Research Virtual Assistant Support: Product Comparisons and Supplier Lists",
+    "group": "merch",
+    "workflow": [
+      "What Research Support Covers (assessing viability of new products or opportunities, gathering market and supplier information)",
+      "Deliverables You Receive (product feature comparison sheets, supplier shortlists, summary notes)",
+      "How to Brief and Verify the Research (research question, criteria, source citations, review checkpoints)"
+    ],
+    "example": "Two supplier listings use the same model name but different connector types. Capture specification links and identify the sample still needed.",
+    "deliverable": "A dated comparison by feature and supplier with source links and open verification items.",
+    "owner": "The store owner approves prices, inventory adjustments, refunds and carrier commitments. The assistant hands over the source records and waits for approval on exceptions.",
+    "photo": "/confirmed-services/virtual-assistant-product-research.jpg",
+    "alt": "Looking up a reference before making a decision"
+  },
+  "customer-onboarding-support": {
+    "title": "Client Onboarding Virtual Assistant",
+    "group": "care",
+    "workflow": [
+      "Welcome Email and Pack Preparation",
+      "Onboarding Process Execution",
+      "Delivery and Post-Order Communication"
+    ],
+    "example": "A new customer completes the welcome steps but is missing workspace access. Route the request to the named administrator and keep the launch checklist current.",
+    "deliverable": "A welcome message set and onboarding checklist with access owners and open items.",
+    "owner": "The customer support lead owns policy exceptions, escalations and the final response where a credit or account change is requested.",
+    "photo": "/confirmed-services/customer-onboarding-support.jpg",
+    "alt": "Preparing the next day’s materials"
+  },
+  "customer-support-voicemail-and-call-handling": {
+    "title": "Voicemail and Call Routing Support",
+    "group": "care",
+    "workflow": [
+      "Voicemail check and reply routine",
+      "Call triage and priority routing",
+      "Handoff and notification process"
+    ],
+    "example": "An unhappy caller leaves only an order reference. Keep the reason and promised callback time visible without exposing account details in an email.",
+    "deliverable": "A call triage guide, callback templates and an escalation report with case references.",
+    "owner": "The customer support lead owns policy exceptions, escalations and the final response where a credit or account change is requested.",
+    "photo": "/confirmed-services/customer-support-voicemail-and-call-handling.jpg",
+    "alt": "A brief question between two colleagues"
+  },
+  "financial-advisor-virtual-assistant": {
+    "title": "Administrative virtual assistant for financial advisers",
+    "group": "admin",
+    "workflow": [
+      "Advisor admin tasks a VA can handle (scheduling, client correspondence, CRM updates)",
+      "Compliance and data-handling questions to ask before hiring",
+      "How a VA fits into an existing advisory practice workflow"
+    ],
+    "example": "A review meeting moves and the current account statement is still missing. Update the CRM and ask the adviser to confirm the documents to request.",
+    "deliverable": "A meeting preparation checklist and weekly administrative CRM handoff.",
+    "owner": "The functional lead approves edits, access, deadlines and any decision affecting a client. Licensed decisions stay with your authorized professional.",
+    "photo": "/confirmed-services/financial-advisor-virtual-assistant.jpg",
+    "alt": "A field note or paper worklist being updated"
+  },
+  "virtual-assistant-seo-support": {
+    "title": "SEO Virtual Assistant Support: Keyword Research, On-Page Optimization and Reporting",
+    "group": "sales",
+    "workflow": [
+      "What an SEO Virtual Assistant Handles (keyword research, content optimization support, page-level updates)",
+      "Deliverables You Receive (optimized website pages, keyword reports, change logs)",
+      "How to Scope and Review the Work (task list, access requirements, reporting cadence)"
+    ],
+    "example": "Two site pages compete for the same search task. Document what each URL serves and queue proposed edits for the site owner's decision.",
+    "deliverable": "A keyword and URL worksheet with proposed page edits and an implementation record.",
+    "owner": "The growth lead approves audience rules, messaging and sending. Your team reviews consent and suppression records before outreach.",
+    "photo": "/confirmed-services/virtual-assistant-seo-support.jpg",
+    "alt": "Sorting completed and outstanding work"
+  },
+  "virtual-executive-assistant-for-founders": {
+    "title": "Virtual Executive Assistant for Founders: Weekly Operating Rhythm, Meeting Prep Briefs and Follow-Up Tracking",
+    "group": "admin",
+    "workflow": [
+      "Founder Weekly Operating-Rhythm Document",
+      "Meeting Prep Briefs and Agenda Support",
+      "Action-Item and Follow-Up Tracking"
+    ],
+    "example": "A product review conflicts with a protected hiring block. Prepare the trade-off and move the invitation only after the founder chooses.",
+    "deliverable": "A weekly operating rhythm, meeting prep brief and founder decision list.",
+    "owner": "The functional lead approves edits, access, deadlines and any decision affecting a client. Licensed decisions stay with your authorized professional.",
+    "photo": "/confirmed-services/virtual-executive-assistant-for-founders.jpg",
+    "alt": "A quiet moment immediately after the task"
+  },
+  "travel-agency-administrative-assistant": {
+    "title": "Travel Business Administration Support",
+    "group": "admin",
+    "workflow": [
+      "Travel business administration tasks",
+      "Scope and terms agreed before starting",
+      "Ongoing work reviews and check-ins"
+    ],
+    "example": "A supplier sends a revised confirmation that conflicts with the itinerary. Preserve both versions and route traveler messaging to the agent for approval.",
+    "deliverable": "A trip administration checklist and review register for supplier changes and open items.",
+    "owner": "The functional lead approves edits, access, deadlines and any decision affecting a client. Licensed decisions stay with your authorized professional.",
+    "photo": "/confirmed-services/travel-agency-administrative-assistant.jpg",
+    "alt": "A colleague explaining one small detail"
+  },
+  "hubspot-operations-virtual-assistant": {
+    "title": "HubSpot Operations Support",
+    "group": "sales",
+    "workflow": [
+      "HubSpot ownership and administration",
+      "Workflow automation setup",
+      "Client reporting and analytics"
+    ],
+    "example": "Closed deal totals differ because one pipeline uses a custom stage. Document the definition before requesting a change to the shared dashboard.",
+    "deliverable": "A HubSpot workflow map, exception list and source-linked dashboard notes.",
+    "owner": "The growth lead approves audience rules, messaging and sending. Your team reviews consent and suppression records before outreach.",
+    "photo": "/confirmed-services/hubspot-operations-virtual-assistant.jpg",
+    "alt": "Receiving the first work item of a shift"
+  },
+  "outsourced-live-chat-support": {
+    "title": "Outsourced Live Chat Support Service",
+    "group": "care",
+    "workflow": [
+      "Benefits of live chat for customers",
+      "Handling incoming messages to your instructions",
+      "Prompt professional enquiry response"
+    ],
+    "example": "A shopper asks whether an opened item qualifies for a return. Confirm the product category and route any policy exception with the transcript.",
+    "deliverable": "Reusable chat responses, an escalation matrix and a redacted QA review.",
+    "owner": "The customer support lead owns policy exceptions, escalations and the final response where a credit or account change is requested.",
+    "photo": "/confirmed-services/outsourced-live-chat-support.jpg",
+    "alt": "A practical bottleneck being resolved"
+  },
+  "wismo-order-tracking-support": {
+    "title": "Order & Shipping Tracking (WISMO) Support",
+    "group": "care",
+    "workflow": [
+      "Order status updates",
+      "3PL provider coordination",
+      "Lost package claim resolution"
+    ],
+    "example": "A parcel is marked delivered at an address the shopper cannot confirm. Collect the approved evidence and route a carrier case without promising a refund.",
+    "deliverable": "An order status ticket register and linked carrier claim tracker.",
+    "owner": "The customer support lead owns policy exceptions, escalations and the final response where a credit or account change is requested.",
+    "photo": "/confirmed-services/wismo-order-tracking-support.jpg",
+    "alt": "An informal walk-through in the working space"
+  },
+  "ecommerce-reporting-dashboards": {
+    "title": "Ecommerce Dashboards & Compliance Reporting",
+    "group": "merch",
+    "workflow": [
+      "Dashboard metrics included",
+      "Reporting cadence",
+      "Compliance tracking approach"
+    ],
+    "example": "Two order reports give different cancellation totals because of timezone and refund dates. Agree the definitions before changing the dashboard.",
+    "deliverable": "An ecommerce dashboard with data sources, metric definitions and an exception summary.",
+    "owner": "The store owner approves prices, inventory adjustments, refunds and carrier commitments. The assistant hands over the source records and waits for approval on exceptions.",
+    "photo": "/confirmed-services/ecommerce-reporting-dashboards.jpg",
+    "alt": "Following up on one missing piece"
+  },
+  "payments-and-shipping-admin": {
+    "title": "Payment, Documentation and Shipment Support",
+    "group": "merch",
+    "workflow": [
+      "Payment Arrangement",
+      "Order Documentation Generation",
+      "Shipment, Tracking and Credit Control"
+    ],
+    "example": "An approved order shows an address mismatch after a label was printed. Pause the shipping step and send both records to the store owner.",
+    "deliverable": "An order document pack, shipment log and unresolved payment or address exceptions.",
+    "owner": "The store owner approves prices, inventory adjustments, refunds and carrier commitments. The assistant hands over the source records and waits for approval on exceptions.",
+    "photo": "/photos/research.webp",
+    "alt": "Work materials and a team preparing an administrative handoff"
+  },
+  "contact-list-management-service": {
+    "title": "Contact List & Email Archive Management",
+    "group": "admin",
+    "workflow": [
+      "Contact list organization and cleanup",
+      "Archive structure and folder taxonomy",
+      "Access to current and past communications"
+    ],
+    "example": "An account owner asks for one mailing view even though several departments share a company record. Preserve the source IDs and build a filtered list.",
+    "deliverable": "A governed contact list with segment rules, source mapping and duplicate review.",
+    "owner": "The functional lead approves edits, access, deadlines and any decision affecting a client. Licensed decisions stay with your authorized professional.",
+    "photo": "/photos/blog.webp",
+    "alt": "Work materials and a team preparing an administrative handoff"
+  },
+  "sales-admin-data-entry-and-research": {
+    "title": "Sales Administrative Data Entry and Prospect Research",
+    "group": "sales",
+    "workflow": [
+      "Data entry support",
+      "Prospect and contact research",
+      "Tedious admin task offloading"
+    ],
+    "example": "An inbound lead uses an old subsidiary name. Verify the parent company, preserve its source and hand the CRM note to the account owner.",
+    "deliverable": "A sales research brief or CRM update file with dated source links and checks.",
+    "owner": "The growth lead approves audience rules, messaging and sending. Your team reviews consent and suppression records before outreach.",
+    "photo": "/photos/services.webp",
+    "alt": "Work materials and a team preparing an administrative handoff"
+  },
+  "sales-outreach-email-support": {
+    "title": "Sales Outreach and Email Campaign Support",
+    "group": "sales",
+    "workflow": [
+      "Email campaign management",
+      "Prospect follow-up cadence",
+      "Tracking touchpoints and reminders"
+    ],
+    "example": "A reply requests a referral to a new department. Pause the sequence, preserve the reply and hand the new contact to the sales owner.",
+    "deliverable": "An outreach calendar, reusable follow-up drafts and a reply routing log.",
+    "owner": "The growth lead approves audience rules, messaging and sending. Your team reviews consent and suppression records before outreach.",
+    "photo": "/photos/hero.webp",
+    "alt": "Work materials and a team preparing an administrative handoff"
+  },
+  "property-management-administrative-virtual-assistant": {
+    "title": "Property Management Administrative Virtual Assistant: Tenant Communication, Maintenance Tracking and Lease Renewals",
+    "group": "admin",
+    "workflow": [
+      "Tenant-Communication Log Support",
+      "Maintenance-Request Tracker Management",
+      "Lease-Renewal Follow-Up Coordination"
+    ],
+    "example": "A tenant reports water near an electrical outlet. Follow the property manager's urgent routing instructions and timestamp the handoff.",
+    "deliverable": "A tenant communication register, maintenance request tracker and renewal reminder schedule.",
+    "owner": "The functional lead approves edits, access, deadlines and any decision affecting a client. Licensed decisions stay with your authorized professional.",
+    "photo": "/confirmed-services/property-management-administrative-virtual-assistant.jpg",
+    "alt": "An office professional standing near a brick wall"
+  },
+  "order-processing-assistant": {
+    "title": "Order and Enquiry Processing Support",
+    "group": "merch",
+    "workflow": [
+      "Order Entry and Enquiry Processing",
+      "CRM Access and Updates",
+      "Order Status Communication"
+    ],
+    "example": "A wholesale order's pack size differs from the product setup. Record the conflict and obtain the authorized quantity before keying the order.",
+    "deliverable": "An order processing checklist with system updates, change history and owner exceptions.",
+    "owner": "The store owner approves prices, inventory adjustments, refunds and carrier commitments. The assistant hands over the source records and waits for approval on exceptions.",
+    "photo": "/confirmed-services/order-processing-assistant.jpg",
+    "alt": "A person reviewing printed order paperwork and figures at a desk"
+  }
+}

@@ -1,3 +1,4 @@
+import { confirmedOfferings, ConfirmedOffering } from '../confirmed-offerings';
 import { editorial } from '../editorial';
 import '../directory-jumps.css';
 import type { Metadata } from 'next';
@@ -16,11 +17,13 @@ const base = `https://${site.domain.toLowerCase()}`;
 type ServicePageProps = { params: Promise<{ slug: string }> };
 
 export function generateStaticParams() {
-  return fleetServices.map((service) => ({ slug: service.slug }));
+  return [...fleetServices.map((service) => ({ slug: service.slug })), ...Object.keys(confirmedOfferings).map((slug) => ({ slug }))];
 }
 
 export async function generateMetadata({ params }: ServicePageProps): Promise<Metadata> {
   const { slug } = await params;
+  const offering = confirmedOfferings[slug];
+  if (offering) return { title: offering.title, description: offering.deliverable, alternates: { canonical: `/services/${slug}` }, openGraph: { images: [{ url: offering.photo, alt: offering.alt }] } };
   const service = fleetServices.find((item) => item.slug === slug);
   if (!service) return { title: 'Service not found' };
 
@@ -43,6 +46,8 @@ function DetailList({ title, items }: { title: string; items: readonly string[] 
 
 export default async function ServicePage({ params }: ServicePageProps) {
   const { slug } = await params;
+  const offering = confirmedOfferings[slug];
+  if (offering) return <><Header/><main id="main-content" tabIndex={-1}><ConfirmedOffering offering={offering} /></main><Footer/></>;
   const service = fleetServices.find((item) => item.slug === slug);
   if (!service) notFound();
   const handoff = editorial[slug];

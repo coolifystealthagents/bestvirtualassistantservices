@@ -1,3 +1,4 @@
+import { ConfirmedDirectory } from './confirmed-offerings';
 import './directory-jumps.css';
 import {Header,Footer,CTA} from '../components';
 import {fleetServices} from '../fleet-data';
@@ -40,4 +41,5 @@ export default function Services(){return <><Header/><main id="main-content" tab
     </nav>
     {categories.map(([id,title,slugs]) => <section className="bva-category" id={id} key={id} aria-labelledby={`${id}-title`}>
       <h3 id={`${id}-title`}>{title}</h3>
-      <div className="bva-directory-grid">{fleetServices.filter(({slug}) => slugs.some((item) => item === slug)).map(s=><a className="bva-service-card" href={`/services/${s.slug}`} key={s.slug}><div className="bva-thumb"><img src={s.heroImage} alt={s.heroAlt} width="900" height="600" loading="lazy"/></div><div><h4>{s.name}</h4><p>{s.desc}</p><b>Explore this service ↗</b></div></a>)}</div></section>)}</section><CTA/></main><Footer/></>}
+      <div className="bva-directory-grid">{fleetServices.filter(({slug}) => slugs.some((item) => item === slug)).map(s=><a className="bva-service-card" href={`/services/${s.slug}`} key={s.slug}><div className="bva-thumb"><img src={s.heroImage} alt={s.heroAlt} width="900" height="600" loading="lazy"/></div><div><h4>{s.name}</h4><p>{s.desc}</p><b>Explore this service ↗</b></div></a>)}</div></section>)}</section><ConfirmedDirectory />
+    <CTA/></main><Footer/></>}

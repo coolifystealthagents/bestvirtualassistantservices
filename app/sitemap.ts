@@ -1,3 +1,4 @@
+import { confirmedOfferings } from './services/confirmed-offerings';
 import { editorial } from './services/editorial';
 import type { MetadataRoute } from 'next';
 import { alternatives } from './alternatives/data';
@@ -25,6 +26,7 @@ const staticPaths = [
 export default function sitemap(): MetadataRoute.Sitemap {
   const blogPageCount = Math.max(1, Math.ceil(allBlogPosts.length / postsPerPage));
   const paths = new Set<string>([
+    ...Object.keys(confirmedOfferings).map((slug) => `/services/${slug}`),
     ...staticPaths,
     ...fleetServices.map((service) => `/services/${service.slug}`),
     ...allBlogPosts.map((post) => `/blog/${post.slug}`),
