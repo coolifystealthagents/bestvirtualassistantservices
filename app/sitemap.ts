@@ -1,3 +1,4 @@
+import { editorial } from './services/editorial';
 import type { MetadataRoute } from 'next';
 import { alternatives } from './alternatives/data';
 import { allBlogPosts, allResearchPosts } from './content-library';
@@ -33,5 +34,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...guides.map((guide) => `/non-competitor-alternatives/${guide.slug}`),
   ]);
 
-  return [...paths].map((path) => ({ url: `${site.url}${path}` }));
+  return [...paths].map((path) => ({ url: `${site.url}${path}`, lastModified: path === '/services' || editorial[path.replace('/services/', '')] ? new Date('2026-12-10') : undefined }));
 }

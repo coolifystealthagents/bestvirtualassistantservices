@@ -1,3 +1,5 @@
+import { editorial } from '../editorial';
+import '../directory-jumps.css';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import { TestimonialsRail } from '../../booking-components';
@@ -23,7 +25,7 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
   if (!service) return { title: 'Service not found' };
 
   return {
-    title: service.metaTitle,
+    title: editorial[slug]?.[0] ?? service.metaTitle,
     description: service.desc,
     alternates: { canonical: `/services/${service.slug}` },
     openGraph: {
@@ -43,6 +45,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
   const { slug } = await params;
   const service = fleetServices.find((item) => item.slug === slug);
   if (!service) notFound();
+  const handoff = editorial[slug];
 
   const url = `${base}/services/${service.slug}`;
   const related = service.relatedServices
@@ -88,9 +91,9 @@ export default async function ServicePage({ params }: ServicePageProps) {
           <div className="container">
             <Link className="sv-back" href="/services">← All services</Link>
             <p className="eyebrow">Your next right hand</p>
-            <h1>{service.name}</h1>
+            <h1>{handoff?.[0] ?? service.name}</h1>
             <p className="sv-intro">{service.desc}</p>
-            <div className="sv-actions"><Link className="btn primary" href="/contact-us">Find my support ↗</Link><a className="btn ghost" href="#what-you-can-delegate">Explore the service</a></div>
+            <div className="sv-actions"><Link className="btn primary" href="/contact-us">Find my support ↗</Link><a className="btn ghost" href="#what-you-can-delegate">Explore the service</a>{handoff && <a className="sv-text-link" href="#owner-handoff">Owner handoff</a>}</div>
           </div>
           <figure className="sv-hero-image"><Image src={service.heroImage} alt={service.heroAlt} width={1800} height={1000} priority sizes="100vw"/><figcaption>{service.deliverables.join(' · ')}</figcaption></figure>
         </header>
@@ -125,7 +128,10 @@ export default async function ServicePage({ params }: ServicePageProps) {
           <details className="sv-detail sv-context"><summary>More about this service<span aria-hidden="true">+</span></summary><div>{service.body.map(paragraph=><p key={paragraph}>{paragraph}</p>)}</div></details>
         </div></section>
 
-        <section className="sv-faq sv-section"><div className="container sv-details-grid"><h2>A few things<br/>worth asking.</h2><div>{service.faq.map(item=><details className="sv-detail" key={item.q}><summary>{item.q}<span aria-hidden="true">+</span></summary><p>{item.a}</p></details>)}</div></div></section>
+        {handoff && <section className="container sv-owner-handoff" id="owner-handoff">
+          <h2>{handoff[1]}</h2><p>{handoff[2]}</p><Link className="sv-text-link" href="/contact-us">Discuss the handoff</Link>
+        </section>}
+        <section className={handoff ? "sv-faq sv-section sv-mapped-faq" : "sv-faq sv-section"}><div className="container sv-details-grid"><h2>A few things<br/>worth asking.</h2><div>{service.faq.map(item=><details className="sv-detail" key={item.q}><summary>{item.q}<span aria-hidden="true">+</span></summary><p>{item.a}</p></details>)}</div></div></section>
 
         <section className="container sv-section"><div className="sv-section-heading"><h2>A little more support.</h2><Link className="sv-text-link" href="/services">Explore every service ↗</Link></div><div className="sv-related">{related.map(item=><Link key={item.slug} href={`/services/${item.slug}`}><div><Image src={item.heroImage} alt={item.heroAlt} width={900} height={540} sizes="(max-width:700px) 100vw, 50vw"/></div><h3>{item.name}<span aria-hidden="true">↗</span></h3><p>{item.desc}</p></Link>)}</div></section>
         <CTA />
