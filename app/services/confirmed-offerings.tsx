@@ -12,6 +12,10 @@ type Offering = {
   owner: string;
   photo: string;
   alt: string;
+  editorial?: {
+    sections: { heading: string; paragraphs: string[] }[];
+    questions: { question: string; answer: string }[];
+  };
 };
 
 export const confirmedOfferings: Record<string, Offering> = data;
@@ -65,9 +69,21 @@ export function ConfirmedOffering({ offering }: { offering: Offering }) {
     <section id="offering-scope" className="confirmed-band">
       <h2>Work within the agreed scope</h2>
       <ol>{offering.workflow.map((step) => <li key={step}>{step}</li>)}</ol>
+      {offering.editorial?.sections.slice(0, 2).map((section) => (
+        <div key={section.heading}>
+          <h3>{section.heading}</h3>
+          {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+        </div>
+      ))}
     </section>
     <section id="offering-example" className="confirmed-band confirmed-example">
       <h2>How a real exception reaches the right owner</h2><p>{offering.example}</p>
+      {offering.editorial?.sections.slice(2).map((section) => (
+        <div key={section.heading}>
+          <h3>{section.heading}</h3>
+          {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+        </div>
+      ))}
     </section>
     <section id="offering-handoff" className="confirmed-band">
       <h2>The handoff your team can review</h2><p>{offering.deliverable}</p><h3>Who owns the decision</h3><p>{offering.owner}</p>
@@ -76,6 +92,9 @@ export function ConfirmedOffering({ offering }: { offering: Offering }) {
       <h2>Questions before starting</h2>
       <details><summary>What should be included in the first example?</summary><p>{offering.deliverable} Use fictional or redacted records when scoping the work.</p></details>
       <details><summary>Where do exceptions go?</summary><p>{offering.owner}</p></details>
+      {offering.editorial?.questions.map(({ question, answer }) => (
+        <details key={question}><summary>{question}</summary><p>{answer}</p></details>
+      ))}
     </section>
     <footer className="confirmed-band confirmed-close">
       <h2>Plan the first handoff</h2><p>Bring a representative task, its approved source and the name of the reviewer.</p><Link className="confirmed-action" href="/contact-us">Schedule a consultation</Link>

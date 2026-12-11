@@ -235,7 +235,42 @@
     "deliverable": "A HubSpot workflow map, exception list and source-linked dashboard notes.",
     "owner": "The growth lead approves audience rules, messaging and sending. Your team reviews consent and suppression records before outreach.",
     "photo": "/confirmed-services/hubspot-operations-virtual-assistant.jpg",
-    "alt": "Receiving the first work item of a shift"
+    "alt": "Receiving the first work item of a shift",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define a manageable HubSpot operations queue",
+          "paragraphs": [
+            "Start with a recurring assignment such as reviewing inbound records, cleaning specific properties, or maintaining a dashboard. Identify who owns the HubSpot account and which objects the assistant will touch. Agree which fields are authoritative, where to find their original source, and what to do with records that have an ambiguous owner or duplicate company.",
+            "Separate routine updates from changes that can affect automation or reporting. Updating a missing company name is different from changing a lifecycle stage that triggers a notification. The administrator defines permitted fields, required approvals, and the test path for a proposed workflow change."
+          ]
+        },
+        {
+          "heading": "Keep routine work and automation changes traceable",
+          "paragraphs": [
+            "Give the assistant an approved work queue with record identifiers and priority. Record material edits by property, reason, source, and date. Route duplicate records, property conflicts, and unexpected enrollment to the administrator, with enough context to decide whether to merge records or change the rule.",
+            "For an approved automation, document the trigger, exclusions, intended action, and expected owner. Test representative records, including a repeat event and a record missing a required field. Prepare a deployment note and validation results for the administrator rather than judging readiness from a single successful run."
+          ]
+        },
+        {
+          "heading": "Example of a dashboard count that changed overnight",
+          "paragraphs": [
+            "The sales dashboard shows a jump in qualified leads after a list import. The assistant compares a sample of imported records with the lifecycle change history and finds that a shared property changed. The handoff shows affected records, the import log, and the baseline definition so the CRM owner can decide whether the report, workflow, or data needs correction.",
+            "A weekly review can include completed updates, exceptions by reason, workflow cases awaiting a decision, and the exact source period used for dashboard figures. Keep the meaning of the metric and its reporting filters alongside the result."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant edit a workflow?",
+          "answer": "The role can prepare and test an approved change. Your administrator controls permissions, production activation, and changes that affect other systems or contacts."
+        },
+        {
+          "question": "How do you review duplicate companies?",
+          "answer": "Compare source identifiers, company relationships, email domains, owners, and open deals. Keep ambiguous records separate until the administrator authorizes the merge and the field-retention rules."
+        }
+      ]
+    }
   },
   "outsourced-live-chat-support": {
     "title": "Outsourced Live Chat Support Service",
@@ -333,7 +368,42 @@
     "deliverable": "An outreach calendar, reusable follow-up drafts and a reply routing log.",
     "owner": "The growth lead approves audience rules, messaging and sending. Your team reviews consent and suppression records before outreach.",
     "photo": "/photos/hero.webp",
-    "alt": "Work materials and a team preparing an administrative handoff"
+    "alt": "Work materials and a team preparing an administrative handoff",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the sequence and its stopping rules",
+          "paragraphs": [
+            "Set the approved prospect list, sending cadence, message variants, and owner for replies before outreach starts. Record the source of each list and the client’s requirements for contact eligibility. A contact already working with an account executive or asking to stop needs a different status from a new prospect assigned to a sequence.",
+            "The assistant can maintain lists, prepare drafts from approved templates, record touchpoints, and flag replies. Your sales lead approves the audience, offers, and wording. Set who can send, how commitments are recorded, and which replies move immediately to the account owner."
+          ]
+        },
+        {
+          "heading": "Keep the email queue and CRM in sync",
+          "paragraphs": [
+            "Check each prospect against recent outreach, existing opportunities, ownership, and exclusions. Record which message and date apply, the next permitted follow-up, and whether the person replied, bounced, declined, or asked for another channel. Keep an explicit pause status for sensitive replies or unclear contact ownership.",
+            "Before a follow-up goes out, check for a reply, a new opportunity, or a changed contact preference. Report outcomes by the actual disposition so a sent message, meaningful reply, and accepted sales handoff remain separate. Give the sales owner evidence for any response that needs their decision."
+          ]
+        },
+        {
+          "heading": "Example of a prospect with two account owners",
+          "paragraphs": [
+            "A contact is included on an event list and a prospect list. The CRM also shows that another representative is working the account. The assistant links both sources, pauses the sequence, and asks the named lead owner to decide whether outreach should continue. The updated record shows who made the decision, the active campaign, and any channel preference.",
+            "The handoff can include a contact queue, last touch, next action, message version, reply snippet when authorized, and owner. Review exclusions regularly with the campaign lead, especially after imports or changes to assignment logic."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can follow-up change after someone replies?",
+          "answer": "Yes. Pause the planned sequence under the agreed rules, record what the contact asked for, and route replies that require a sales decision to the designated owner."
+        },
+        {
+          "question": "What is useful to measure?",
+          "answer": "Distinguish records released, delivered messages, meaningful replies, suppressed contacts, and accepted handoffs. Keep definitions and source dates consistent so the team can compare batches."
+        }
+      ]
+    }
   },
   "property-management-administrative-virtual-assistant": {
     "title": "Property Management Administrative Virtual Assistant: Tenant Communication, Maintenance Tracking and Lease Renewals",
