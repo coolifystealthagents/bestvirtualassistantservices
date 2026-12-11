@@ -1,0 +1,217 @@
+[
+  {
+    "name": "Scheduling & follow-up",
+    "items": [
+      {
+        "path": "/services/executive-calendar-management",
+        "title": "Executive Calendar Management",
+        "image": "/photos/calendar.webp"
+      },
+      {
+        "path": "/services/appointment-setter-virtual-assistant",
+        "title": "Virtual Appointment Setter",
+        "image": "/confirmed-services/appointment-setter-virtual-assistant.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/cold-calling-virtual-assistant",
+        "title": "Cold Calling Virtual Assistant",
+        "image": "/confirmed-services/cold-calling-virtual-assistant.jpg"
+      },
+      {
+        "path": "/services/crm-administration",
+        "title": "CRM administration support",
+        "image": "/photos/crm.webp"
+      },
+      {
+        "path": "/services/virtual-assistant-database-management",
+        "title": "Database Management Virtual Assistant",
+        "image": "/confirmed-services/virtual-assistant-database-management.jpg"
+      },
+      {
+        "path": "/services/hubspot-operations-virtual-assistant",
+        "title": "HubSpot Operations Support",
+        "image": "/confirmed-services/hubspot-operations-virtual-assistant.jpg"
+      },
+      {
+        "path": "/services/legal-administrative-assistance",
+        "title": "Legal Administrative Assistance",
+        "image": "/photos/legal.webp"
+      },
+      {
+        "path": "/services/order-processing-assistant",
+        "title": "Order and Enquiry Processing Support",
+        "image": "/confirmed-services/order-processing-assistant.jpg"
+      },
+      {
+        "path": "/services/outsourced-live-chat-support",
+        "title": "Outsourced Live Chat Support Service",
+        "image": "/confirmed-services/outsourced-live-chat-support.jpg"
+      },
+      {
+        "path": "/services/podcast-production-coordination",
+        "title": "Podcast Production Coordination",
+        "image": "/photos/podcast.webp"
+      },
+      {
+        "path": "/services/virtual-assistant-product-research",
+        "title": "Product and Supplier Research Support",
+        "image": "/confirmed-services/virtual-assistant-product-research.jpg"
+      },
+      {
+        "path": "/services/ecommerce-catalog-management-virtual-assistant",
+        "title": "Product Catalog & Inventory Management Support",
+        "image": "/confirmed-services/ecommerce-catalog-management-virtual-assistant.jpg"
+      },
+      {
+        "path": "/services/property-management-administrative-virtual-assistant",
+        "title": "Property Management Virtual Assistant",
+        "image": "/confirmed-services/property-management-administrative-virtual-assistant.jpg"
+      },
+      {
+        "path": "/services/real-estate-transaction-support",
+        "title": "Real estate transaction coordination",
+        "image": "/photos/real-estate.webp"
+      },
+      {
+        "path": "/services/virtual-assistant-seo-support",
+        "title": "SEO Virtual Assistant Support",
+        "image": "/confirmed-services/virtual-assistant-seo-support.jpg"
+      },
+      {
+        "path": "/services/travel-agency-administrative-assistant",
+        "title": "Travel Business Administration Support",
+        "image": "/confirmed-services/travel-agency-administrative-assistant.jpg"
+      },
+      {
+        "path": "/services/travel-planning-assistance",
+        "title": "Travel Planning Assistance",
+        "image": "/photos/travel.webp"
+      },
+      {
+        "path": "/services/virtual-executive-assistant-for-founders",
+        "title": "Virtual Executive Assistant for Founders",
+        "image": "/confirmed-services/virtual-executive-assistant-for-founders.jpg"
+      },
+      {
+        "path": "/services/virtual-assistant-research-services",
+        "title": "Virtual Research Assistant Services",
+        "image": "/confirmed-services/virtual-assistant-research-services.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/customer-onboarding-support",
+        "title": "Client Onboarding Virtual Assistant",
+        "image": "/confirmed-services/customer-onboarding-support.jpg"
+      },
+      {
+        "path": "/services/contact-list-management-service",
+        "title": "Contact List & Email Archive Management",
+        "image": "/photos/blog.webp"
+      },
+      {
+        "path": "/services/customer-inbox-support",
+        "title": "Customer inbox support",
+        "image": "/photos/support.webp"
+      },
+      {
+        "path": "/services/email-marketing-virtual-assistant",
+        "title": "Email Marketing Coordinator Virtual Assistant",
+        "image": "/confirmed-services/email-marketing-virtual-assistant.jpg"
+      },
+      {
+        "path": "/services/inbox-and-correspondence-support",
+        "title": "Founder inbox and correspondence",
+        "image": "/photos/inbox.webp"
+      },
+      {
+        "path": "/services/sales-outreach-email-support",
+        "title": "Sales Outreach and Email Campaign Support",
+        "image": "/photos/hero.webp"
+      },
+      {
+        "path": "/services/customer-support-voicemail-and-call-handling",
+        "title": "Voicemail and Call Routing Support",
+        "image": "/confirmed-services/customer-support-voicemail-and-call-handling.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Systems & delivery",
+    "items": [
+      {
+        "path": "/services/ecommerce-operations-assistance",
+        "title": "Ecommerce operations assistance",
+        "image": "/photos/ecommerce.webp"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/ecommerce-reporting-dashboards",
+        "title": "Ecommerce Dashboards & Compliance Reporting",
+        "image": "/confirmed-services/ecommerce-reporting-dashboards.jpg"
+      },
+      {
+        "path": "/services/wismo-order-tracking-support",
+        "title": "Order & Shipping Tracking (WISMO) Support",
+        "image": "/confirmed-services/wismo-order-tracking-support.jpg"
+      },
+      {
+        "path": "/services/sales-admin-data-entry-and-research",
+        "title": "Sales Administrative Data Entry and Prospect Research",
+        "image": "/photos/services.webp"
+      }
+    ]
+  },
+  {
+    "name": "Finance & billing",
+    "items": [
+      {
+        "path": "/services/financial-advisor-virtual-assistant",
+        "title": "Administrative virtual assistant for financial advisers",
+        "image": "/confirmed-services/financial-advisor-virtual-assistant.jpg"
+      },
+      {
+        "path": "/services/payments-and-shipping-admin",
+        "title": "Payment, Documentation and Shipment Support",
+        "image": "/photos/research.webp"
+      },
+      {
+        "path": "/services/ecommerce-returns-and-refunds-processing",
+        "title": "Returns & Refunds Management",
+        "image": "/confirmed-services/ecommerce-returns-and-refunds-processing.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Sales & marketing",
+    "items": [
+      {
+        "path": "/services/virtual-assistant-lead-generation",
+        "title": "Lead Generation Virtual Assistant",
+        "image": "/confirmed-services/virtual-assistant-lead-generation.jpg"
+      },
+      {
+        "path": "/services/sales-pipeline-support",
+        "title": "Sales pipeline support",
+        "image": "/photos/sales.webp"
+      },
+      {
+        "path": "/services/social-media-management-virtual-assistant",
+        "title": "Social Media Management Virtual Assistant",
+        "image": "/confirmed-services/social-media-management-virtual-assistant.jpg"
+      }
+    ]
+  }
+]
