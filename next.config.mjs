@@ -23,7 +23,7 @@ const contentSecurityPolicy = (allowScheduler) => [
   "object-src 'none'",
   "form-action 'self'",
   "frame-ancestors 'none'",
-  `frame-src ${allowScheduler ? "'self' https://go.oncehub.com" : "'none'"}`,
+  `frame-src https://www.youtube-nocookie.com ${allowScheduler ? "'self' https://go.oncehub.com" : ""}`,
   "script-src https://databull.stealthagents.us 'self' 'unsafe-inline' https://acrtracking.stealthagents.us https://static.cloudflareinsights.com",
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: blob: https://images.unsplash.com",
