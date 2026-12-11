@@ -42,7 +42,8 @@
           "question": "Can the assistant work inside our existing tools?",
           "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
         }
-      ]
+      ],
+      "heading": "Lead Generation Virtual Assistant"
     }
   },
   "appointment-setter-virtual-assistant": {
@@ -88,7 +89,8 @@
           "question": "Can the assistant work inside our existing tools?",
           "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
         }
-      ]
+      ],
+      "heading": "Virtual Appointment Setter"
     }
   },
   "cold-calling-virtual-assistant": {
@@ -134,7 +136,8 @@
           "question": "Can the assistant work inside our existing tools?",
           "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
         }
-      ]
+      ],
+      "heading": "Cold Calling Virtual Assistant"
     }
   },
   "social-media-management-virtual-assistant": {
@@ -272,7 +275,8 @@
           "question": "Can the assistant work inside our existing tools?",
           "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
         }
-      ]
+      ],
+      "heading": "Database Management Virtual Assistant"
     }
   },
   "virtual-assistant-research-services": {
@@ -318,7 +322,8 @@
           "question": "Can the assistant work inside our existing tools?",
           "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
         }
-      ]
+      ],
+      "heading": "Virtual Research Assistant Services"
     }
   },
   "ecommerce-catalog-management-virtual-assistant": {
@@ -456,7 +461,8 @@
           "question": "Can the assistant work inside our existing tools?",
           "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
         }
-      ]
+      ],
+      "heading": "Product and Supplier Research Support"
     }
   },
   "customer-onboarding-support": {
@@ -640,7 +646,8 @@
           "question": "Can the assistant work inside our existing tools?",
           "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
         }
-      ]
+      ],
+      "heading": "SEO Virtual Assistant Support"
     }
   },
   "virtual-executive-assistant-for-founders": {
@@ -686,7 +693,8 @@
           "question": "Can the assistant work inside our existing tools?",
           "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
         }
-      ]
+      ],
+      "heading": "Virtual Executive Assistant for Founders"
     }
   },
   "travel-agency-administrative-assistant": {
@@ -1152,7 +1160,8 @@
           "question": "Can the assistant work inside our existing tools?",
           "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
         }
-      ]
+      ],
+      "heading": "Property Management Virtual Assistant"
     }
   },
   "order-processing-assistant": {

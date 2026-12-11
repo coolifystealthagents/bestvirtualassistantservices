@@ -13,6 +13,7 @@ type Offering = {
   photo: string;
   alt: string;
   editorial?: {
+    heading?: string;
     sections: { heading: string; paragraphs: string[] }[];
     questions: { question: string; answer: string }[];
   };
@@ -60,7 +61,7 @@ export function ConfirmedOffering({ offering }: { offering: Offering }) {
     <header className="confirmed-hero">
       <div>
         <Link href="/services#additional-services">All services</Link>
-        <h1>{offering.title}</h1><p>{offering.deliverable}</p>
+        <h1>{offering.editorial?.heading ?? offering.title}</h1><p>{offering.deliverable}</p>
         <Link className="confirmed-action" href="/contact-us">Discuss this workflow</Link>
       </div>
       <figure><Image src={offering.photo} alt={offering.alt} fill priority sizes="(max-width: 800px) 90vw, 46vw" /></figure>
