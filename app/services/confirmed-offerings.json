@@ -11,7 +11,39 @@
     "deliverable": "A sourced prospect list with fit criteria, exclusion reasons and an approved first-touch template.",
     "owner": "The growth lead approves audience rules, messaging and sending. Your team reviews consent and suppression records before outreach.",
     "photo": "/confirmed-services/virtual-assistant-lead-generation.jpg",
-    "alt": "Finishing the last open item before leaving"
+    "alt": "Finishing the last open item before leaving",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Define target industries, territory, exclusions, accepted sources and the buyer roles the list needs to cover. Capture the evidence for fit with each contact.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Record where information was confirmed and which outreach or routing rules apply. Draft communications and proposed lists can move to review with sources intact while the campaign owner checks audience and send eligibility."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Return a deduplicated lead list with company, role, source, last verification date and send eligibility. The growth lead owns audience and outreach approvals.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "A prospect appears qualified until its website shows it is a distributor. Mark it for review and keep the reason alongside the candidate rather than guessing the business model.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   },
   "appointment-setter-virtual-assistant": {
     "title": "Virtual Appointment Setter Assistant: Scheduling and Booking Support",
@@ -25,7 +57,39 @@
     "deliverable": "A booking checklist, approved script and calendar log with owner and follow-up.",
     "owner": "The growth lead approves audience rules, messaging and sending. Your team reviews consent and suppression records before outreach.",
     "photo": "/confirmed-services/appointment-setter-virtual-assistant.jpg",
-    "alt": "An anonymous workstation between appointments"
+    "alt": "An anonymous workstation between appointments",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Document meeting types, host calendars, time zones and the minimum qualification fields. Give the scheduler an approved confirmation template and reschedule rules.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Record where information was confirmed and which outreach or routing rules apply. Draft communications and proposed lists can move to review with sources intact while the campaign owner checks audience and send eligibility."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Return bookings with attendee details, qualification notes and calendar confirmation. Distinguish unconfirmed requests from reserved and accepted meetings.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "A buyer asks for a slot outside the host's booking window. Verify the request, record the time zone and route the exception to the owner before confirming.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   },
   "cold-calling-virtual-assistant": {
     "title": "Cold Calling Virtual Assistant: Lead Qualification and Appointment Booking",
@@ -39,7 +103,39 @@
     "deliverable": "An approved call script, disposition register and meeting handoff for qualified calls.",
     "owner": "The growth lead approves audience rules, messaging and sending. Your team reviews consent and suppression records before outreach.",
     "photo": "/confirmed-services/cold-calling-virtual-assistant.jpg",
-    "alt": "Preparing an item for handoff"
+    "alt": "Preparing an item for handoff",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Start with the approved audience, talking points, contact checks and disposition list. Identify what a caller can answer and when a specialist should join.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Record where information was confirmed and which outreach or routing rules apply. Draft communications and proposed lists can move to review with sources intact while the campaign owner checks audience and send eligibility."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Deliver call dispositions, opt-out records and documented follow-ups. The campaign owner controls eligibility, outreach rules and changes to the script.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "A prospect asks a pricing question that is outside the script. Record the exact request and arrange an approved follow-up instead of improvising terms.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   },
   "social-media-management-virtual-assistant": {
     "title": "Social Media Management Virtual Assistant",
@@ -53,7 +149,39 @@
     "deliverable": "A content calendar, approval queue and channel performance summary.",
     "owner": "The growth lead approves audience rules, messaging and sending. Your team reviews consent and suppression records before outreach.",
     "photo": "/confirmed-services/social-media-management-virtual-assistant.jpg",
-    "alt": "The person responsible taking a call"
+    "alt": "The person responsible taking a call",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Collect the approved brand guide, channel roles, asset sources and review deadlines. Record which posts need legal, creative or customer support review.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Record where information was confirmed and which outreach or routing rules apply. Draft communications and proposed lists can move to review with sources intact while the campaign owner checks audience and send eligibility."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Return a calendar with versioned drafts, alt text, channel assignments and published links where available. Assign unresolved replies to the right owner.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "A scheduled announcement is delayed after a stakeholder changes the release date. Pause the queue item, check related drafts and route the revised schedule for approval.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   },
   "email-marketing-virtual-assistant": {
     "title": "Email Marketing Coordinator Virtual Assistant",
@@ -67,7 +195,39 @@
     "deliverable": "A send calendar, preflight checklist and campaign activity summary with source links.",
     "owner": "The growth lead approves audience rules, messaging and sending. Your team reviews consent and suppression records before outreach.",
     "photo": "/confirmed-services/email-marketing-virtual-assistant.jpg",
-    "alt": "One person reviewing a routine correction"
+    "alt": "One person reviewing a routine correction",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Agree on audience eligibility, segmentation, suppression rules and the approved template. Include test cases for links, merge fields and mobile rendering.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Record where information was confirmed and which outreach or routing rules apply. Draft communications and proposed lists can move to review with sources intact while the campaign owner checks audience and send eligibility."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Return tested drafts and a release checklist with audience version, links, approval state and send ownership. Capture post-send exceptions in the existing reporting process.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "A segment overlaps a previously suppressed list. Hold the proposed send, show the overlap and ask the campaign owner to confirm the intended audience.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   },
   "virtual-assistant-database-management": {
     "title": "Database Management Virtual Assistant: Keep Your Business Records Accurate and Current",
@@ -81,7 +241,39 @@
     "deliverable": "A reviewed change file, duplicate exception log and repeatable record-update procedure.",
     "owner": "The functional lead approves edits, access, deadlines and any decision affecting a client. Licensed decisions stay with your authorized professional.",
     "photo": "/confirmed-services/virtual-assistant-database-management.jpg",
-    "alt": "A detail of the actual tools in use"
+    "alt": "A detail of the actual tools in use",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Define the approved schema, unique identifiers, source priorities and fields that need review before updates. Start with a dated export that can be compared afterward.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Keep document version, deadline and owner attached to each task. A complete administrative item should let the person receiving it find the right source without searching a separate email chain."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Deliver a documented edit file, rejected rows and a before-and-after count. Keep the proposed merges traceable to the records used to justify them.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "Two records share an email address but represent different contacts at a branch location. Preserve both IDs until the owner resolves the relationship.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   },
   "virtual-assistant-research-services": {
     "title": "Virtual Research Assistant Services: Market Research and Competitor Analysis Support",
@@ -95,7 +287,39 @@
     "deliverable": "A short sourced comparison and an optional interview scheduling and notes brief.",
     "owner": "The functional lead approves edits, access, deadlines and any decision affecting a client. Licensed decisions stay with your authorized professional.",
     "photo": "/confirmed-services/virtual-assistant-research-services.jpg",
-    "alt": "Someone retrieving an item from its normal storage"
+    "alt": "Someone retrieving an item from its normal storage",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Set the decision question, inclusion rules, geographic or date limits and preferred sources. Agree what qualifies as a primary source for this assignment.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Keep document version, deadline and owner attached to each task. A complete administrative item should let the person receiving it find the right source without searching a separate email chain."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Return a source table with citation links, findings, excluded items and gaps. Distinguish verified facts from interpretations the decision owner still needs to confirm.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "Two providers describe the same service differently across their current and archived materials. Record the dates and flag the ambiguity in the comparison.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   },
   "ecommerce-catalog-management-virtual-assistant": {
     "title": "Product Catalog & Inventory Management Support",
@@ -109,7 +333,39 @@
     "deliverable": "A listing-upload register and a stock or field exception report by SKU.",
     "owner": "The store owner approves prices, inventory adjustments, refunds and carrier commitments. The assistant hands over the source records and waits for approval on exceptions.",
     "photo": "/confirmed-services/ecommerce-catalog-management-virtual-assistant.jpg",
-    "alt": "A check before sending something out"
+    "alt": "A check before sending something out",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Gather SKU identifiers, variants, approved product copy, image rights and chosen sales channels. Agree which feed or record is authoritative for each field.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Treat product and order identifiers as the source of truth across systems. Confirm which fields the merchant owns and log changes by channel so a correction can be traced and applied consistently."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Return a publish-ready change log and rejected rows, with SKU-level checks for price, options and media. The merchant approves publication and commercial fields.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "A new variant is approved in the product sheet but its image still belongs to another color. Hold just that variant and route the image question to merchandising.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   },
   "ecommerce-returns-and-refunds-processing": {
     "title": "Returns & Refunds Management",
@@ -123,7 +379,39 @@
     "deliverable": "A returns register with policy checks, inspection status and restocking or refund handoff.",
     "owner": "The store owner approves prices, inventory adjustments, refunds and carrier commitments. The assistant hands over the source records and waits for approval on exceptions.",
     "photo": "/confirmed-services/ecommerce-returns-and-refunds-processing.jpg",
-    "alt": "Checking a discrepancy against a second source"
+    "alt": "Checking a discrepancy against a second source",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Collect order and line-item references, allowed return reasons and the merchant's approved policy. Decide how to record physical return status separately from refund status.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Treat product and order identifiers as the source of truth across systems. Confirm which fields the merchant owns and log changes by channel so a correction can be traced and applied consistently."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Provide a case log with received quantities, refund proposal, owner and final payment status. The merchant controls exceptions and release of funds.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "A parcel contains one of the two items listed on the authorization. Record what arrived, request inspection or approval for the remainder and leave the partial case visible.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   },
   "virtual-assistant-product-research": {
     "title": "Research Virtual Assistant Support: Product Comparisons and Supplier Lists",
@@ -137,7 +425,39 @@
     "deliverable": "A dated comparison by feature and supplier with source links and open verification items.",
     "owner": "The store owner approves prices, inventory adjustments, refunds and carrier commitments. The assistant hands over the source records and waits for approval on exceptions.",
     "photo": "/confirmed-services/virtual-assistant-product-research.jpg",
-    "alt": "Looking up a reference before making a decision"
+    "alt": "Looking up a reference before making a decision",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Specify the question, item attributes, supplier or marketplace sources and filters such as shipping destination, stock and specification date.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Treat product and order identifiers as the source of truth across systems. Confirm which fields the merchant owns and log changes by channel so a correction can be traced and applied consistently."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Return a dated shortlist with a consistent comparison basis and open verification questions. The buyer decides commercial fit, pricing and purchase commitments.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "One shortlisted item has an attractive list price but a different unit pack. Confirm the unit basis and retain the supplier reference before comparing it.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   },
   "customer-onboarding-support": {
     "title": "Client Onboarding Virtual Assistant",
@@ -151,7 +471,39 @@
     "deliverable": "A welcome message set and onboarding checklist with access owners and open items.",
     "owner": "The customer support lead owns policy exceptions, escalations and the final response where a credit or account change is requested.",
     "photo": "/confirmed-services/customer-onboarding-support.jpg",
-    "alt": "Preparing the next day’s materials"
+    "alt": "Preparing the next day’s materials",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Map milestones from signed handoff through access, kickoff and first acceptance. Identify the task owner, due date and communication template for each stage.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Use approved replies for routine questions and keep a clear path for identity, policy or safety exceptions. A conversation can be answered quickly and still need a separate owner for resolution."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Return a live onboarding checklist with completed steps, evidence and next owners. Escalate scope or timeline changes for the account owner to confirm.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "A new account is ready for the kickoff but does not have the required access. Record the blocker and coordinate the authorized setup while protecting the original milestone history.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   },
   "customer-support-voicemail-and-call-handling": {
     "title": "Voicemail and Call Routing Support",
@@ -165,7 +517,39 @@
     "deliverable": "A call triage guide, callback templates and an escalation report with case references.",
     "owner": "The customer support lead owns policy exceptions, escalations and the final response where a credit or account change is requested.",
     "photo": "/confirmed-services/customer-support-voicemail-and-call-handling.jpg",
-    "alt": "A brief question between two colleagues"
+    "alt": "A brief question between two colleagues",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Use the approved greeting, inbound categories, callback windows and escalation routing. Confirm the minimum identifying record each callback should contain.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Use approved replies for routine questions and keep a clear path for identity, policy or safety exceptions. A conversation can be answered quickly and still need a separate owner for resolution."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Return messages, call dispositions and callback assignments with timestamps. Keep protected account information out of shared notes and use approved contact channels.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "A caller leaves an order question and asks for a change to the delivery address. Record both requests and route the address change for verification.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   },
   "financial-advisor-virtual-assistant": {
     "title": "Administrative virtual assistant for financial advisers",
@@ -179,7 +563,39 @@
     "deliverable": "A meeting preparation checklist and weekly administrative CRM handoff.",
     "owner": "The functional lead approves edits, access, deadlines and any decision affecting a client. Licensed decisions stay with your authorized professional.",
     "photo": "/confirmed-services/financial-advisor-virtual-assistant.jpg",
-    "alt": "A field note or paper worklist being updated"
+    "alt": "A field note or paper worklist being updated",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Agree on calendar, secure document collection and client meeting preparation tasks. Identify materials and messages that require an authorized advisor's review.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Keep document version, deadline and owner attached to each task. A complete administrative item should let the person receiving it find the right source without searching a separate email chain."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Return a meeting roster and missing-document checklist. The advisor owns investment advice, suitability decisions and financial communications.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "A client asks which investment to choose while arranging an appointment. Capture the question for the advisor and give only the approved scheduling response.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   },
   "virtual-assistant-seo-support": {
     "title": "SEO Virtual Assistant Support: Keyword Research, On-Page Optimization and Reporting",
@@ -193,7 +609,39 @@
     "deliverable": "A keyword and URL worksheet with proposed page edits and an implementation record.",
     "owner": "The growth lead approves audience rules, messaging and sending. Your team reviews consent and suppression records before outreach.",
     "photo": "/confirmed-services/virtual-assistant-seo-support.jpg",
-    "alt": "Sorting completed and outstanding work"
+    "alt": "Sorting completed and outstanding work",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Identify the approved pages, search intent, working keyword map and source for performance data. Maintain a queue differentiated by drafting, review and release.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Record where information was confirmed and which outreach or routing rules apply. Draft communications and proposed lists can move to review with sources intact while the campaign owner checks audience and send eligibility."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Return URL-level draft notes, checked links and a change log. The site owner approves redirects, index settings and publishing.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "A revised title duplicates another page on the site. Flag the overlap with both URLs and ask the SEO owner which page should address the query.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   },
   "virtual-executive-assistant-for-founders": {
     "title": "Virtual Executive Assistant for Founders: Weekly Operating Rhythm, Meeting Prep Briefs and Follow-Up Tracking",
@@ -207,7 +655,39 @@
     "deliverable": "A weekly operating rhythm, meeting prep brief and founder decision list.",
     "owner": "The functional lead approves edits, access, deadlines and any decision affecting a client. Licensed decisions stay with your authorized professional.",
     "photo": "/confirmed-services/virtual-executive-assistant-for-founders.jpg",
-    "alt": "A quiet moment immediately after the task"
+    "alt": "A quiet moment immediately after the task",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Gather the founder's working hours, calendar rules, current priorities and communication permissions. Define a separate lane for decisions that only the founder can make.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Keep document version, deadline and owner attached to each task. A complete administrative item should let the person receiving it find the right source without searching a separate email chain."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Return a decision-ready daily brief, action list and follow-up assignments. Keep confidential context in approved systems with restricted access.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "A board call and a customer renewal overlap. Prepare the two options, note who would be affected and ask the founder which commitment to protect.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   },
   "travel-agency-administrative-assistant": {
     "title": "Travel Business Administration Support",
@@ -221,7 +701,39 @@
     "deliverable": "A trip administration checklist and review register for supplier changes and open items.",
     "owner": "The functional lead approves edits, access, deadlines and any decision affecting a client. Licensed decisions stay with your authorized professional.",
     "photo": "/confirmed-services/travel-agency-administrative-assistant.jpg",
-    "alt": "A colleague explaining one small detail"
+    "alt": "A colleague explaining one small detail",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Collect approved itinerary fields, supplier contacts, booking references and change deadlines. Distinguish a pending request from a confirmed reservation.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Keep document version, deadline and owner attached to each task. A complete administrative item should let the person receiving it find the right source without searching a separate email chain."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Return an itinerary record, unresolved supplier confirmations and assigned follow-ups. Booking changes, charges and traveler commitments require authorized approval.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "A traveler asks to move a flight that is linked to prepaid accommodation. Record the linked reservations and route the change terms to the authorized travel agent.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   },
   "hubspot-operations-virtual-assistant": {
     "title": "HubSpot Operations Support",
@@ -284,7 +796,39 @@
     "deliverable": "Reusable chat responses, an escalation matrix and a redacted QA review.",
     "owner": "The customer support lead owns policy exceptions, escalations and the final response where a credit or account change is requested.",
     "photo": "/confirmed-services/outsourced-live-chat-support.jpg",
-    "alt": "A practical bottleneck being resolved"
+    "alt": "A practical bottleneck being resolved",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Set queue hours, approved macros, identity checks and escalation categories. Include representative sessions that range from straightforward requests to restricted account tasks.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Use approved replies for routine questions and keep a clear path for identity, policy or safety exceptions. A conversation can be answered quickly and still need a separate owner for resolution."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Return chat dispositions, unresolved questions and approved knowledge-base improvements. The team lead owns policy updates and sensitive exceptions.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "A prospect becomes a customer mid-chat and asks to edit their billing details. Route them to the verified account process and transfer the conversation context safely.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   },
   "wismo-order-tracking-support": {
     "title": "Order & Shipping Tracking (WISMO) Support",
@@ -298,7 +842,39 @@
     "deliverable": "An order status ticket register and linked carrier claim tracker.",
     "owner": "The customer support lead owns policy exceptions, escalations and the final response where a credit or account change is requested.",
     "photo": "/confirmed-services/wismo-order-tracking-support.jpg",
-    "alt": "An informal walk-through in the working space"
+    "alt": "An informal walk-through in the working space",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Use the order platform and authorized carrier feed for last scan, service level and promised window. Set expectations for multi-parcel orders and delayed events.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Use approved replies for routine questions and keep a clear path for identity, policy or safety exceptions. A conversation can be answered quickly and still need a separate owner for resolution."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Return shipment-level contacts with the last verified event and next review time. Route lost or replacement requests to the merchant's policy owner.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "One package has been delivered while a second has not had a scan since dispatch. Respond with both statuses and trigger the agreed carrier follow-up for the missing parcel.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   },
   "ecommerce-reporting-dashboards": {
     "title": "Ecommerce Dashboards & Compliance Reporting",
@@ -312,7 +888,39 @@
     "deliverable": "An ecommerce dashboard with data sources, metric definitions and an exception summary.",
     "owner": "The store owner approves prices, inventory adjustments, refunds and carrier commitments. The assistant hands over the source records and waits for approval on exceptions.",
     "photo": "/confirmed-services/ecommerce-reporting-dashboards.jpg",
-    "alt": "Following up on one missing piece"
+    "alt": "Following up on one missing piece",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Choose the reporting date, source stores and definitions for orders, net sales, returns and fulfillment status. Record cutoff and currency choices before comparing channels.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Treat product and order identifiers as the source of truth across systems. Confirm which fields the merchant owns and log changes by channel so a correction can be traced and applied consistently."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Return a dashboard with source dates, field definitions and unresolved mismatches. The merchant decides which aggregation and metrics to use for reporting.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "A platform subtracts refunds on a different date than the store reports revenue. Show the definition difference and reconcile totals before drawing a trend conclusion.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   },
   "payments-and-shipping-admin": {
     "title": "Payment, Documentation and Shipment Support",
@@ -326,7 +934,39 @@
     "deliverable": "An order document pack, shipment log and unresolved payment or address exceptions.",
     "owner": "The store owner approves prices, inventory adjustments, refunds and carrier commitments. The assistant hands over the source records and waits for approval on exceptions.",
     "photo": "/photos/research.webp",
-    "alt": "Work materials and a team preparing an administrative handoff"
+    "alt": "Work materials and a team preparing an administrative handoff",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Capture order state, verified payment status, shipping method and fulfillment records. Identify which steps can be checked administratively and which require a merchant approval.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Treat product and order identifiers as the source of truth across systems. Confirm which fields the merchant owns and log changes by channel so a correction can be traced and applied consistently."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Return a queue with payment and shipment states clearly separated. Keep references to the approved actions and assign issues to the correct department.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "An order has a pending payment update from the gateway and a carrier label already printed. Flag it before dispatch and ask the authorized owner to confirm release.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   },
   "contact-list-management-service": {
     "title": "Contact List & Email Archive Management",
@@ -340,7 +980,39 @@
     "deliverable": "A governed contact list with segment rules, source mapping and duplicate review.",
     "owner": "The functional lead approves edits, access, deadlines and any decision affecting a client. Licensed decisions stay with your authorized professional.",
     "photo": "/photos/blog.webp",
-    "alt": "Work materials and a team preparing an administrative handoff"
+    "alt": "Work materials and a team preparing an administrative handoff",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Define list purpose, required fields, identity keys, suppression sources and rules for stale or disputed records. Retain an original version for comparison.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Keep document version, deadline and owner attached to each task. A complete administrative item should let the person receiving it find the right source without searching a separate email chain."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Return a standardized list, duplicate review queue and a record of exclusions. Show provenance for fields that will be used for outreach or reporting.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "A contact appears in three lists but has an unsubscribe on one source. Preserve the restriction while the owner reviews which records should be combined.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   },
   "sales-admin-data-entry-and-research": {
     "title": "Sales Administrative Data Entry and Prospect Research",
@@ -354,7 +1026,39 @@
     "deliverable": "A sales research brief or CRM update file with dated source links and checks.",
     "owner": "The growth lead approves audience rules, messaging and sending. Your team reviews consent and suppression records before outreach.",
     "photo": "/photos/services.webp",
-    "alt": "Work materials and a team preparing an administrative handoff"
+    "alt": "Work materials and a team preparing an administrative handoff",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Start with the CRM field dictionary, authoritative account sources and the rules for attaching lead activity to opportunities. Agree the cutoff for routine updates.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Record where information was confirmed and which outreach or routing rules apply. Draft communications and proposed lists can move to review with sources intact while the campaign owner checks audience and send eligibility."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Return a change log with source links, merged candidates and open research questions. Account owners confirm changes that affect outreach or routing.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "An old job title appears in a lead's email signature while the corporate directory lists a new role. Capture both sources and flag uncertainty before changing the record.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   },
   "sales-outreach-email-support": {
     "title": "Sales Outreach and Email Campaign Support",
@@ -417,7 +1121,39 @@
     "deliverable": "A tenant communication register, maintenance request tracker and renewal reminder schedule.",
     "owner": "The functional lead approves edits, access, deadlines and any decision affecting a client. Licensed decisions stay with your authorized professional.",
     "photo": "/confirmed-services/property-management-administrative-virtual-assistant.jpg",
-    "alt": "An office professional standing near a brick wall"
+    "alt": "An office professional standing near a brick wall",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Agree on the property register, work order labels, lease document indexing and approved escalation contacts. Separate requests by site, unit and authorized owner.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Keep document version, deadline and owner attached to each task. A complete administrative item should let the person receiving it find the right source without searching a separate email chain."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Return updated administrative records with evidence and next contact. The property manager owns tenant decisions, vendor authorizations and contract terms.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "A maintenance message reports a recurring issue but references an old ticket. Link the records and route the unresolved item to the property lead before closing either.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   },
   "order-processing-assistant": {
     "title": "Order and Enquiry Processing Support",
@@ -431,6 +1167,38 @@
     "deliverable": "An order processing checklist with system updates, change history and owner exceptions.",
     "owner": "The store owner approves prices, inventory adjustments, refunds and carrier commitments. The assistant hands over the source records and waits for approval on exceptions.",
     "photo": "/confirmed-services/order-processing-assistant.jpg",
-    "alt": "A person reviewing printed order paperwork and figures at a desk"
+    "alt": "A person reviewing printed order paperwork and figures at a desk",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Give the assistant a clear starting point",
+          "paragraphs": [
+            "Map approved order intake channels, SKU and address checks, stock sources and fulfillment handoff. Separate payment and availability holds from ready orders.",
+            "Start with a small sample that resembles the normal workload, plus a case that would usually prompt a question. Define the required source, output fields and due date before assigning the work. When the process is new, agree on a first review before increasing volume so the assistant and owner can align on what complete looks like.",
+            "Treat product and order identifiers as the source of truth across systems. Confirm which fields the merchant owns and log changes by channel so a correction can be traced and applied consistently."
+          ]
+        },
+        {
+          "heading": "Set a practical acceptance check",
+          "paragraphs": [
+            "Return a line-level queue with passed checks, holds and fulfillment references. The merchant approves exceptions and release rules.",
+            "A review-ready item includes the version the assistant worked from, what changed and the action still needed. Set which changes require approval before they can be published, sent or applied. Keep a small log of feedback on the first assignments and use it to resolve ambiguous instructions and clarify which cases can move independently."
+          ]
+        },
+        {
+          "heading": "See how a decision reaches the right person",
+          "paragraphs": [
+            "A buyer requests a change after the pick list is issued. Record the request and check the current warehouse state before promising an update.",
+            "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant work inside our existing tools?",
+          "answer": "Yes, when the work and access are approved. Start with the smallest required role, a named reviewer and the system your team already uses for source records and decisions."
+        }
+      ]
+    }
   }
 }
