@@ -1,3 +1,4 @@
+import { OperatingNotes } from "../OperatingNotes";
 import { confirmedOfferings, ConfirmedOffering } from '../confirmed-offerings';
 import { editorial } from '../editorial';
 import '../directory-jumps.css';
@@ -136,6 +137,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
         {handoff && <section className="container sv-owner-handoff" id="owner-handoff">
           <h2>{handoff[1]}</h2><p>{handoff[2]}</p><Link className="sv-text-link" href="/contact-us">Discuss the handoff</Link>
         </section>}
+        <OperatingNotes slug={slug} className="container sv-section" />
         <section className={handoff ? "sv-faq sv-section sv-mapped-faq" : "sv-faq sv-section"}><div className="container sv-details-grid"><h2>A few things<br/>worth asking.</h2><div>{service.faq.map(item=><details className="sv-detail" key={item.q}><summary>{item.q}<span aria-hidden="true">+</span></summary><p>{item.a}</p></details>)}</div></div></section>
 
         <section className="container sv-section"><div className="sv-section-heading"><h2>A little more support.</h2><Link className="sv-text-link" href="/services">Explore every service ↗</Link></div><div className="sv-related">{related.map(item=><Link key={item.slug} href={`/services/${item.slug}`}><div><Image src={item.heroImage} alt={item.heroAlt} width={900} height={540} sizes="(max-width:700px) 100vw, 50vw"/></div><h3>{item.name}<span aria-hidden="true">↗</span></h3><p>{item.desc}</p></Link>)}</div></section>

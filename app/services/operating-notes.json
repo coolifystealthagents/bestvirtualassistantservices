@@ -1,0 +1,92 @@
+{
+  "crm-administration": {
+    "heading": "Resolve a duplicate account with linked activity",
+    "paragraphs": [
+      "Two records for the same prospect carry different contacts and one has open deals. Compare the approved identifiers, account owners, and linked activities. Prepare a merge recommendation that shows the proposed surviving record and every field that needs a human choice.",
+      "The CRM owner approves the merge and confirms how to preserve deal history and ownership. After the change, check a sample of linked tasks, contacts, and reports. Keep the request and outcome together for the next person reviewing the account."
+    ],
+    "question": "How do you handle a record that may be a subsidiary?",
+    "answer": "Leave it open for the owner to review the relationship and suggest a parent link or separate record where the evidence supports it."
+  },
+  "customer-inbox-support": {
+    "heading": "Carry one issue across a channel change",
+    "paragraphs": [
+      "A customer starts in chat and then sends photos by email. Link the message history in the approved queue, pull the order reference and attachments together, and acknowledge the follow-up using the correct reply channel. Record the question the next agent still needs to answer.",
+      "At handoff, include the owner, promised update time, and any policy decision still outstanding. Review the case for duplicate replies before closing it. If a second person takes over, they can verify the last commitment without asking the customer to repeat the story."
+    ],
+    "question": "What should an agent do with a sensitive attachment?",
+    "answer": "Follow the approved storage and access rules, and give the authorized reviewer the case reference and the reason the attachment needs attention."
+  },
+  "ecommerce-operations-assistance": {
+    "heading": "Trace a promotion that is out of sync",
+    "paragraphs": [
+      "The campaign is scheduled, but a bundle’s product page and order system show different availability. Record the affected variant and channel, verify the scheduled price and inventory source, and share a preview with the merchandising and fulfillment owners.",
+      "Keep a short checklist of what each team confirmed, which change is still pending, and what needs checking after publication. The store owner decides whether to launch or pause. After approval, validate the storefront path from product page to the point the buyer sees the order terms."
+    ],
+    "question": "What belongs in the launch handoff?",
+    "answer": "Include the campaign window, affected products, final previews, and a named owner for any mismatch found after launch."
+  },
+  "executive-calendar-management": {
+    "heading": "Repair a calendar conflict with a chain of dependencies",
+    "paragraphs": [
+      "An external review moves, leaving the executive’s prep block after the meeting and cutting into another commitment. Verify the new time in every attendee’s time zone, then propose a revised prep block and identify which meeting owner must agree to a change.",
+      "Once approved, update the official invitations, check access to the latest materials, and send the executive a short summary of changes. Flag attendees who have yet to respond and leave a follow-up time if their attendance affects the agenda."
+    ],
+    "question": "How are tentative holds cleared?",
+    "answer": "Set an expiry when placing the hold, identify who can confirm it, and release it according to the executive’s calendar rules."
+  },
+  "inbox-and-correspondence-support": {
+    "heading": "Track an email that creates work outside the inbox",
+    "paragraphs": [
+      "An email asks for a decision, two attachments, and a same-week reply. Summarize the question for the executive and record a task for each dependency with its owner and due date. Acknowledge receipt only where the approved correspondence rules allow it.",
+      "Prepare a response draft after the inputs arrive and ask for review where the reply commits the organization. Keep the sent reply and task updates linked so the executive can tell which commitments are still open at the next inbox review."
+    ],
+    "question": "What if a new recipient joins the conversation?",
+    "answer": "Check the approved distribution and confidentiality rules before sharing earlier messages or attachments, then record any restrictions in the review note."
+  },
+  "legal-administrative-assistance": {
+    "heading": "Keep a document revision tied to the right matter",
+    "paragraphs": [
+      "An updated attachment arrives with a similar filename and a different date. Match it to the matter using the client’s approved identifiers, retain the prior version, and flag an apparent deadline or naming discrepancy for the supervising attorney.",
+      "Give the matter owner a review list containing the source message, the version history, and any administrative action due. Record filing or circulation as complete after authorized confirmation, and keep distribution limited to the people assigned to the matter."
+    ],
+    "question": "Who confirms the significance of a deadline?",
+    "answer": "The supervising legal professional interprets the deadline and confirms the response. Administrative support records the instruction and tracks the agreed follow-up date."
+  },
+  "podcast-production-coordination": {
+    "heading": "Recover a production schedule after a guest change",
+    "paragraphs": [
+      "A guest reschedules after an episode enters editing. Update the recording calendar, check the availability of the editor and reviewer, and identify collateral that references the original release date. Give the producer scheduling options with the dependencies affected by each.",
+      "Once the new plan is approved, update the episode brief, folder links, and contributor reminders. Record the final asset names and the version cleared for publication. A release check covers the audio, show notes, guest details, and scheduled destination."
+    ],
+    "question": "How are late edits after approval tracked?",
+    "answer": "Log the request against the approved version, identify who must review the change, and update the publication checklist once the replacement is cleared."
+  },
+  "real-estate-transaction-support": {
+    "heading": "Keep a revised transaction date synchronized",
+    "paragraphs": [
+      "An authorized amendment moves a milestone that appears in the calendar, checklist, and stakeholder update. Record the source version and confirm the operative date with the transaction owner before updating the tools the team uses.",
+      "Prepare a revised status note that lists dependent dates and any party still waiting to acknowledge the change. The owner decides when and how to notify participants. Keep the former date traceable in the transaction activity so the change can be reviewed later."
+    ],
+    "question": "What if also moving a dependent date requires consent?",
+    "answer": "Flag the dependency and the needed authorization for the transaction owner. Update that date when the owner confirms the governing instruction."
+  },
+  "sales-pipeline-support": {
+    "heading": "Reopen a stalled deal with a factual record",
+    "paragraphs": [
+      "A prospect responds after a deal was moved out of the active pipeline. Check the previous disposition, pending commercial questions, and any linked contacts. Capture the new message and propose a next step for the account owner to confirm.",
+      "At pipeline review, put the age of the current step beside the contact’s latest activity and agreed follow-up. The owner sets the stage and forecast treatment. The record should show who is responsible for the next touch and when they will take it."
+    ],
+    "question": "What if the prospect contacts a different rep?",
+    "answer": "Link the response to the existing deal and route it through the account ownership rule. Flag overlapping follow-ups for the owner."
+  },
+  "travel-planning-assistance": {
+    "heading": "Review the itinerary after one segment changes",
+    "paragraphs": [
+      "A meeting moves by half a day after transport and a room are booked. Identify the affected reservation windows, check the applicable change terms, and prepare two options with the cost difference and decision deadline visible.",
+      "Once the traveler or spending owner selects an option, update the itinerary and verify the new confirmations against the meeting location and local time. Include a contact route for the traveler and flag any credit or refund still being tracked."
+    ],
+    "question": "What information should be in the final itinerary?",
+    "answer": "Include local dates and times, booking references, relevant ground transport details, and the travel contact to use if plans change."
+  }
+}
