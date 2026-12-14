@@ -94,15 +94,16 @@ export default async function ServicePage({ params }: ServicePageProps) {
 
         <ServiceMotion />
         <header className="sv-hero">
-          <div className="container">
+          <div className="service-layout-title">
             <Link className="sv-back" href="/services">← All services</Link>
             <p className="eyebrow">Your next right hand</p>
-            <h1>{handoff?.[0] ?? service.name}</h1>
+            <h1>{handoff?.[0] ?? service.name}</h1></div><div className="container">
             <p className="sv-intro">{service.desc}</p>
             <div className="sv-actions"><Link className="btn primary" href="/contact-us">Find my support ↗</Link><a className="btn ghost" href="#what-you-can-delegate">Explore the service</a>{handoff && <a className="sv-text-link" href="#owner-handoff">Owner handoff</a>}</div>
           </div>
           <figure className="sv-hero-image"><Image src={service.heroImage} alt={service.heroAlt} width={1800} height={1000} priority sizes="100vw"/><figcaption>{service.deliverables.join(' · ')}</figcaption></figure>
         </header>
+        <nav className="service-layout-nav" aria-label="On this page"><a href="#what-you-can-delegate">Scope</a><a href="#workflow">Workflow</a><a href="#working-example">Worked example</a><a href="#faq">FAQ</a></nav>
 
         <section className="container sv-section sv-intro-grid">
           <div><p className="eyebrow">Less friction. More focus.</p><h2>Good support changes<br/>how the day feels.</h2></div>
@@ -117,7 +118,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
 
         <section className="container sv-section sv-outcomes"><div className="sv-section-heading"><h2>A clear handoff.<br/>Something tangible back.</h2><p>Know what the work produces and what stays in your hands.</p></div><div className="sv-deliverables">{service.deliverables.map((item,i)=><div key={item}><span className="sv-outcome-symbol" aria-hidden="true">{['↗','✓','↔'][i%3]}</span><h3>{item}</h3><p>{service.qualityControls[i % service.qualityControls.length]}</p></div>)}</div></section>
 
-        <section className="sv-process sv-section"><div className="container sv-process-grid"><div className="sv-process-title"><p className="eyebrow">A thoughtful start</p><h2>From a busy week<br/>to a working rhythm.</h2><p>Start with a focused scope. Review real work together. Build confidence before expanding the role.</p><Link className="btn primary" href="/contact-us">Plan my first handoff ↗</Link></div><div className="sv-steps">{service.firstWeek.map((step,i)=><div className="sv-step" key={step}><span>{['Define the role','Put it into practice','Review together'][i] || 'Keep improving'}</span><h3>{step}</h3><p>{service.workflow[i % service.workflow.length]}</p></div>)}</div></div></section>
+        <section className="sv-process sv-section" id="workflow"><div className="container sv-process-grid"><div className="sv-process-title"><p className="eyebrow">A thoughtful start</p><h2>From a busy week<br/>to a working rhythm.</h2><p>Start with a focused scope. Review real work together. Build confidence before expanding the role.</p><Link className="btn primary" href="/contact-us">Plan my first handoff ↗</Link></div><div className="sv-steps">{service.firstWeek.map((step,i)=><div className="sv-step" key={step}><span>{['Define the role','Put it into practice','Review together'][i] || 'Keep improving'}</span><h3>{step}</h3><p>{service.workflow[i % service.workflow.length]}</p></div>)}</div></div></section>
 
         <section className="container sv-section sv-fit"><div><p className="eyebrow">The right fit matters</p><h2>Built for teams<br/>like yours.</h2></div><div>{service.audience.map(item=><p className="sv-fit-line" key={item}><span aria-hidden="true">↗</span>{item}</p>)}</div></section>
 
@@ -138,7 +139,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
           <h2>{handoff[1]}</h2><p>{handoff[2]}</p><Link className="sv-text-link" href="/contact-us">Discuss the handoff</Link>
         </section>}
         <OperatingNotes slug={slug} className="container sv-section" />
-        <section className={handoff ? "sv-faq sv-section sv-mapped-faq" : "sv-faq sv-section"}><div className="container sv-details-grid"><h2>A few things<br/>worth asking.</h2><div>{service.faq.map(item=><details className="sv-detail" key={item.q}><summary>{item.q}<span aria-hidden="true">+</span></summary><p>{item.a}</p></details>)}</div></div></section>
+        <section id="faq" className={handoff ? "sv-faq sv-section sv-mapped-faq" : "sv-faq sv-section"}><div className="container sv-details-grid"><h2>A few things<br/>worth asking.</h2><div>{service.faq.map(item=><details className="sv-detail" key={item.q}><summary>{item.q}<span aria-hidden="true">+</span></summary><p>{item.a}</p></details>)}</div></div></section>
 
         <section className="container sv-section"><div className="sv-section-heading"><h2>A little more support.</h2><Link className="sv-text-link" href="/services">Explore every service ↗</Link></div><div className="sv-related">{related.map(item=><Link key={item.slug} href={`/services/${item.slug}`}><div><Image src={item.heroImage} alt={item.heroAlt} width={900} height={540} sizes="(max-width:700px) 100vw, 50vw"/></div><h3>{item.name}<span aria-hidden="true">↗</span></h3><p>{item.desc}</p></Link>)}</div></section>
         <CTA />
