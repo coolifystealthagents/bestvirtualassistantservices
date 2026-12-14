@@ -3,6 +3,7 @@ import sections from "./operating-notes.json";
 type OperatingNote = {
   heading: string;
   paragraphs: string[];
+  followThrough: { heading: string; paragraphs: string[] };
   question: string;
   answer: string;
 };
@@ -17,6 +18,8 @@ export function OperatingNotes({ slug, className }: { slug: string; className: s
     <section id="working-example" className={className} aria-labelledby="working-example-title">
       <h2 id="working-example-title">{note.heading}</h2>
       {note.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+      <h3>{note.followThrough.heading}</h3>
+      {note.followThrough.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
       <h3>{note.question}</h3>
       <p>{note.answer}</p>
     </section>

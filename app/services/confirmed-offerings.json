@@ -35,6 +35,13 @@
             "A prospect appears qualified until its website shows it is a distributor. Mark it for review and keep the reason alongside the candidate rather than guessing the business model.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
           ]
+        },
+        {
+          "heading": "Make a target list easy for the owner to validate",
+          "paragraphs": [
+            "A buyer persona applies to one division of a large company but not its subsidiaries. Record the match evidence, division and source date before proposing the contact.",
+            "Return a list with segment, owner and unanswered fit questions. The sales lead confirms which prospects should move into outreach and which need further research."
+          ]
         }
       ],
       "questions": [
@@ -81,6 +88,13 @@
           "paragraphs": [
             "A buyer asks for a slot outside the host's booking window. Verify the request, record the time zone and route the exception to the owner before confirming.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        },
+        {
+          "heading": "Give a rescheduled meeting a complete handoff",
+          "paragraphs": [
+            "When a prospect asks to move a meeting, check the seller’s availability and the prospect’s time zone before updating the approved invitation. Record any change in attendees or purpose.",
+            "Return a booking note with the reason for the conversation, the buyer’s last confirmed preference and the rep’s next action."
           ]
         }
       ],
@@ -129,6 +143,13 @@
             "A prospect asks a pricing question that is outside the script. Record the exact request and arrange an approved follow-up instead of improvising terms.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
           ]
+        },
+        {
+          "heading": "Give a callback a useful reason and owner",
+          "paragraphs": [
+            "A contact is unavailable but asks for a call at a specific time. Record that window, time zone and permitted context rather than treating the call as a new attempt.",
+            "Give the responsible rep an approved disposition and the current callback record. Update any requested contact preference through the client’s process."
+          ]
         }
       ],
       "questions": [
@@ -176,6 +197,13 @@
             "A scheduled announcement is delayed after a stakeholder changes the release date. Pause the queue item, check related drafts and route the revised schedule for approval.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
           ]
+        },
+        {
+          "heading": "Keep a late creative revision aligned across channels",
+          "paragraphs": [
+            "A draft post is approved before the designer sends a corrected image. Identify every scheduled destination affected and record the asset and caption version awaiting approval.",
+            "Once approved, verify the final schedule and channel previews. Give the brand owner a short log of completed edits and any comments or replies still needing moderation review."
+          ]
         }
       ],
       "questions": [
@@ -222,6 +250,13 @@
             "A segment overlaps a previously suppressed list. Hold the proposed send, show the overlap and ask the campaign owner to confirm the intended audience.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
           ]
+        },
+        {
+          "heading": "Verify a segment before the campaign is scheduled",
+          "paragraphs": [
+            "A campaign is ready, but one list export includes an older audience definition. Compare inclusion criteria, suppression status and the approved draft test before submitting the schedule for approval.",
+            "Return a preview and list summary that identifies the source date, audience owner and open checks. Send only after the campaign owner confirms the approved copy and segment."
+          ]
         }
       ],
       "questions": [
@@ -267,6 +302,13 @@
           "paragraphs": [
             "Two records share an email address but represent different contacts at a branch location. Preserve both IDs until the owner resolves the relationship.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        },
+        {
+          "heading": "Review a batch update before replacing old fields",
+          "paragraphs": [
+            "A database contains two naming conventions for the same category. Preserve the original values and prepare a crosswalk that separates agreed mappings from uncertain edge cases.",
+            "Give the owner the proposed transformation and a sample of records to validate. Reconcile the accepted changes to the number submitted rather than overwriting ambiguous entries."
           ]
         }
       ],
@@ -315,6 +357,13 @@
             "Two providers describe the same service differently across their current and archived materials. Record the dates and flag the ambiguity in the comparison.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
           ]
+        },
+        {
+          "heading": "Show what would change the conclusion of a brief",
+          "paragraphs": [
+            "A short research request surfaces several sources that describe different time periods. Identify the publication dates and the scope of each claim before drafting the summary.",
+            "Give the requester a clear comparison and a list of what remains to verify. Save the primary material so an executive can revisit the conclusion when evidence changes."
+          ]
         }
       ],
       "questions": [
@@ -362,6 +411,13 @@
             "A new variant is approved in the product sheet but its image still belongs to another color. Hold just that variant and route the image question to merchandising.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
           ]
+        },
+        {
+          "heading": "Separate a variant edit from the parent listing",
+          "paragraphs": [
+            "A merchant sends new information that applies to one size or color. Verify the variant and catalog source before preparing its update and flag any field shared across the parent listing.",
+            "After approval, check the variant on the storefront and confirm unaffected options remain correct. Record the preview and the edits the merchant can maintain."
+          ]
         }
       ],
       "questions": [
@@ -408,6 +464,13 @@
             "A parcel contains one of the two items listed on the authorization. Record what arrived, request inspection or approval for the remainder and leave the partial case visible.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
           ]
+        },
+        {
+          "heading": "Track a multi-item return at item level",
+          "paragraphs": [
+            "A return shipment contains one item from a two-item authorization. Match the package to the original order and mark each item as received or outstanding under the store’s process.",
+            "Give the refund approver the return evidence and status for each item. Record the approved disposition and update the case with the promised customer follow-up."
+          ]
         }
       ],
       "questions": [
@@ -453,6 +516,13 @@
           "paragraphs": [
             "One shortlisted item has an attractive list price but a different unit pack. Confirm the unit basis and retain the supplier reference before comparing it.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        },
+        {
+          "heading": "Make two product options directly comparable",
+          "paragraphs": [
+            "Two suppliers list different pack sizes and shipping windows for similar goods. Record what each quoted item includes and normalize the comparison using the buyer’s approved unit or quantity.",
+            "Deliver the comparison with source dates, assumptions and open supplier questions. The purchasing owner evaluates the options and authorizes any order."
           ]
         }
       ],
@@ -501,6 +571,13 @@
             "A new account is ready for the kickoff but does not have the required access. Record the blocker and coordinate the authorized setup while protecting the original milestone history.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
           ]
+        },
+        {
+          "heading": "Route an incomplete intake before kickoff",
+          "paragraphs": [
+            "A new customer submits the intake form but key access details are still pending. Mark which kickoff tasks can move ahead and give the missing items a named owner and review date.",
+            "Return the current onboarding checklist and RAG-style status only if the client uses one. Highlight the prerequisites that the onboarding lead needs to confirm."
+          ]
         }
       ],
       "questions": [
@@ -546,6 +623,13 @@
           "paragraphs": [
             "A caller leaves an order question and asks for a change to the delivery address. Record both requests and route the address change for verification.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        },
+        {
+          "heading": "Route a voicemail that follows an open case",
+          "paragraphs": [
+            "A customer leaves a voicemail after sending a support request. Match the permitted identifiers and note the callback request on the existing case if the issue is the same.",
+            "Give the agent the caller’s stated reason, approved number, earlier commitment and responsible queue. Record whether a callback was completed or remains scheduled."
           ]
         }
       ],
@@ -593,6 +677,13 @@
             "A client asks which investment to choose while arranging an appointment. Capture the question for the advisor and give only the approved scheduling response.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
           ]
+        },
+        {
+          "heading": "Keep meeting materials ready for adviser review",
+          "paragraphs": [
+            "An adviser’s client meeting changes date while administrative paperwork is still pending. Update the approved schedule and identify which forms or records need confirmation without circulating restricted information.",
+            "Give the adviser a checklist of the materials received, pending items and the next contact owner. Leave recommendations, products and client decisions with the authorized adviser."
+          ]
         }
       ],
       "questions": [
@@ -638,6 +729,13 @@
           "paragraphs": [
             "A revised title duplicates another page on the site. Flag the overlap with both URLs and ask the SEO owner which page should address the query.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        },
+        {
+          "heading": "Verify a metadata change against the actual published URL",
+          "paragraphs": [
+            "A report lists duplicate titles for both the canonical page and an alternate URL. Check which route the site owner intends to index before preparing a title or link change.",
+            "Return the affected paths, verified canonical and proposed edits. After approval, confirm the live source and record the publication date for later review."
           ]
         }
       ],
@@ -686,6 +784,13 @@
             "A board call and a customer renewal overlap. Prepare the two options, note who would be affected and ask the founder which commitment to protect.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
           ]
+        },
+        {
+          "heading": "Turn an executive request into owned follow-up",
+          "paragraphs": [
+            "A founder forwards a message that needs a decision from two teams. Identify the information needed, responsible contributors and final decision date before drafting the brief.",
+            "Return a concise record with source links, open questions and approved follow-up. Give each action a named owner so the next executive review can focus on decisions."
+          ]
         }
       ],
       "questions": [
@@ -733,6 +838,13 @@
             "A traveler asks to move a flight that is linked to prepaid accommodation. Record the linked reservations and route the change terms to the authorized travel agent.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
           ]
+        },
+        {
+          "heading": "Reconcile a supplier change with the client itinerary",
+          "paragraphs": [
+            "A supplier revises a local pickup time after an itinerary is issued. Check the confirmation, location and time zone, then identify which traveler notices and internal records need updating.",
+            "Return the accurate itinerary and original versus revised references for the travel owner. Keep pricing, exceptions and commitments with authorized staff."
+          ]
         }
       ],
       "questions": [
@@ -777,6 +889,13 @@
           "paragraphs": [
             "The sales dashboard shows a jump in qualified leads after a list import. The assistant compares a sample of imported records with the lifecycle change history and finds that a shared property changed. The handoff shows affected records, the import log, and the baseline definition so the CRM owner can decide whether the report, workflow, or data needs correction.",
             "A weekly review can include completed updates, exceptions by reason, workflow cases awaiting a decision, and the exact source period used for dashboard figures. Keep the meaning of the metric and its reporting filters alongside the result."
+          ]
+        },
+        {
+          "heading": "Test a routing change on representative records",
+          "paragraphs": [
+            "A new form variation should route leads to a different owner only for a specified region. Check the approved workflow and use representative records to verify behavior on both sides of the rule.",
+            "Document tested inputs, outcomes and what the CRM owner still needs to review. Save the approved change reference and review date alongside the workflow."
           ]
         }
       ],
@@ -828,6 +947,13 @@
             "A prospect becomes a customer mid-chat and asks to edit their billing details. Route them to the verified account process and transfer the conversation context safely.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
           ]
+        },
+        {
+          "heading": "Follow a live chat that becomes an email case",
+          "paragraphs": [
+            "A chat agent requests an attachment and the customer sends it later by email. Link the reply to the case and identify which screenshots or files still need review.",
+            "Record the next update window and responsible team. Use the approved reply route and keep restricted attachments in the authorized system."
+          ]
         }
       ],
       "questions": [
@@ -873,6 +999,13 @@
           "paragraphs": [
             "One package has been delivered while a second has not had a scan since dispatch. Respond with both statuses and trigger the agreed carrier follow-up for the missing parcel.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        },
+        {
+          "heading": "Read shipment events before promising an update",
+          "paragraphs": [
+            "An order shows one delivered parcel and another still moving. Confirm the item-to-parcel references and latest carrier status before giving the customer the approved update.",
+            "Keep both tracking references and the promised check-in in the case. Route any replacement or remedy decision to the authorized fulfillment owner."
           ]
         }
       ],
@@ -920,6 +1053,13 @@
             "A platform subtracts refunds on a different date than the store reports revenue. Show the definition difference and reconcile totals before drawing a trend conclusion.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
           ]
+        },
+        {
+          "heading": "Explain why two store totals differ",
+          "paragraphs": [
+            "The order dashboard and payments report use different cutoff times and refund dates. Document the filters and definitions before comparing their figures.",
+            "Give the owner the two dated exports and a short reconciliation of the differences. Identify where a field correction or a reporting decision would change the next review."
+          ]
         }
       ],
       "questions": [
@@ -965,6 +1105,13 @@
           "paragraphs": [
             "An order has a pending payment update from the gateway and a carrier label already printed. Flag it before dispatch and ask the authorized owner to confirm release.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        },
+        {
+          "heading": "Reconcile shipment status with accepted payment",
+          "paragraphs": [
+            "An order is packed, but the payment system has yet to confirm a status change. Compare approved order and shipment records and document the difference for the finance or fulfillment owner.",
+            "Keep the next approved operational action and customer update time in one handoff. The authorized owner decides payment exceptions and fulfillment release."
           ]
         }
       ],
@@ -1012,6 +1159,13 @@
             "A contact appears in three lists but has an unsubscribe on one source. Preserve the restriction while the owner reviews which records should be combined.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
           ]
+        },
+        {
+          "heading": "Clean overlapping contact and archive records",
+          "paragraphs": [
+            "Two contacts have the same name but different organizations and correspondence. Compare accepted identifiers, source dates and retention guidance before preparing a proposed match or archive entry.",
+            "Return the change list with the source references and records that still need an owner’s decision. Preserve links to correspondence the authorized reviewer needs."
+          ]
         }
       ],
       "questions": [
@@ -1058,6 +1212,13 @@
             "An old job title appears in a lead's email signature while the corporate directory lists a new role. Capture both sources and flag uncertainty before changing the record.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
           ]
+        },
+        {
+          "heading": "Attach source dates to prospect corrections",
+          "paragraphs": [
+            "A record says a prospect works for a parent company, but the verified source lists an operating division. Capture the source and observation date before preparing a proposed update.",
+            "Give the lead owner a clean import list and separate uncertain matches for review. Keep existing opportunity ownership visible throughout the change."
+          ]
         }
       ],
       "questions": [
@@ -1102,6 +1263,13 @@
           "paragraphs": [
             "A contact is included on an event list and a prospect list. The CRM also shows that another representative is working the account. The assistant links both sources, pauses the sequence, and asks the named lead owner to decide whether outreach should continue. The updated record shows who made the decision, the active campaign, and any channel preference.",
             "The handoff can include a contact queue, last touch, next action, message version, reply snippet when authorized, and owner. Review exclusions regularly with the campaign lead, especially after imports or changes to assignment logic."
+          ]
+        },
+        {
+          "heading": "Review a pending send when ownership changes",
+          "paragraphs": [
+            "A company enters a new outreach list while its assigned rep has an active conversation. Check the current campaign and account disposition and ask the owner how to handle the overlap.",
+            "Return the approved send status, suppression decision and next task. Review a small sample against the CRM after the campaign update."
           ]
         }
       ],
@@ -1153,6 +1321,13 @@
             "A maintenance message reports a recurring issue but references an old ticket. Link the records and route the unresolved item to the property lead before closing either.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
           ]
+        },
+        {
+          "heading": "Route a tenant message that spans two workstreams",
+          "paragraphs": [
+            "A resident’s note asks about an appointment and raises a property concern. Record the administrative request and link the separate issue to the designated property owner.",
+            "Track when the responsible party accepts the handoff and when the resident expects an approved update. Property and tenancy decisions remain with authorized staff."
+          ]
         }
       ],
       "questions": [
@@ -1199,6 +1374,13 @@
           "paragraphs": [
             "A buyer requests a change after the pick list is issued. Record the request and check the current warehouse state before promising an update.",
             "A handoff is often a change in ownership as well as a status update. Include current facts, source links your team can access and the decision request in the same place. If the answer depends on a third party, note the reply deadline and who owns the next check."
+          ]
+        },
+        {
+          "heading": "Check an order amendment against its release state",
+          "paragraphs": [
+            "A buyer asks to change a quantity after fulfillment has begun. Record the order line and its current state, then confirm which part remains editable under the client’s process.",
+            "Give the owner a short options summary and the previous promise to the buyer. Update the order and customer log after the authorized decision is recorded."
           ]
         }
       ],
