@@ -153,3 +153,5 @@ main:has(.service-layout-title) ::selection {
     font-size: clamp(1.75rem, 7.1vw, 3.2rem);
   }
 }
+
+.sv-legacy-anchor { display: block; height: 0; scroll-margin-top: 7.5rem; }
