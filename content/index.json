@@ -4,6 +4,13 @@
   "posts": [
     {
       "type": "blog",
+      "slug": "virtual-assistant-company",
+      "title": "Virtual Assistant Company",
+      "path": "content/blog/virtual-assistant-company.mdx",
+      "featuredImage": "/blog/images/virtual-assistant-company.webp"
+    },
+    {
+      "type": "blog",
       "slug": "construction-virtual-assistant-bid-coordination",
       "title": "How to Scope Virtual Assistant Support for Construction Bid Coordination",
       "path": "content/blog/construction-virtual-assistant-bid-coordination.mdx",

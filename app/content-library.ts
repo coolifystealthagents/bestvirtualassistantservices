@@ -37,7 +37,7 @@ function articleBody(file: string) {
   const parts = text.split(/^##\s+/m).filter((part) => part.trim());
   return parts.map((part) => {
     const lines = part.split('\n');
-    return { heading: lines.shift()?.trim() || 'Overview', body: lines.join('\n').replace(/^#+\s+/gm, '').trim() };
+    return { heading: lines.shift()?.trim() || 'Overview', body: lines.join('\n').replace(/^#\s+/gm, '').trim() };
   });
 }
 
@@ -64,6 +64,17 @@ function researchSources(file: string): ResearchSource[] {
   }];
 }
 
+function parseKeyTakeaways(value?: string) {
+  const fallback = ['Use a written brief and definition of done.', 'Keep approvals and escalation rules visible.', 'Review quality before expanding the workflow.'];
+  if (!value) return fallback;
+  try {
+    const parsed = JSON.parse(value);
+    return Array.isArray(parsed) && parsed.length && parsed.every((item) => typeof item === 'string') ? parsed : fallback;
+  } catch {
+    return fallback;
+  }
+}
+
 const indexed = readIndex();
 
 export const publishedContentBlogPosts: BlogPost[] = indexed.filter((item) => item.type === 'blog').map((item) => {
@@ -72,7 +83,7 @@ export const publishedContentBlogPosts: BlogPost[] = indexed.filter((item) => it
     slug: item.slug, title: item.title, excerpt: fm.excerpt || 'A practical virtual assistant workflow guide.', published: fm.publishedAt, modified: fm.updatedAt || fm.publishedAt, minutes: Number.parseInt(fm.readingTime || '8', 10),
     featuredImage: item.featuredImage,
     relatedArticles: Array.isArray(fm.relatedArticles) ? fm.relatedArticles : [],
-    keyTakeaways: ['Use a written brief and definition of done.', 'Keep approvals and escalation rules visible.', 'Review quality before expanding the workflow.'],
+    keyTakeaways: parseKeyTakeaways(fm.keyTakeaways),
     sections: articleBody(item.path), faq: [], sources: [{ name: 'NIST small business cybersecurity guidance', url: 'https://www.nist.gov/itl/smallbusinesscyber' }],
   };
 });

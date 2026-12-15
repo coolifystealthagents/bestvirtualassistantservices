@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 export type ArticleNavigationItem = {
   id: string;
@@ -58,18 +58,41 @@ export function ArticleNavigation({ items }: { items: ArticleNavigationItem[] })
     return () => observer.disconnect();
   }, [items]);
 
+  const mobileDetailsRef = useRef<HTMLDetailsElement>(null);
+
+  useEffect(() => {
+    const setHeaderOffset = () => {
+      const header = document.querySelector<HTMLElement>('[data-site-header]');
+      const offset = Math.ceil(header?.getBoundingClientRect().height || 82) + 8;
+      document.documentElement.style.setProperty('--article-sticky-top', `${offset}px`);
+    };
+    setHeaderOffset();
+    window.addEventListener('resize', setHeaderOffset);
+    return () => window.removeEventListener('resize', setHeaderOffset);
+  }, []);
+
   if (!items.length) return null;
 
   return (
     <div className="article-navigation">
-      <aside className="article-sidebar" aria-label="Article sections">
-        <strong>Table of contents</strong>
-        <NavigationLinks items={items} activeId={activeId} onNavigate={setActiveId} />
+      <aside className="article-sidebar owner-full-height-sidebar" aria-label="Article sections">
+        <div className="owner-toc-card">
+          <strong>Table of contents</strong>
+          <nav aria-label="Table of contents">
+            <NavigationLinks items={items} activeId={activeId} onNavigate={setActiveId} />
+          </nav>
+        </div>
+        <div className="owner-consult-card">
+          <p className="eyebrow">Plan the handoff</p>
+          <p className="consult-title">Need help choosing the right role?</p>
+          <p>Tell us what fills your week. We will help you shape a clear starting role.</p>
+          <a className="btn owner-sidebar-cta" href="/contact-us">Contact Us</a>
+        </div>
       </aside>
 
-      <details className="article-navigation-mobile">
+      <details className="article-navigation-mobile" ref={mobileDetailsRef}>
         <summary>Table of contents</summary>
-        <nav aria-label="Article sections on mobile">
+        <nav aria-label="Article sections on mobile" onClick={() => { if (mobileDetailsRef.current) mobileDetailsRef.current.open = false; }}>
           <NavigationLinks items={items} activeId={activeId} onNavigate={setActiveId} />
         </nav>
       </details>
