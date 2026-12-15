@@ -1,0 +1,32 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/virtual-assistant-company.before.md",
+  "before_sha256": "0ed8246a7887bc3829566796b0e58463c0498c64b058162b30a7f0963f71b94f",
+  "audit_path": "publishing/humanizer/virtual-assistant-company.audit.md",
+  "final_sha256": "79ba2f0e42021f8a531531443fcff3237d33510c3993bfb6727e729ab8584400",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Virtual Assistant Company",
+    "Overview of Virtual Assistant Companies: How a Virtual Assistant Company Works",
+    "Benefits of Hiring Remote Talent for U.S. Businesses",
+    "Profiles of Leading Virtual Assistant Companies",
+    "Time Etc",
+    "Magic",
+    "Wing Assistant",
+    "MyOutDesk",
+    "Prialto",
+    "Fancy Hands",
+    "Comparison of Service Models and Pricing",
+    "How to Choose the Right Virtual Assistant Company",
+    "Future Trends in Virtual Assistant Services",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
