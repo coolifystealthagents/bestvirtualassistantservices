@@ -133,7 +133,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
             <p className="sv-intro">{service.desc}</p>
             <div className="sv-actions"><Link className="btn primary" href="/contact-us">{offering ? "Discuss this workflow" : "Find my support ↗"}</Link><a className="btn ghost" href="#what-you-can-delegate">Explore the service</a>{handoff && <a className="sv-text-link" href="#owner-handoff">Owner handoff</a>}</div>
           </div>
-          <figure className="sv-hero-image"><Image src={service.heroImage} alt={service.heroAlt} width={1800} height={1000} priority sizes={offering ? "(max-width: 800px) 90vw, 46vw" : "100vw"}/><figcaption>{service.deliverables.join(' · ')}</figcaption></figure>
+          <figure className="sv-hero-image"><Image src={service.heroImage} alt={service.heroAlt} width={1800} height={1000} priority sizes={offering ? "(max-width: 800px) 90vw, 46vw" : "100vw"}/><figcaption>{offering?.deliverable ?? service.deliverables.join(' · ')}</figcaption></figure>
         </header>
         <nav className="service-layout-nav" aria-label="On this page"><a href="#what-you-can-delegate">Scope</a><a href="#workflow">Workflow</a><a href="#working-example">Worked example</a><a href="#faq">FAQ</a></nav>
 
