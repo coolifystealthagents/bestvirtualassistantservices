@@ -1,6 +1,5 @@
 import { OperatingNotes } from "../OperatingNotes";
 import { confirmedOfferings, type Offering } from '../confirmed-offerings';
-import ScopeExample from '../ScopeExample';
 import guidance from '../review-guidance.json';
 import { editorial } from '../editorial';
 import '../directory-jumps.css';
@@ -138,31 +137,29 @@ export default async function ServicePage({ params }: ServicePageProps) {
         <nav className="service-layout-nav" aria-label="On this page"><a href="#what-you-can-delegate">Scope</a><a href="#workflow">Workflow</a><a href="#working-example">Worked example</a><a href="#faq">FAQ</a></nav>
 
         <section className="container sv-section sv-intro-grid">
-          <div><p className="eyebrow">Less friction. More focus.</p><h2>Good support changes<br/>how the day feels.</h2></div>
-          <div><p className="sv-reveal">{service.problem}</p><p>Start with a clear role, a practical handoff, and an assistant who knows what needs your attention—and what can move forward.</p><Link className="sv-text-link" href="/contact-us">Let’s talk about your workflow ↗</Link></div>
+          <h2>Where this support helps</h2>
+          <div><p className="sv-reveal">{service.problem}</p></div>
         </section>
 
         <section className="sv-section sv-scope" id="what-you-can-delegate"><div className="container">
           {offering && <span id="offering-scope" className="sv-legacy-anchor" />}
-          <div className="sv-section-heading"><div><p className="eyebrow">Support that fits your day</p><h2>Here’s what you<br/>can hand over.</h2></div><p>Choose the responsibilities that matter to your team. We’ll define the tools, handoffs, and approval points together.</p></div>
-          <div className="sv-responsibilities">{service.responsibilities.map((item,i)=><details key={item} className="sv-responsibility" open={i===0}><summary><span>{item}</span><b aria-hidden="true">↗</b></summary><div><p>{service.tasks[i] || service.desc}</p><small>What you’ll receive</small><strong>{service.deliverables[i % service.deliverables.length]}</strong></div></details>)}</div>
+          <div className="sv-section-heading"><h2>What you can delegate</h2></div>
+          <div className="sv-responsibilities">{service.responsibilities.map((item,i)=><details key={item} className="sv-responsibility" open={i===0}><summary><span>{item}</span><b aria-hidden="true">↗</b></summary><div><p>{service.tasks[i] || service.desc}</p></div></details>)}</div>
           <div className="sv-tools"><span>Built around your workflow</span>{service.tools.map(tool=><strong key={tool}>{tool}</strong>)}</div>
         </div></section>
 
-        <section className="container sv-section sv-outcomes"><div className="sv-section-heading"><h2>A clear handoff.<br/>Something tangible back.</h2><p>Know what the work produces and what stays in your hands.</p></div><div className="sv-deliverables">{service.deliverables.map((item,i)=><div key={item}><span className="sv-outcome-symbol" aria-hidden="true">{['↗','✓','↔'][i%3]}</span><h3>{item}</h3><p>{service.qualityControls[i % service.qualityControls.length]}</p></div>)}</div></section>
+        <section className="container sv-section sv-outcomes"><div className="sv-section-heading"><h2>What you’ll receive</h2></div><div className="sv-deliverables">{service.deliverables.map((item,i)=><div key={item}><span className="sv-outcome-symbol" aria-hidden="true">{['↗','✓','↔'][i%3]}</span><h3>{item}</h3><p>{service.qualityControls[i % service.qualityControls.length]}</p></div>)}</div></section>
 
-        <section className="sv-process sv-section" id="workflow"><div className="container sv-process-grid"><div className="sv-process-title"><p className="eyebrow">A thoughtful start</p><h2>From a busy week<br/>to a working rhythm.</h2><p>Start with a focused scope. Review real work together. Build confidence before expanding the role.</p><Link className="btn primary" href="/contact-us">Plan my first handoff ↗</Link></div><div className="sv-steps">{service.firstWeek.map((step,i)=><div className="sv-step" key={step}><span>{['Define the role','Put it into practice','Review together'][i] || 'Keep improving'}</span><h3>{step}</h3><p>{service.workflow[i % service.workflow.length]}</p></div>)}</div></div></section>
+        <section className="sv-process sv-section" id="workflow"><div className="container sv-process-grid"><div className="sv-process-title"><p className="eyebrow">A thoughtful start</p><h2>How the work starts</h2></div><div className="sv-steps">{service.firstWeek.map((step,i)=><div className="sv-step" key={step}><span>{['Define the role','Put it into practice','Review together'][i] || 'Keep improving'}</span><h3>{step}</h3><p>{service.workflow[i % service.workflow.length]}</p></div>)}</div></div></section>
 
         <section className="container sv-section sv-fit"><div><p className="eyebrow">The right fit matters</p><h2>Built for teams<br/>like yours.</h2></div><div>{service.audience.map(item=><p className="sv-fit-line" key={item}><span aria-hidden="true">↗</span>{item}</p>)}</div></section>
 
         <section className="sv-proof"><div className="container"><TestimonialsRail /></div></section>
 
         <section className="container sv-section sv-details-grid"><div><p className="eyebrow">Clear expectations, from day one</p><h2>The details that<br/>make it work.</h2><p>Explore the scope and safeguards before choosing your support.</p></div><div>
-          <DetailList title="The everyday work" items={service.tasks}/>
           <DetailList title="What we’ll need from you" items={service.inputs}/>
-          <DetailList title="How the workflow runs" items={service.workflow}/>
           <DetailList title="Decisions you keep" items={service.boundaries}/>
-          <DetailList title="Quality checks and progress" items={[...service.metrics,...service.qualityControls]}/>
+          <DetailList title="What to track" items={service.metrics}/>
           <DetailList title="Risks and safeguards" items={[...service.risks,...service.controls]}/>
           <DetailList title="Situations we’ll plan for" items={[...service.painPoints,...service.scenarios]}/>
           <details className="sv-detail sv-context"><summary>More about this service<span aria-hidden="true">+</span></summary><div>{offering ? offering.editorial?.sections.slice(0, 2).map(({heading,paragraphs},index)=><section key={heading}><h3>{heading}</h3>{paragraphs.slice(index===0?1:0).map(paragraph=><p key={paragraph}>{paragraph}</p>)}</section>) : service.body.map(paragraph=><p key={paragraph}>{paragraph}</p>)}</div></details>
@@ -177,12 +174,10 @@ export default async function ServicePage({ params }: ServicePageProps) {
             <h2>How a real exception reaches the right owner</h2><p>{offering.example}</p>
             {offering.editorial?.sections.slice(2).map(({heading,paragraphs})=><div key={heading}><h3>{heading}</h3>{paragraphs.map(paragraph=><p key={paragraph}>{paragraph}</p>)}</div>)}
             <span id="offering-handoff" className="sv-legacy-anchor" />
-            <h3>The handoff your team can review</h3><p>{offering.deliverable}</p>
             <h3>Who owns the decision</h3><p>{offering.owner}</p>
-            <ScopeExample id={service.name} />
           </section>
         ) : <OperatingNotes slug={slug} className="container sv-section" />}
-        <section id="faq" className={handoff ? "sv-faq sv-section sv-mapped-faq" : "sv-faq sv-section"}><div className="container sv-details-grid"><h2>A few things<br/>worth asking.</h2><div>{service.faq.map(item=><details className="sv-detail" key={item.q}><summary>{item.q}<span aria-hidden="true">+</span></summary><p>{item.a}</p></details>)}{offering && <span id="offering-faq" className="sv-legacy-anchor" />}<details className="sv-detail"><summary>What should the reviewer check next?<span aria-hidden="true">+</span></summary><p data-redo-review="">{review}</p></details></div></div></section>
+        <section id="faq" className={handoff ? "sv-faq sv-section sv-mapped-faq" : "sv-faq sv-section"}><div className="container sv-details-grid"><h2>Frequently asked questions</h2><div>{service.faq.map(item=><details className="sv-detail" key={item.q}><summary>{item.q}<span aria-hidden="true">+</span></summary><p>{item.a}</p></details>)}{offering && <span id="offering-faq" className="sv-legacy-anchor" />}<details className="sv-detail"><summary>What should the reviewer check next?<span aria-hidden="true">+</span></summary><p data-redo-review="">{review}</p></details></div></div></section>
 
         <section className="container sv-section"><div className="sv-section-heading"><h2>A little more support.</h2><Link className="sv-text-link" href="/services">Explore every service ↗</Link></div><div className="sv-related">{related.map(item=><Link key={item.slug} href={`/services/${item.slug}`}><div><Image src={item.heroImage} alt={item.heroAlt} width={900} height={540} sizes="(max-width:700px) 100vw, 50vw"/></div><h3>{item.name}<span aria-hidden="true">↗</span></h3><p>{item.desc}</p></Link>)}</div></section>
         {offering ? <CTA title="Plan the first handoff" description="Bring a representative task, its approved source and the name of the reviewer." label="Schedule a consultation" /> : <CTA />}
