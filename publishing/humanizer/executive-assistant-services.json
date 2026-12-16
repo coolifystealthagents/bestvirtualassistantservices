@@ -1,0 +1,39 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/executive-assistant-services.before.md",
+  "before_sha256": "2e43608a8cbd73a53c8d266e5529cc8ee39a42c0926ddb5b2b12532b15f6c6fc",
+  "audit_path": "publishing/humanizer/executive-assistant-services.audit.md",
+  "final_sha256": "b6d8a3f55a9e99be25327a72e1c130b7e70a74795770e0f364a16b12f9dc0163",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Executive Assistant Services",
+    "What Are Executive Assistant Services?",
+    "Benefits of Hiring Remote Executive Assistants",
+    "Top Executive Assistant Companies in Key Regions",
+    "Time Etc",
+    "MyOutDesk",
+    "Prialto",
+    "Fancy Hands",
+    "Magic",
+    "Wing Assistant",
+    "Regional options in New Jersey and beyond",
+    "How to Choose the Right Executive Assistant Service",
+    "Tips for Working Effectively with Executive Assistants",
+    "FAQ",
+    "Can a remote executive assistant handle my schedule?",
+    "How much do executive assistant services cost?",
+    "Do I need a full time assistant?",
+    "How do I share private files and logins safely?",
+    "What tasks should I hand over first?",
+    "How do I know if the helper is doing a good job?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
