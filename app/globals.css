@@ -495,3 +495,10 @@ body{overflow-x:clip}
   .article-table{font-size:13px}
   .article-table th,.article-table td{padding:7px 8px}
 }
+
+
+/* Contrast for editorial labels, controls and section headings */
+html:root:has(link[rel="canonical"][href*="/alternatives/"]) body main > div.container.alt-layout > article.alt-article > aside.alt-cta > div > p.alt-label{color:#92a78e!important}
+html:root:has(link[rel="canonical"][href*="/blog/"]) body main > article.section > div.container.article-shell > div.article-content-layout > div.article-body > aside.article-rotation-banner.article-rotation-banner-top > div.owner-banner-panel > div.owner-banner-copy > p.eyebrow{color:#90a289!important}
+html:root:has(link[rel="canonical"][href*="/blog/"]) body main > article.section > div.container.article-shell > div.article-content-layout > div.article-body > section.card.article-card > aside.article-rotation-banner.article-rotation-banner-middle > div.owner-banner-panel > div.owner-banner-copy > p.eyebrow{color:#90a289!important}
+html:root:has(link[rel="canonical"][href*="/blog/"]) body main > article.section > div.container.article-shell > div.article-content-layout > div.article-body > aside.article-rotation-banner.article-rotation-banner-bottom > div.owner-banner-panel > div.owner-banner-copy > p.eyebrow{color:#90a289!important}
