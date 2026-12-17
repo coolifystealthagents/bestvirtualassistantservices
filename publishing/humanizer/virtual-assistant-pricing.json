@@ -1,0 +1,25 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/virtual-assistant-pricing.before.md",
+  "before_sha256": "86e7b46adf192384558d4c8998a43dc84d1f3989e714b0a24ae234802a16e36a",
+  "audit_path": "publishing/humanizer/virtual-assistant-pricing.audit.md",
+  "final_sha256": "08a44a4a86a87a755d3be3fb73840b687614f5459246ce38f8ff32fb1d1a9ec5",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "virtual assistant pricing",
+    "Understanding Virtual Assistant Pricing Models",
+    "Typical Hourly Rates for Virtual Assistants in 2026",
+    "Factors Influencing Virtual Assistant Costs",
+    "How to Budget for Virtual Assistant Services",
+    "Tips to Get the Best Value for Your Investment",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
