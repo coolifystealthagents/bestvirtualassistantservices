@@ -5,5 +5,3 @@
 .bva-category .bva-service-card h4 { font-size: clamp(1.1rem, 2vw, 1.55rem); margin: 0; }
 .sv-owner-handoff { padding-block: clamp(1.25rem, 4vw, 3.5rem); border-block: 1px solid currentColor; }
 .sv-owner-handoff p { max-width: 66ch; line-height: 1.65; }
-.sv-faq.sv-mapped-faq .sv-details-grid { display: block; width: min(90%, 51rem); margin-inline: auto; }
-.sv-mapped-faq h2 { text-align: center; }

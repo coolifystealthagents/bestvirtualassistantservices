@@ -124,27 +124,26 @@ export default async function ServicePage({ params }: ServicePageProps) {
         </>}
 
         <ServiceMotion />
-        <header className="sv-hero">
-          <div className="service-layout-title">
+        <header className="container sv-hero">
+          <div className="sv-hero-copy">
             <Link className="sv-back" href={offering ? "/services#additional-services" : "/services"}>{offering ? "All services" : "← All services"}</Link>
-            <p className="eyebrow">Your next right hand</p>
-            <h1>{handoff?.[0] ?? service.name}</h1></div><div className="container">
+            <h1>{handoff?.[0] ?? service.name}</h1>
             <p className="sv-intro">{service.desc}</p>
-            <div className="sv-actions"><Link className="btn primary" href="/contact-us">{offering ? "Discuss this workflow" : "Find my support ↗"}</Link><a className="btn ghost" href="#what-you-can-delegate">Explore the service</a>{handoff && <a className="sv-text-link" href="#owner-handoff">Owner handoff</a>}</div>
+            <div className="sv-actions"><Link className="btn primary" href="/contact-us">{offering ? "Discuss this workflow" : "Find my support ↗"}</Link><a className="btn secondary" href="#what-you-can-delegate">Explore the service</a>{handoff && <a className="sv-text-link" href="#owner-handoff">Owner handoff</a>}</div>
           </div>
-          <figure className="sv-hero-image"><Image src={service.heroImage} alt={service.heroAlt} width={1800} height={1000} priority sizes={offering ? "(max-width: 800px) 90vw, 46vw" : "100vw"}/><figcaption>{offering?.deliverable ?? service.deliverables.join(' · ')}</figcaption></figure>
+          <figure className="sv-hero-image"><Image src={service.heroImage} alt={service.heroAlt} width={1800} height={1000} priority sizes="(max-width: 900px) 92vw, (max-width: 1408px) 44vw, 620px"/>{!offering && <figcaption>{service.deliverables.join(' · ')}</figcaption>}</figure>
         </header>
-        <nav className="service-layout-nav" aria-label="On this page"><a href="#what-you-can-delegate">Scope</a><a href="#workflow">Workflow</a><a href="#working-example">Worked example</a><a href="#faq">FAQ</a></nav>
+        <nav className="container service-layout-nav" aria-label="On this page"><a href="#what-you-can-delegate">Scope</a><a href="#workflow">Workflow</a><a href="#working-example">Worked example</a><a href="#faq">FAQ</a></nav>
 
         <section className="container sv-section sv-intro-grid">
           <h2>Where this support helps</h2>
-          <div><p className="sv-reveal">{service.problem}</p></div>
+          <div><p className="sv-reveal">{service.problem}</p>{!offering && <ul className="sv-context-points">{service.painPoints.map(point => <li key={point}>{point}</li>)}</ul>}</div>
         </section>
 
         <section className="sv-section sv-scope" id="what-you-can-delegate"><div className="container">
           {offering && <span id="offering-scope" className="sv-legacy-anchor" />}
           <div className="sv-section-heading"><h2>What you can delegate</h2></div>
-          <div className="sv-responsibilities">{service.responsibilities.map((item,i)=><details key={item} className="sv-responsibility" open={i===0}><summary><span>{item}</span><b aria-hidden="true">↗</b></summary><div><p>{service.tasks[i] || service.desc}</p></div></details>)}</div>
+          <div className="sv-responsibilities">{service.responsibilities.map((item,i)=><details key={item} className="sv-responsibility" open={i===0}><summary><span>{item}</span><b aria-hidden="true">+</b></summary><div><p>{service.tasks[i] || service.desc}</p></div></details>)}</div>
           <div className="sv-tools"><span>Built around your workflow</span>{service.tools.map(tool=><strong key={tool}>{tool}</strong>)}</div>
         </div></section>
 

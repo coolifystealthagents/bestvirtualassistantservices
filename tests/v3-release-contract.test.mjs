@@ -137,7 +137,12 @@ test('ten service records expose complete deep-content fields and unique heroes'
   assert.doesNotMatch(servicesIndex, /padStart\(2\s*,\s*['"]0['"]\)/, 'service cards must not use decorative zero-padded numbering');
   assert.doesNotMatch(servicesIndex, /String\(i\s*\+\s*1\)/, 'service cards must not render decorative index labels');
   assert.match(template, /service-landing/);
-  assert.doesNotMatch(template, /service-article-nav|On this page|Read the operating guide/);
+  assert.doesNotMatch(template, /service-article-nav|Read the operating guide/);
+  assert.match(template, /className="container sv-hero"/);
+  assert.match(template, /className="container service-layout-nav" aria-label="On this page"/);
+  for (const anchor of ['what-you-can-delegate', 'workflow', 'working-example', 'faq']) {
+    assert.ok(template.includes(`href="#${anchor}"`), `missing service navigation link to ${anchor}`);
+  }
   assert.match(template, /service\.faq\.map/);
   assert.match(template, /['"]@type['"]:\s*['"]BreadcrumbList['"]/);
   assert.match(template, /['"]@type['"]:\s*['"]FAQPage['"]/);

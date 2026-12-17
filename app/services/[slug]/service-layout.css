@@ -1,173 +1,42 @@
-/* Scoped to service detail routes. Brand typography and existing controls are inherited. */
-main:has(.service-layout-title) {
-  --service-layout-surface: #f2effa;
-  --service-layout-ink: #45327c;
-  --service-layout-rule: color-mix(in srgb, var(--service-layout-ink) 25%, transparent);
-}
-
-main :is(.sv-hero, .confirmed-hero):has(> .service-layout-title) {
-  display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
-  align-items: center;
-  column-gap: clamp(1.25rem, 4.5vw, 4rem);
-  row-gap: clamp(.85rem, 2vw, 1.65rem);
-  min-height: 0;
-}
-
-main .service-layout-title {
-  grid-column: 1 / -1;
-  min-width: 0;
-  padding-block-end: clamp(.65rem, 1.6vw, 1.35rem);
-  border-bottom: 1px solid var(--service-layout-rule);
-}
-
-main :is(.sv-hero, .confirmed-hero) > .service-layout-title h1 {
-  max-width: min(31ch, 100%);
-  margin-block: .32em 0;
-  font-size: clamp(2rem, 5.2vw, 4.6rem);
-  line-height: 1.05;
-  overflow-wrap: anywhere;
-  text-wrap: balance;
-}
-
-main :is(.sv-hero, .confirmed-hero):has(> .service-layout-title) > :not(.service-layout-title) {
-  min-width: 0;
-}
-
-main :is(.sv-hero, .confirmed-hero) > figure:not(.rg-preview) {
-  min-height: 0;
-  aspect-ratio: 4 / 3;
-}
-
-main .service-layout-title > a {
-  text-decoration: underline;
-  text-underline-offset: .2em;
-}
-
-main .service-layout-body {
-  display: grid;
-  grid-template-columns: minmax(9rem, 15%) minmax(0, 1fr);
-  align-items: start;
-  gap: clamp(1.5rem, 4vw, 3.75rem);
-  border-top: 1px solid var(--service-layout-rule);
-  padding-block-start: clamp(1.1rem, 2.5vw, 2.4rem);
-}
-
-main .service-layout-reading {
-  min-width: 0;
-}
-
-main .service-layout-reading > .confirmed-band:first-child {
-  padding-top: 0;
-}
-
-main .service-layout-body > .confirmed-jumps,
-main .service-layout-nav {
+/* Shared individual service route navigation and anchor alignment. */
+.service-landing .service-layout-nav {
   display: flex;
   flex-wrap: wrap;
+  gap: 8px;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #edf2e5;
+}
+
+.service-layout-nav a {
+  flex: 1 1 120px;
+  display: flex;
   align-items: center;
-  gap: .4rem .9rem;
-  padding: .7rem .95rem;
-  border: 1px solid var(--service-layout-rule);
-  border-radius: .65rem;
-  color: var(--service-layout-ink);
-  background: var(--service-layout-surface);
-}
-
-main .service-layout-body > .confirmed-jumps a,
-main .service-layout-nav a {
-  color: inherit;
-  padding: .25rem .18rem;
+  justify-content: center;
+  padding: 10px 14px;
+  min-height: 44px;
+  border-radius: 100px;
+  color: var(--ink);
+  font-size: 15px;
   font-weight: 700;
-  line-height: 1.45;
-  text-decoration: underline;
-  text-underline-offset: .2em;
-}
-
-main .service-layout-nav a:focus-visible,
-main .service-layout-body > .confirmed-jumps a:focus-visible {
-  outline: 2px solid currentColor;
-  outline-offset: 3px;
-}
-
-main .service-layout-nav {
-  width: min(91%, 82rem);
-  margin-inline: auto;
-}
-
-main :is(.service-layout-nav) {
-  position: relative;
-  inset: auto;
-}
-
-main :is(.sv-faq, .confirmed-faq) {
-  width: min(91%, 52rem);
-  max-width: 52rem;
-  margin-inline: auto;
-}
-
-main :is(.sv-faq, .confirmed-faq) h2 {
   text-align: center;
-  text-wrap: balance;
+  transition: background .2s, color .2s;
 }
 
-main .service-layout-reading .confirmed-example {
-  margin-block: clamp(1.15rem, 3vw, 2.6rem);
-  padding: clamp(1.1rem, 3.6vw, 3rem);
-  border: 1px solid var(--service-layout-rule);
-  border-inline-start: 4px solid var(--service-layout-ink);
-  color: var(--service-layout-ink);
-  background: var(--service-layout-surface);
+.service-layout-nav a:hover,
+.service-layout-nav a:focus-visible {
+  background: #254e43;
+  color: #fff;
 }
 
-main :is(.service-layout-reading [id], .service-layout-nav ~ [id], .service-layout-nav ~ * [id]) {
-  scroll-margin-top: 7.5rem;
+.service-landing [id] { scroll-margin-top: 115px; }
+.sv-legacy-anchor { display: block; height: 0; }
+
+@media (max-width: 540px) {
+  .service-layout-nav a { flex-basis: 40%; }
 }
 
-main:has(.service-layout-title) ::selection {
-  color: var(--service-layout-surface);
-  background: var(--service-layout-ink);
-}
-
-@media (min-width: 960px) and (min-height: 450px) {
-  main .service-layout-body > .confirmed-jumps {
-    position: sticky;
-    top: 7rem;
-    flex-direction: column;
-    align-items: flex-start;
-  }
-}
-
-@media (max-width: 959px) {
-  main .service-layout-body {
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
-
-@media (max-width: 720px) {
-  main :is(.sv-hero, .confirmed-hero):has(> .service-layout-title) {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  main :is(.sv-hero, .confirmed-hero) > .service-layout-title h1 {
-    font-size: clamp(1.75rem, 7.1vw, 3.2rem);
-  }
-}
-
-.sv-legacy-anchor { display: block; height: 0; scroll-margin-top: 7.5rem; }
-
-main .sv-hero > .service-layout-title {
-  width: min(1320px, calc(100% - 88px));
-  margin-inline: auto;
-}
-
-main .sv-hero-image::after {
-  inset: 35% 0 0;
-  background: linear-gradient(transparent, #152c25c9 44%, #152c25ef);
-}
-
-@media (max-width: 720px) {
-  main .sv-hero > .service-layout-title {
-    width: calc(100% - 36px);
-  }
+@media (prefers-reduced-motion: reduce) {
+  .service-layout-nav a { transition: none; }
 }
