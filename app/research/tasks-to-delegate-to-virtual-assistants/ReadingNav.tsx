@@ -1,4 +1,3 @@
-// @ts-nocheck
 "use client";
 import {useEffect} from "react";
 export default function ReadingNav(){useEffect(()=>{
@@ -20,9 +19,9 @@ const update=()=>{
  root.style.setProperty('--bar',top+'px')
  let n=0
  heads.forEach((e,j)=>{if(e.getBoundingClientRect().top<=top+(innerWidth<=880?112:54))n=j})
- if(links[n]&&!links[n].hasAttribute('aria-current')){
+ if(links[n]&&!links[n]!.hasAttribute('aria-current')){
   links.forEach(l=>l.removeAttribute('aria-current'))
-  const a=links[n]
+  const a=links[n]!
   a.setAttribute('aria-current','location')
   button.textContent='Contents · '+(a.textContent||'').slice(2).trim()
   if(innerWidth>880){
