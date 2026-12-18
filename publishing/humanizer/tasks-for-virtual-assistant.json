@@ -1,0 +1,26 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/tasks-for-virtual-assistant.before.md",
+  "before_sha256": "e9b9eec43079312d43e7318355ed25a4286aa72d9aea2d0fef1f27e23be64aef",
+  "audit_path": "publishing/humanizer/tasks-for-virtual-assistant.audit.md",
+  "final_sha256": "43148567b3997e4d6b026d2cdfb9fa8a6b6b8d53318dc761066a7c8756725bdc",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Tasks for Virtual Assistant",
+    "Introduction to Tasks for Virtual Assistant",
+    "Common Administrative Tasks Handled by VAs",
+    "Specialized Tasks Across Different Industries",
+    "How to Delegate Tasks Effectively to a VA",
+    "Examples of Task Lists for Different Business Needs",
+    "Tips for Maximizing VA Productivity",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
