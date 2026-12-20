@@ -1,0 +1,15 @@
+# Humanizer audit: virtual-assistant-services-for-small-business
+
+Policy: plain-language-humanizer-2026-12-08. Skill commit: a32f24407364c74c812b43c15926d638bee1e072.
+Before file: publishing/humanizer/virtual-assistant-services-for-small-business.before.md (the first full draft, saved before Humanizer edits).
+
+## Passes run
+1. humanize: rewrote the whole draft in short, everyday words for a grade 3 reader. Split long explanations into one idea per sentence, used direct verbs and natural contractions, and kept each body paragraph to two or three short sentences. Kept the sheet outline headings in order and added the short Sample Task List section between Common Tasks and Affordable Solutions.
+2. audit: read the article from the H1 through References and checked every paragraph. Checked the Humanizer tells: no not-X-but-Y contrasts, no one-line closers, no forced triads, no em or en dashes, no bold labels, no curly quotes, no chatbot residue, and no sales language. Confirmed the task list is a real Markdown table, the six outline sections and References are present, and the prose uses the primary phrase and secondary phrases naturally. Confirmed the two internal links (the executive calendar management service page and the virtual assistant pricing article) keep their targets. Confirmed the illustrative examples and the ten-hour figure are labeled as made up.
+3. final_fix: fixed the remaining paragraph-length issues so every body paragraph has two or three sentences. Combined two short sentences in the Common Tasks opening paragraph, joined two sentences about dedicated and shared plans, and shortened the pay paragraph to three sentences while keeping the Bureau of Labor Statistics median wage of $48,310 for May 2025. Re-ran humanizer_gate metrics on the final file: average sentence words 10.1, estimated grade 3.61, zero sentences over 25 words, 1947 body words.
+
+## Facts preserved
+- The U.S. Bureau of Labor Statistics Occupational Outlook Handbook page "Secretaries and Administrative Assistants" (https://www.bls.gov/ooh/office-and-administrative-support/secretaries-and-administrative-assistants.htm, checked December 19, 2026) lists the duties named in Common Tasks (answer phones, schedule appointments, update event calendars, edit documents, keep records, basic bookkeeping), notes that some administrative assistants work from home as virtual assistants, and gives the May 2025 median annual wage of $48,310. The article labels that figure as staff pay, not freelance prices.
+- The internal service link (/services/executive-calendar-management) matches the required handoff link in the brief and resolves to a service listed in the site directory.
+- The sample task table, the four service-option groups, the selection checklist, the benefit list, and the five examples are practical guidance or clearly labeled illustrations, not measured client results or provider price claims.
+- No facts, names, dates, links, or figures from the first draft were dropped or changed in meaning.

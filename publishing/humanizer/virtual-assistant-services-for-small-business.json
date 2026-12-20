@@ -1,0 +1,27 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/virtual-assistant-services-for-small-business.before.md",
+  "before_sha256": "cc68d59b1dda3ffe1991fd94b5cbaa060557114fd9ab39189219eef4295ccc51",
+  "audit_path": "publishing/humanizer/virtual-assistant-services-for-small-business.audit.md",
+  "final_sha256": "fc9fe7a406b6dda24903ea3b38803443ea876cc8ccde21a160f770adf8ef423f",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Virtual Assistant Services for Small Business",
+    "Introduction to Virtual Assistant Services for Small Businesses",
+    "Common Tasks Outsourced to Virtual Assistants",
+    "Sample Task List for a Small Business Virtual Assistant",
+    "Affordable Virtual Assistant Solutions",
+    "How to Choose the Right Virtual Assistant Service",
+    "Benefits of Using Virtual Assistants for Small Businesses",
+    "Case Studies or Examples of Small Business Success",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
