@@ -1,0 +1,916 @@
+Series,Occupation,Question,Answer,Value,N,Period,Lower bound,Upper bound,Source URL
+Occupations (%),Chief Executives,"Determine Tasks, Priorities and Goals",A lot of freedom,79.84,37,08/2023,52.0615,93.5252,https://www.onetonline.org/link/details/11-1011.00
+Occupations (%),Chief Sustainability Officers,"Determine Tasks, Priorities and Goals",A lot of freedom,51.85,27,08/2021,,,https://www.onetonline.org/link/details/11-1011.03
+Occupations (%),General and Operations Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,72.73,22,08/2023,43.6335,90.1814,https://www.onetonline.org/link/details/11-1021.00
+Occupations (%),Advertising and Promotions Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,73.62,17,08/2026,47.9241,89.4286,https://www.onetonline.org/link/details/11-2011.00
+Occupations (%),Marketing Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,87.63,22,08/2026,54.4818,97.6717,https://www.onetonline.org/link/details/11-2021.00
+Occupations (%),Sales Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,42.86,21,08/2025,,,https://www.onetonline.org/link/details/11-2022.00
+Occupations (%),Public Relations Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,44.44,36,08/2026,,,https://www.onetonline.org/link/details/11-2032.00
+Occupations (%),Administrative Services Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,42.75,45,07/2017,27.0811,60.0229,https://www.onetonline.org/link/details/11-3012.00
+Occupations (%),Facilities Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,66.58,34,08/2024,41.7673,84.6963,https://www.onetonline.org/link/details/11-3013.00
+Occupations (%),Security Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,35.0,20,08/2025,,,https://www.onetonline.org/link/details/11-3013.01
+Occupations (%),Computer and Information Systems Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,83.25,21,07/2016,58.4181,94.6205,https://www.onetonline.org/link/details/11-3021.00
+Occupations (%),Financial Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,55.7,22,08/2022,30.8389,77.9939,https://www.onetonline.org/link/details/11-3031.00
+Occupations (%),Treasurers and Controllers,"Determine Tasks, Priorities and Goals",A lot of freedom,28.0,25,08/2026,,,https://www.onetonline.org/link/details/11-3031.01
+Occupations (%),Investment Fund Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,58.5,29,07/2014,38.1424,76.3221,https://www.onetonline.org/link/details/11-3031.03
+Occupations (%),Industrial Production Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,59.54,45,08/2021,40.0667,76.4091,https://www.onetonline.org/link/details/11-3051.00
+Occupations (%),Geothermal Production Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,74.43,17,07/2011,46.5055,90.6944,https://www.onetonline.org/link/details/11-3051.02
+Occupations (%),Biofuels Production Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,31.18,20,07/2016,12.7524,58.4061,https://www.onetonline.org/link/details/11-3051.03
+Occupations (%),Biomass Power Plant Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,55.45,21,08/2020,27.0012,80.7298,https://www.onetonline.org/link/details/11-3051.04
+Occupations (%),Hydroelectric Production Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,47.66,28,07/2016,29.1506,66.8417,https://www.onetonline.org/link/details/11-3051.06
+Occupations (%),Purchasing Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,42.11,19,08/2023,,,https://www.onetonline.org/link/details/11-3061.00
+Occupations (%),Supply Chain Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,33.33,21,07/2017,,,https://www.onetonline.org/link/details/11-3071.04
+Occupations (%),Compensation and Benefits Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,52.38,21,08/2023,,,https://www.onetonline.org/link/details/11-3111.00
+Occupations (%),Human Resources Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,40.91,22,08/2025,,,https://www.onetonline.org/link/details/11-3121.00
+Occupations (%),Training and Development Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,42.86,28,08/2024,,,https://www.onetonline.org/link/details/11-3131.00
+Occupations (%),Construction Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,35.0,20,08/2025,,,https://www.onetonline.org/link/details/11-9021.00
+Occupations (%),"Education and Childcare Administrators, Preschool and Daycare","Determine Tasks, Priorities and Goals",A lot of freedom,35.42,48,08/2026,,,https://www.onetonline.org/link/details/11-9031.00
+Occupations (%),"Education Administrators, Kindergarten through Secondary","Determine Tasks, Priorities and Goals",A lot of freedom,47.45,42,08/2026,26.2775,69.5776,https://www.onetonline.org/link/details/11-9032.00
+Occupations (%),"Education Administrators, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,72.89,41,08/2018,50.9262,87.4436,https://www.onetonline.org/link/details/11-9033.00
+Occupations (%),Architectural and Engineering Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,59.19,20,08/2020,40.0376,75.9073,https://www.onetonline.org/link/details/11-9041.00
+Occupations (%),Biofuels/Biodiesel Technology and Product Development Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,47.61,35,07/2014,28.9546,66.9574,https://www.onetonline.org/link/details/11-9041.01
+Occupations (%),Food Service Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,30.41,34,08/2025,9.3611,64.8911,https://www.onetonline.org/link/details/11-9051.00
+Occupations (%),Gambling Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,41.25,28,08/2023,22.1744,63.3651,https://www.onetonline.org/link/details/11-9071.00
+Occupations (%),"Entertainment and Recreation Managers, Except Gambling","Determine Tasks, Priorities and Goals",A lot of freedom,64.02,30,08/2026,40.3213,82.4068,https://www.onetonline.org/link/details/11-9072.00
+Occupations (%),Lodging Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,66.15,15,07/2017,31.5152,89.2458,https://www.onetonline.org/link/details/11-9081.00
+Occupations (%),Medical and Health Services Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,39.29,28,08/2022,,,https://www.onetonline.org/link/details/11-9111.00
+Occupations (%),Natural Sciences Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,51.97,23,08/2021,24.6545,78.1565,https://www.onetonline.org/link/details/11-9121.00
+Occupations (%),Clinical Research Coordinators,"Determine Tasks, Priorities and Goals",A lot of freedom,43.57,18,08/2021,16.3069,75.3701,https://www.onetonline.org/link/details/11-9121.01
+Occupations (%),Water Resource Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,27.27,22,08/2020,,,https://www.onetonline.org/link/details/11-9121.02
+Occupations (%),Postmasters and Mail Superintendents,"Determine Tasks, Priorities and Goals",A lot of freedom,24.87,28,07/2016,11.5108,45.7296,https://www.onetonline.org/link/details/11-9131.00
+Occupations (%),"Property, Real Estate, and Community Association Managers","Determine Tasks, Priorities and Goals",A lot of freedom,62.96,27,08/2026,,,https://www.onetonline.org/link/details/11-9141.00
+Occupations (%),Social and Community Service Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,54.04,24,08/2018,31.8463,74.7435,https://www.onetonline.org/link/details/11-9151.00
+Occupations (%),Emergency Management Directors,"Determine Tasks, Priorities and Goals",A lot of freedom,40.91,22,08/2023,,,https://www.onetonline.org/link/details/11-9161.00
+Occupations (%),Funeral Home Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,59.52,19,08/2024,34.0035,80.7610,https://www.onetonline.org/link/details/11-9171.00
+Occupations (%),Fitness and Wellness Coordinators,"Determine Tasks, Priorities and Goals",A lot of freedom,57.69,26,08/2022,,,https://www.onetonline.org/link/details/11-9179.01
+Occupations (%),Spa Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,78.52,13,08/2026,40.4490,95.1654,https://www.onetonline.org/link/details/11-9179.02
+Occupations (%),Regulatory Affairs Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,26.09,23,08/2024,,,https://www.onetonline.org/link/details/11-9199.01
+Occupations (%),Compliance Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,42.2,26,08/2019,20.2525,67.7387,https://www.onetonline.org/link/details/11-9199.02
+Occupations (%),Loss Prevention Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,33.33,21,08/2019,,,https://www.onetonline.org/link/details/11-9199.08
+Occupations (%),Wind Energy Operations Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,58.82,21,08/2021,27.0828,84.5981,https://www.onetonline.org/link/details/11-9199.09
+Occupations (%),Wind Energy Development Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,68.8,18,07/2016,36.6398,89.3684,https://www.onetonline.org/link/details/11-9199.10
+Occupations (%),Brownfield Redevelopment Specialists and Site Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,22.73,22,08/2021,,,https://www.onetonline.org/link/details/11-9199.11
+Occupations (%),"Agents and Business Managers of Artists, Performers, and Athletes","Determine Tasks, Priorities and Goals",A lot of freedom,53.38,21,08/2020,26.6257,78.3198,https://www.onetonline.org/link/details/13-1011.00
+Occupations (%),"Buyers and Purchasing Agents, Farm Products","Determine Tasks, Priorities and Goals",A lot of freedom,97.66,13,08/2026,74.6504,99.8308,https://www.onetonline.org/link/details/13-1021.00
+Occupations (%),"Wholesale and Retail Buyers, Except Farm Products","Determine Tasks, Priorities and Goals",A lot of freedom,18.88,16,08/2026,4.5603,53.1300,https://www.onetonline.org/link/details/13-1022.00
+Occupations (%),"Purchasing Agents, Except Wholesale, Retail, and Farm Products","Determine Tasks, Priorities and Goals",A lot of freedom,45.0,20,08/2025,,,https://www.onetonline.org/link/details/13-1023.00
+Occupations (%),"Claims Adjusters, Examiners, and Investigators","Determine Tasks, Priorities and Goals",A lot of freedom,40.37,46,08/2022,24.9516,57.9673,https://www.onetonline.org/link/details/13-1031.00
+Occupations (%),"Insurance Appraisers, Auto Damage","Determine Tasks, Priorities and Goals",A lot of freedom,61.51,22,07/2016,43.4094,76.9012,https://www.onetonline.org/link/details/13-1032.00
+Occupations (%),Environmental Compliance Inspectors,"Determine Tasks, Priorities and Goals",A lot of freedom,20.0,20,08/2021,,,https://www.onetonline.org/link/details/13-1041.01
+Occupations (%),Equal Opportunity Representatives and Officers,"Determine Tasks, Priorities and Goals",A lot of freedom,65.46,41,07/2015,46.4421,80.5529,https://www.onetonline.org/link/details/13-1041.03
+Occupations (%),Government Property Inspectors and Investigators,"Determine Tasks, Priorities and Goals",A lot of freedom,33.35,18,07/2016,8.5269,72.8722,https://www.onetonline.org/link/details/13-1041.04
+Occupations (%),Coroners,"Determine Tasks, Priorities and Goals",A lot of freedom,30.0,20,08/2024,,,https://www.onetonline.org/link/details/13-1041.06
+Occupations (%),Regulatory Affairs Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,29.63,27,08/2026,,,https://www.onetonline.org/link/details/13-1041.07
+Occupations (%),Customs Brokers,"Determine Tasks, Priorities and Goals",A lot of freedom,25.0,20,08/2026,,,https://www.onetonline.org/link/details/13-1041.08
+Occupations (%),Cost Estimators,"Determine Tasks, Priorities and Goals",A lot of freedom,9.09,22,08/2023,,,https://www.onetonline.org/link/details/13-1051.00
+Occupations (%),Human Resources Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,48.69,38,08/2019,19.6418,78.6508,https://www.onetonline.org/link/details/13-1071.00
+Occupations (%),Labor Relations Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,30.0,20,08/2023,,,https://www.onetonline.org/link/details/13-1075.00
+Occupations (%),Logisticians,"Determine Tasks, Priorities and Goals",A lot of freedom,20.83,24,07/2016,,,https://www.onetonline.org/link/details/13-1081.00
+Occupations (%),Logistics Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,8.7,23,08/2025,,,https://www.onetonline.org/link/details/13-1081.01
+Occupations (%),Logistics Analysts,"Determine Tasks, Priorities and Goals",A lot of freedom,31.82,22,08/2020,,,https://www.onetonline.org/link/details/13-1081.02
+Occupations (%),Project Management Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,39.39,33,08/2026,,,https://www.onetonline.org/link/details/13-1082.00
+Occupations (%),Management Analysts,"Determine Tasks, Priorities and Goals",A lot of freedom,50.0,20,08/2022,,,https://www.onetonline.org/link/details/13-1111.00
+Occupations (%),"Meeting, Convention, and Event Planners","Determine Tasks, Priorities and Goals",A lot of freedom,79.86,25,07/2016,47.0918,94.6427,https://www.onetonline.org/link/details/13-1121.00
+Occupations (%),Fundraisers,"Determine Tasks, Priorities and Goals",A lot of freedom,57.14,21,08/2021,,,https://www.onetonline.org/link/details/13-1131.00
+Occupations (%),"Compensation, Benefits, and Job Analysis Specialists","Determine Tasks, Priorities and Goals",A lot of freedom,23.81,21,08/2024,,,https://www.onetonline.org/link/details/13-1141.00
+Occupations (%),Training and Development Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,39.13,23,08/2022,,,https://www.onetonline.org/link/details/13-1151.00
+Occupations (%),Market Research Analysts and Marketing Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,40.0,20,08/2026,,,https://www.onetonline.org/link/details/13-1161.00
+Occupations (%),Search Marketing Strategists,"Determine Tasks, Priorities and Goals",A lot of freedom,34.78,23,08/2021,,,https://www.onetonline.org/link/details/13-1161.01
+Occupations (%),Business Continuity Planners,"Determine Tasks, Priorities and Goals",A lot of freedom,21.74,23,08/2025,,,https://www.onetonline.org/link/details/13-1199.04
+Occupations (%),Sustainability Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,30.43,23,08/2020,,,https://www.onetonline.org/link/details/13-1199.05
+Occupations (%),Online Merchants,"Determine Tasks, Priorities and Goals",A lot of freedom,51.95,26,07/2014,28.2910,74.7728,https://www.onetonline.org/link/details/13-1199.06
+Occupations (%),Security Management Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,35.0,20,08/2025,,,https://www.onetonline.org/link/details/13-1199.07
+Occupations (%),Accountants and Auditors,"Determine Tasks, Priorities and Goals",A lot of freedom,6.9,29,08/2026,,,https://www.onetonline.org/link/details/13-2011.00
+Occupations (%),Appraisers of Personal and Business Property,"Determine Tasks, Priorities and Goals",A lot of freedom,43.48,23,08/2025,,,https://www.onetonline.org/link/details/13-2022.00
+Occupations (%),Appraisers and Assessors of Real Estate,"Determine Tasks, Priorities and Goals",A lot of freedom,47.83,23,08/2025,,,https://www.onetonline.org/link/details/13-2023.00
+Occupations (%),Budget Analysts,"Determine Tasks, Priorities and Goals",A lot of freedom,65.49,17,08/2024,34.6510,87.1665,https://www.onetonline.org/link/details/13-2031.00
+Occupations (%),Credit Analysts,"Determine Tasks, Priorities and Goals",A lot of freedom,30.0,20,08/2020,,,https://www.onetonline.org/link/details/13-2041.00
+Occupations (%),Personal Financial Advisors,"Determine Tasks, Priorities and Goals",A lot of freedom,44.0,25,08/2024,,,https://www.onetonline.org/link/details/13-2052.00
+Occupations (%),Insurance Underwriters,"Determine Tasks, Priorities and Goals",A lot of freedom,26.67,30,08/2018,,,https://www.onetonline.org/link/details/13-2053.00
+Occupations (%),Financial Examiners,"Determine Tasks, Priorities and Goals",A lot of freedom,9.09,22,08/2020,,,https://www.onetonline.org/link/details/13-2061.00
+Occupations (%),Credit Counselors,"Determine Tasks, Priorities and Goals",A lot of freedom,50.0,30,08/2026,,,https://www.onetonline.org/link/details/13-2071.00
+Occupations (%),Loan Officers,"Determine Tasks, Priorities and Goals",A lot of freedom,58.89,22,08/2020,29.4541,83.0926,https://www.onetonline.org/link/details/13-2072.00
+Occupations (%),"Tax Examiners and Collectors, and Revenue Agents","Determine Tasks, Priorities and Goals",A lot of freedom,43.23,23,08/2022,27.2731,60.7290,https://www.onetonline.org/link/details/13-2081.00
+Occupations (%),Tax Preparers,"Determine Tasks, Priorities and Goals",A lot of freedom,4.76,21,08/2025,,,https://www.onetonline.org/link/details/13-2082.00
+Occupations (%),Financial Quantitative Analysts,"Determine Tasks, Priorities and Goals",A lot of freedom,25.0,20,08/2023,,,https://www.onetonline.org/link/details/13-2099.01
+Occupations (%),"Fraud Examiners, Investigators and Analysts","Determine Tasks, Priorities and Goals",A lot of freedom,29.17,24,08/2026,,,https://www.onetonline.org/link/details/13-2099.04
+Occupations (%),Computer Systems Analysts,"Determine Tasks, Priorities and Goals",A lot of freedom,65.27,24,08/2023,27.9791,90.0931,https://www.onetonline.org/link/details/15-1211.00
+Occupations (%),Health Informatics Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,28.57,21,08/2024,,,https://www.onetonline.org/link/details/15-1211.01
+Occupations (%),Information Security Analysts,"Determine Tasks, Priorities and Goals",A lot of freedom,26.8,24,08/2018,7.9746,60.7337,https://www.onetonline.org/link/details/15-1212.00
+Occupations (%),Computer and Information Research Scientists,"Determine Tasks, Priorities and Goals",A lot of freedom,47.89,17,08/2019,19.5090,77.7030,https://www.onetonline.org/link/details/15-1221.00
+Occupations (%),Computer Network Support Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,38.63,42,07/2014,17.1583,65.6750,https://www.onetonline.org/link/details/15-1231.00
+Occupations (%),Computer Network Architects,"Determine Tasks, Priorities and Goals",A lot of freedom,15.0,20,08/2024,,,https://www.onetonline.org/link/details/15-1241.00
+Occupations (%),Telecommunications Engineering Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,22.58,31,08/2026,,,https://www.onetonline.org/link/details/15-1241.01
+Occupations (%),Database Architects,"Determine Tasks, Priorities and Goals",A lot of freedom,28.57,21,08/2023,,,https://www.onetonline.org/link/details/15-1243.00
+Occupations (%),Data Warehousing Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,17.39,23,08/2018,,,https://www.onetonline.org/link/details/15-1243.01
+Occupations (%),Network and Computer Systems Administrators,"Determine Tasks, Priorities and Goals",A lot of freedom,30.0,30,08/2026,,,https://www.onetonline.org/link/details/15-1244.00
+Occupations (%),Computer Programmers,"Determine Tasks, Priorities and Goals",A lot of freedom,25.14,23,08/2018,5.9951,63.8903,https://www.onetonline.org/link/details/15-1251.00
+Occupations (%),Software Quality Assurance Analysts and Testers,"Determine Tasks, Priorities and Goals",A lot of freedom,11.76,34,08/2022,,,https://www.onetonline.org/link/details/15-1253.00
+Occupations (%),Web Developers,"Determine Tasks, Priorities and Goals",A lot of freedom,20.83,24,07/2017,,,https://www.onetonline.org/link/details/15-1254.00
+Occupations (%),Video Game Designers,"Determine Tasks, Priorities and Goals",A lot of freedom,25.0,20,08/2022,,,https://www.onetonline.org/link/details/15-1255.01
+Occupations (%),Web Administrators,"Determine Tasks, Priorities and Goals",A lot of freedom,40.0,20,08/2018,,,https://www.onetonline.org/link/details/15-1299.01
+Occupations (%),Geographic Information Systems Technologists and Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,34.02,16,08/2026,13.0823,63.8449,https://www.onetonline.org/link/details/15-1299.02
+Occupations (%),Document Management Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,20.0,20,08/2021,,,https://www.onetonline.org/link/details/15-1299.03
+Occupations (%),Penetration Testers,"Determine Tasks, Priorities and Goals",A lot of freedom,30.0,20,08/2026,,,https://www.onetonline.org/link/details/15-1299.04
+Occupations (%),Information Security Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,31.58,19,08/2025,,,https://www.onetonline.org/link/details/15-1299.05
+Occupations (%),Digital Forensics Analysts,"Determine Tasks, Priorities and Goals",A lot of freedom,23.08,26,08/2026,,,https://www.onetonline.org/link/details/15-1299.06
+Occupations (%),Blockchain Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,25.0,16,08/2026,,,https://www.onetonline.org/link/details/15-1299.07
+Occupations (%),Computer Systems Engineers/Architects,"Determine Tasks, Priorities and Goals",A lot of freedom,13.64,22,08/2024,,,https://www.onetonline.org/link/details/15-1299.08
+Occupations (%),Information Technology Project Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,42.86,21,08/2019,,,https://www.onetonline.org/link/details/15-1299.09
+Occupations (%),Actuaries,"Determine Tasks, Priorities and Goals",A lot of freedom,20.59,34,08/2026,,,https://www.onetonline.org/link/details/15-2011.00
+Occupations (%),Mathematicians,"Determine Tasks, Priorities and Goals",A lot of freedom,55.0,20,08/2025,,,https://www.onetonline.org/link/details/15-2021.00
+Occupations (%),Operations Research Analysts,"Determine Tasks, Priorities and Goals",A lot of freedom,28.57,21,08/2024,,,https://www.onetonline.org/link/details/15-2031.00
+Occupations (%),Statisticians,"Determine Tasks, Priorities and Goals",A lot of freedom,23.81,21,08/2024,,,https://www.onetonline.org/link/details/15-2041.00
+Occupations (%),Biostatisticians,"Determine Tasks, Priorities and Goals",A lot of freedom,16.67,24,08/2021,,,https://www.onetonline.org/link/details/15-2041.01
+Occupations (%),Data Scientists,"Determine Tasks, Priorities and Goals",A lot of freedom,16.67,24,08/2026,,,https://www.onetonline.org/link/details/15-2051.00
+Occupations (%),Business Intelligence Analysts,"Determine Tasks, Priorities and Goals",A lot of freedom,36.36,22,08/2024,,,https://www.onetonline.org/link/details/15-2051.01
+Occupations (%),Clinical Data Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,35.0,20,07/2016,,,https://www.onetonline.org/link/details/15-2051.02
+Occupations (%),Bioinformatics Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,25.85,21,07/2014,6.5198,63.5365,https://www.onetonline.org/link/details/15-2099.01
+Occupations (%),"Architects, Except Landscape and Naval","Determine Tasks, Priorities and Goals",A lot of freedom,30.43,23,08/2026,,,https://www.onetonline.org/link/details/17-1011.00
+Occupations (%),Landscape Architects,"Determine Tasks, Priorities and Goals",A lot of freedom,25.0,20,08/2025,,,https://www.onetonline.org/link/details/17-1012.00
+Occupations (%),Cartographers and Photogrammetrists,"Determine Tasks, Priorities and Goals",A lot of freedom,29.28,16,08/2018,8.1169,66.0004,https://www.onetonline.org/link/details/17-1021.00
+Occupations (%),Surveyors,"Determine Tasks, Priorities and Goals",A lot of freedom,0.0,20,08/2023,,,https://www.onetonline.org/link/details/17-1022.00
+Occupations (%),Geodetic Surveyors,"Determine Tasks, Priorities and Goals",A lot of freedom,14.81,27,08/2022,,,https://www.onetonline.org/link/details/17-1022.01
+Occupations (%),Aerospace Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,26.57,13,08/2026,10.7322,52.1345,https://www.onetonline.org/link/details/17-2011.00
+Occupations (%),Agricultural Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,30.0,20,08/2024,,,https://www.onetonline.org/link/details/17-2021.00
+Occupations (%),Bioengineers and Biomedical Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,13.04,23,08/2024,,,https://www.onetonline.org/link/details/17-2031.00
+Occupations (%),Chemical Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,26.09,23,08/2025,,,https://www.onetonline.org/link/details/17-2041.00
+Occupations (%),Civil Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,23.81,21,08/2021,,,https://www.onetonline.org/link/details/17-2051.00
+Occupations (%),Transportation Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,9.09,22,08/2023,,,https://www.onetonline.org/link/details/17-2051.01
+Occupations (%),Water/Wastewater Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,13.04,23,08/2020,,,https://www.onetonline.org/link/details/17-2051.02
+Occupations (%),Computer Hardware Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,20.69,29,08/2021,,,https://www.onetonline.org/link/details/17-2061.00
+Occupations (%),Electrical Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,70.11,19,08/2023,38.1236,89.9255,https://www.onetonline.org/link/details/17-2071.00
+Occupations (%),"Electronics Engineers, Except Computer","Determine Tasks, Priorities and Goals",A lot of freedom,28.77,19,08/2022,11.3193,56.1125,https://www.onetonline.org/link/details/17-2072.00
+Occupations (%),Radio Frequency Identification Device Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,26.72,30,07/2015,11.5942,50.3425,https://www.onetonline.org/link/details/17-2072.01
+Occupations (%),Environmental Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,33.33,21,08/2024,,,https://www.onetonline.org/link/details/17-2081.00
+Occupations (%),Fire-Prevention and Protection Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,23.08,26,08/2025,,,https://www.onetonline.org/link/details/17-2111.02
+Occupations (%),Industrial Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,52.66,23,08/2020,33.1780,71.3594,https://www.onetonline.org/link/details/17-2112.00
+Occupations (%),Human Factors Engineers and Ergonomists,"Determine Tasks, Priorities and Goals",A lot of freedom,55.0,20,08/2024,,,https://www.onetonline.org/link/details/17-2112.01
+Occupations (%),Validation Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,25.0,20,08/2018,,,https://www.onetonline.org/link/details/17-2112.02
+Occupations (%),Manufacturing Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,19.23,26,07/2017,,,https://www.onetonline.org/link/details/17-2112.03
+Occupations (%),Marine Engineers and Naval Architects,"Determine Tasks, Priorities and Goals",A lot of freedom,22.22,18,08/2025,,,https://www.onetonline.org/link/details/17-2121.00
+Occupations (%),Materials Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,28.0,25,08/2026,,,https://www.onetonline.org/link/details/17-2131.00
+Occupations (%),Mechanical Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,49.48,28,08/2024,33.0634,66.0107,https://www.onetonline.org/link/details/17-2141.00
+Occupations (%),Fuel Cell Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,9.09,22,08/2022,,,https://www.onetonline.org/link/details/17-2141.01
+Occupations (%),Automotive Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,38.1,21,08/2022,,,https://www.onetonline.org/link/details/17-2141.02
+Occupations (%),"Mining and Geological Engineers, Including Mining Safety Engineers","Determine Tasks, Priorities and Goals",A lot of freedom,45.3,20,08/2018,18.1909,75.5185,https://www.onetonline.org/link/details/17-2151.00
+Occupations (%),Nuclear Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,19.05,21,08/2024,,,https://www.onetonline.org/link/details/17-2161.00
+Occupations (%),Petroleum Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,62.98,19,08/2020,40.0405,81.2496,https://www.onetonline.org/link/details/17-2171.00
+Occupations (%),"Energy Engineers, Except Wind and Solar","Determine Tasks, Priorities and Goals",A lot of freedom,15.0,20,08/2026,,,https://www.onetonline.org/link/details/17-2199.03
+Occupations (%),Mechatronics Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,47.29,20,08/2022,18.8185,77.6409,https://www.onetonline.org/link/details/17-2199.05
+Occupations (%),Microsystems Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,58.17,18,07/2016,35.8245,77.6052,https://www.onetonline.org/link/details/17-2199.06
+Occupations (%),Photonics Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,34.78,23,08/2018,,,https://www.onetonline.org/link/details/17-2199.07
+Occupations (%),Robotics Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,27.59,29,08/2018,,,https://www.onetonline.org/link/details/17-2199.08
+Occupations (%),Nanosystems Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,25.0,20,08/2023,,,https://www.onetonline.org/link/details/17-2199.09
+Occupations (%),Wind Energy Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,41.35,37,07/2012,27.7981,56.3614,https://www.onetonline.org/link/details/17-2199.10
+Occupations (%),Solar Energy Systems Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,7.14,28,08/2023,,,https://www.onetonline.org/link/details/17-2199.11
+Occupations (%),Architectural and Civil Drafters,"Determine Tasks, Priorities and Goals",A lot of freedom,23.96,20,08/2026,4.7174,66.7207,https://www.onetonline.org/link/details/17-3011.00
+Occupations (%),Electrical and Electronics Drafters,"Determine Tasks, Priorities and Goals",A lot of freedom,20.86,71,08/2022,10.3015,37.6886,https://www.onetonline.org/link/details/17-3012.00
+Occupations (%),Mechanical Drafters,"Determine Tasks, Priorities and Goals",A lot of freedom,9.11,18,08/2026,2.2640,30.2747,https://www.onetonline.org/link/details/17-3013.00
+Occupations (%),Aerospace Engineering and Operations Technologists and Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,11.62,17,08/2019,2.0749,44.9276,https://www.onetonline.org/link/details/17-3021.00
+Occupations (%),Civil Engineering Technologists and Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,26.72,31,07/2017,7.7012,61.4359,https://www.onetonline.org/link/details/17-3022.00
+Occupations (%),Electro-Mechanical and Mechatronics Technologists and Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,19.22,42,08/2022,6.6878,44.1309,https://www.onetonline.org/link/details/17-3024.00
+Occupations (%),Robotics Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,36.36,22,08/2018,,,https://www.onetonline.org/link/details/17-3024.01
+Occupations (%),Environmental Engineering Technologists and Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,22.46,34,07/2014,10.5929,41.4692,https://www.onetonline.org/link/details/17-3025.00
+Occupations (%),Industrial Engineering Technologists and Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,50.73,17,08/2026,24.4787,76.5778,https://www.onetonline.org/link/details/17-3026.00
+Occupations (%),Nanotechnology Engineering Technologists and Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,40.0,20,08/2025,,,https://www.onetonline.org/link/details/17-3026.01
+Occupations (%),Mechanical Engineering Technologists and Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,19.46,34,08/2022,7.1254,43.1997,https://www.onetonline.org/link/details/17-3027.00
+Occupations (%),Automotive Engineering Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,7.41,27,07/2016,,,https://www.onetonline.org/link/details/17-3027.01
+Occupations (%),Calibration Technologists and Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,49.78,15,08/2026,23.2284,76.4546,https://www.onetonline.org/link/details/17-3028.00
+Occupations (%),Non-Destructive Testing Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,9.09,22,08/2023,,,https://www.onetonline.org/link/details/17-3029.01
+Occupations (%),Photonics Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,18.18,22,08/2024,,,https://www.onetonline.org/link/details/17-3029.08
+Occupations (%),Surveying and Mapping Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,25.62,37,08/2026,12.4002,45.6049,https://www.onetonline.org/link/details/17-3031.00
+Occupations (%),Animal Scientists,"Determine Tasks, Priorities and Goals",A lot of freedom,47.83,23,08/2022,,,https://www.onetonline.org/link/details/19-1011.00
+Occupations (%),Food Scientists and Technologists,"Determine Tasks, Priorities and Goals",A lot of freedom,22.73,22,08/2025,,,https://www.onetonline.org/link/details/19-1012.00
+Occupations (%),Soil and Plant Scientists,"Determine Tasks, Priorities and Goals",A lot of freedom,38.1,21,08/2021,,,https://www.onetonline.org/link/details/19-1013.00
+Occupations (%),Biochemists and Biophysicists,"Determine Tasks, Priorities and Goals",A lot of freedom,40.0,20,08/2020,,,https://www.onetonline.org/link/details/19-1021.00
+Occupations (%),Microbiologists,"Determine Tasks, Priorities and Goals",A lot of freedom,27.27,22,08/2024,,,https://www.onetonline.org/link/details/19-1022.00
+Occupations (%),Zoologists and Wildlife Biologists,"Determine Tasks, Priorities and Goals",A lot of freedom,27.59,29,08/2026,,,https://www.onetonline.org/link/details/19-1023.00
+Occupations (%),Bioinformatics Scientists,"Determine Tasks, Priorities and Goals",A lot of freedom,66.37,13,08/2026,38.1907,86.3109,https://www.onetonline.org/link/details/19-1029.01
+Occupations (%),Molecular and Cellular Biologists,"Determine Tasks, Priorities and Goals",A lot of freedom,23.08,26,08/2021,,,https://www.onetonline.org/link/details/19-1029.02
+Occupations (%),Geneticists,"Determine Tasks, Priorities and Goals",A lot of freedom,32.0,25,08/2021,,,https://www.onetonline.org/link/details/19-1029.03
+Occupations (%),Biologists,"Determine Tasks, Priorities and Goals",A lot of freedom,58.17,16,08/2025,26.4790,84.3019,https://www.onetonline.org/link/details/19-1029.04
+Occupations (%),Conservation Scientists,"Determine Tasks, Priorities and Goals",A lot of freedom,17.39,23,08/2022,,,https://www.onetonline.org/link/details/19-1031.00
+Occupations (%),Range Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,34.78,23,08/2026,,,https://www.onetonline.org/link/details/19-1031.02
+Occupations (%),Park Naturalists,"Determine Tasks, Priorities and Goals",A lot of freedom,39.29,28,08/2026,,,https://www.onetonline.org/link/details/19-1031.03
+Occupations (%),Foresters,"Determine Tasks, Priorities and Goals",A lot of freedom,44.9,49,08/2026,,,https://www.onetonline.org/link/details/19-1032.00
+Occupations (%),Epidemiologists,"Determine Tasks, Priorities and Goals",A lot of freedom,57.89,19,08/2023,,,https://www.onetonline.org/link/details/19-1041.00
+Occupations (%),"Medical Scientists, Except Epidemiologists","Determine Tasks, Priorities and Goals",A lot of freedom,32.87,26,08/2021,14.8407,57.9127,https://www.onetonline.org/link/details/19-1042.00
+Occupations (%),Astronomers,"Determine Tasks, Priorities and Goals",A lot of freedom,78.26,23,08/2024,,,https://www.onetonline.org/link/details/19-2011.00
+Occupations (%),Physicists,"Determine Tasks, Priorities and Goals",A lot of freedom,63.33,30,08/2026,,,https://www.onetonline.org/link/details/19-2012.00
+Occupations (%),Atmospheric and Space Scientists,"Determine Tasks, Priorities and Goals",A lot of freedom,15.0,20,08/2024,,,https://www.onetonline.org/link/details/19-2021.00
+Occupations (%),Materials Scientists,"Determine Tasks, Priorities and Goals",A lot of freedom,4.76,21,08/2024,,,https://www.onetonline.org/link/details/19-2032.00
+Occupations (%),"Environmental Scientists and Specialists, Including Health","Determine Tasks, Priorities and Goals",A lot of freedom,18.56,30,08/2023,6.6663,42.0868,https://www.onetonline.org/link/details/19-2041.00
+Occupations (%),Climate Change Policy Analysts,"Determine Tasks, Priorities and Goals",A lot of freedom,30.43,23,08/2021,,,https://www.onetonline.org/link/details/19-2041.01
+Occupations (%),Environmental Restoration Planners,"Determine Tasks, Priorities and Goals",A lot of freedom,42.86,21,08/2021,,,https://www.onetonline.org/link/details/19-2041.02
+Occupations (%),Industrial Ecologists,"Determine Tasks, Priorities and Goals",A lot of freedom,52.17,23,08/2021,,,https://www.onetonline.org/link/details/19-2041.03
+Occupations (%),"Geoscientists, Except Hydrologists and Geographers","Determine Tasks, Priorities and Goals",A lot of freedom,18.52,27,08/2026,,,https://www.onetonline.org/link/details/19-2042.00
+Occupations (%),Hydrologists,"Determine Tasks, Priorities and Goals",A lot of freedom,31.82,22,08/2026,,,https://www.onetonline.org/link/details/19-2043.00
+Occupations (%),Remote Sensing Scientists and Technologists,"Determine Tasks, Priorities and Goals",A lot of freedom,25.0,24,08/2023,,,https://www.onetonline.org/link/details/19-2099.01
+Occupations (%),Economists,"Determine Tasks, Priorities and Goals",A lot of freedom,37.5,24,08/2024,,,https://www.onetonline.org/link/details/19-3011.00
+Occupations (%),Environmental Economists,"Determine Tasks, Priorities and Goals",A lot of freedom,80.77,26,08/2020,,,https://www.onetonline.org/link/details/19-3011.01
+Occupations (%),Survey Researchers,"Determine Tasks, Priorities and Goals",A lot of freedom,19.23,26,08/2025,,,https://www.onetonline.org/link/details/19-3022.00
+Occupations (%),Industrial-Organizational Psychologists,"Determine Tasks, Priorities and Goals",A lot of freedom,57.69,26,08/2023,,,https://www.onetonline.org/link/details/19-3032.00
+Occupations (%),Clinical and Counseling Psychologists,"Determine Tasks, Priorities and Goals",A lot of freedom,72.0,25,08/2024,,,https://www.onetonline.org/link/details/19-3033.00
+Occupations (%),School Psychologists,"Determine Tasks, Priorities and Goals",A lot of freedom,46.15,26,08/2026,,,https://www.onetonline.org/link/details/19-3034.00
+Occupations (%),Neuropsychologists,"Determine Tasks, Priorities and Goals",A lot of freedom,44.0,25,08/2024,,,https://www.onetonline.org/link/details/19-3039.02
+Occupations (%),Clinical Neuropsychologists,"Determine Tasks, Priorities and Goals",A lot of freedom,54.17,24,08/2024,,,https://www.onetonline.org/link/details/19-3039.03
+Occupations (%),Sociologists,"Determine Tasks, Priorities and Goals",A lot of freedom,70.0,20,08/2023,,,https://www.onetonline.org/link/details/19-3041.00
+Occupations (%),Urban and Regional Planners,"Determine Tasks, Priorities and Goals",A lot of freedom,28.0,25,08/2021,,,https://www.onetonline.org/link/details/19-3051.00
+Occupations (%),Anthropologists and Archeologists,"Determine Tasks, Priorities and Goals",A lot of freedom,60.0,20,08/2024,,,https://www.onetonline.org/link/details/19-3091.00
+Occupations (%),Geographers,"Determine Tasks, Priorities and Goals",A lot of freedom,55.0,20,08/2023,,,https://www.onetonline.org/link/details/19-3092.00
+Occupations (%),Historians,"Determine Tasks, Priorities and Goals",A lot of freedom,64.83,21,08/2025,34.0031,86.8286,https://www.onetonline.org/link/details/19-3093.00
+Occupations (%),Political Scientists,"Determine Tasks, Priorities and Goals",A lot of freedom,80.77,26,08/2022,,,https://www.onetonline.org/link/details/19-3094.00
+Occupations (%),Transportation Planners,"Determine Tasks, Priorities and Goals",A lot of freedom,15.0,20,08/2023,,,https://www.onetonline.org/link/details/19-3099.01
+Occupations (%),Agricultural Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,25.08,19,08/2024,7.3133,58.6697,https://www.onetonline.org/link/details/19-4012.00
+Occupations (%),Precision Agriculture Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,34.78,23,08/2023,,,https://www.onetonline.org/link/details/19-4012.01
+Occupations (%),Food Science Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,13.98,17,08/2023,3.1462,44.8332,https://www.onetonline.org/link/details/19-4013.00
+Occupations (%),Biological Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,22.98,16,08/2026,6.8706,54.6869,https://www.onetonline.org/link/details/19-4021.00
+Occupations (%),Chemical Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,1.26,15,08/2021,0.2925,5.2369,https://www.onetonline.org/link/details/19-4031.00
+Occupations (%),"Environmental Science and Protection Technicians, Including Health","Determine Tasks, Priorities and Goals",A lot of freedom,13.64,22,08/2023,,,https://www.onetonline.org/link/details/19-4042.00
+Occupations (%),Nuclear Monitoring Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,30.22,36,07/2014,16.4027,48.8661,https://www.onetonline.org/link/details/19-4051.02
+Occupations (%),Social Science Research Assistants,"Determine Tasks, Priorities and Goals",A lot of freedom,25.94,28,08/2019,10.1997,51.9159,https://www.onetonline.org/link/details/19-4061.00
+Occupations (%),Forest and Conservation Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,36.71,31,08/2018,18.0037,60.5171,https://www.onetonline.org/link/details/19-4071.00
+Occupations (%),Forensic Science Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,28.31,28,08/2023,14.9628,46.9829,https://www.onetonline.org/link/details/19-4092.00
+Occupations (%),Quality Control Analysts,"Determine Tasks, Priorities and Goals",A lot of freedom,50.08,17,08/2020,19.0898,81.0103,https://www.onetonline.org/link/details/19-4099.01
+Occupations (%),Remote Sensing Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,34.42,18,07/2012,11.9972,66.8972,https://www.onetonline.org/link/details/19-4099.03
+Occupations (%),Occupational Health and Safety Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,30.43,23,08/2024,,,https://www.onetonline.org/link/details/19-5011.00
+Occupations (%),Occupational Health and Safety Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,25.0,20,08/2024,,,https://www.onetonline.org/link/details/19-5012.00
+Occupations (%),Substance Abuse and Behavioral Disorder Counselors,"Determine Tasks, Priorities and Goals",A lot of freedom,25.0,24,08/2026,,,https://www.onetonline.org/link/details/21-1011.00
+Occupations (%),"Educational, Guidance, and Career Counselors and Advisors","Determine Tasks, Priorities and Goals",A lot of freedom,32.16,30,08/2024,12.0680,62.0789,https://www.onetonline.org/link/details/21-1012.00
+Occupations (%),Marriage and Family Therapists,"Determine Tasks, Priorities and Goals",A lot of freedom,68.97,29,08/2026,,,https://www.onetonline.org/link/details/21-1013.00
+Occupations (%),Mental Health Counselors,"Determine Tasks, Priorities and Goals",A lot of freedom,64.29,28,08/2025,,,https://www.onetonline.org/link/details/21-1014.00
+Occupations (%),Rehabilitation Counselors,"Determine Tasks, Priorities and Goals",A lot of freedom,60.61,33,08/2026,,,https://www.onetonline.org/link/details/21-1015.00
+Occupations (%),"Child, Family, and School Social Workers","Determine Tasks, Priorities and Goals",A lot of freedom,48.13,20,08/2018,20.9117,76.5009,https://www.onetonline.org/link/details/21-1021.00
+Occupations (%),Healthcare Social Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,29.63,27,08/2021,,,https://www.onetonline.org/link/details/21-1022.00
+Occupations (%),Mental Health and Substance Abuse Social Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,42.49,23,08/2021,22.8457,64.8290,https://www.onetonline.org/link/details/21-1023.00
+Occupations (%),Health Education Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,49.23,21,08/2019,24.1902,74.6556,https://www.onetonline.org/link/details/21-1091.00
+Occupations (%),Probation Officers and Correctional Treatment Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,32.52,35,08/2020,19.4225,49.0597,https://www.onetonline.org/link/details/21-1092.00
+Occupations (%),Social and Human Service Assistants,"Determine Tasks, Priorities and Goals",A lot of freedom,36.16,27,08/2020,14.9982,64.5231,https://www.onetonline.org/link/details/21-1093.00
+Occupations (%),Community Health Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,54.91,16,08/2026,24.7011,81.8882,https://www.onetonline.org/link/details/21-1094.00
+Occupations (%),Clergy,"Determine Tasks, Priorities and Goals",A lot of freedom,58.06,23,08/2023,25.9551,84.5402,https://www.onetonline.org/link/details/21-2011.00
+Occupations (%),"Directors, Religious Activities and Education","Determine Tasks, Priorities and Goals",A lot of freedom,98.08,18,08/2023,93.3990,99.4595,https://www.onetonline.org/link/details/21-2021.00
+Occupations (%),Lawyers,"Determine Tasks, Priorities and Goals",A lot of freedom,84.68,26,08/2024,58.1036,95.6553,https://www.onetonline.org/link/details/23-1011.00
+Occupations (%),Judicial Law Clerks,"Determine Tasks, Priorities and Goals",A lot of freedom,41.43,17,08/2021,17.0771,70.8358,https://www.onetonline.org/link/details/23-1012.00
+Occupations (%),"Administrative Law Judges, Adjudicators, and Hearing Officers","Determine Tasks, Priorities and Goals",A lot of freedom,54.29,35,08/2026,,,https://www.onetonline.org/link/details/23-1021.00
+Occupations (%),"Arbitrators, Mediators, and Conciliators","Determine Tasks, Priorities and Goals",A lot of freedom,65.0,20,08/2024,,,https://www.onetonline.org/link/details/23-1022.00
+Occupations (%),"Judges, Magistrate Judges, and Magistrates","Determine Tasks, Priorities and Goals",A lot of freedom,91.26,20,08/2020,56.6276,98.8161,https://www.onetonline.org/link/details/23-1023.00
+Occupations (%),Paralegals and Legal Assistants,"Determine Tasks, Priorities and Goals",A lot of freedom,46.98,19,08/2024,23.1445,72.2761,https://www.onetonline.org/link/details/23-2011.00
+Occupations (%),"Title Examiners, Abstractors, and Searchers","Determine Tasks, Priorities and Goals",A lot of freedom,53.86,23,08/2026,24.0912,81.1051,https://www.onetonline.org/link/details/23-2093.00
+Occupations (%),"Business Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,71.41,36,08/2019,47.2221,87.4615,https://www.onetonline.org/link/details/25-1011.00
+Occupations (%),"Computer Science Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,74.41,32,08/2019,46.5648,90.6568,https://www.onetonline.org/link/details/25-1021.00
+Occupations (%),"Mathematical Science Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,20.37,41,08/2019,8.0465,42.7940,https://www.onetonline.org/link/details/25-1022.00
+Occupations (%),"Architecture Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,60.32,27,08/2019,39.6370,77.8761,https://www.onetonline.org/link/details/25-1031.00
+Occupations (%),"Engineering Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,80.09,21,08/2019,55.0970,92.9477,https://www.onetonline.org/link/details/25-1032.00
+Occupations (%),"Agricultural Sciences Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,96.97,24,08/2019,89.5948,99.1639,https://www.onetonline.org/link/details/25-1041.00
+Occupations (%),"Biological Science Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,70.93,43,08/2019,44.6652,88.0638,https://www.onetonline.org/link/details/25-1042.00
+Occupations (%),"Forestry and Conservation Science Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,62.65,19,08/2020,35.0273,83.9228,https://www.onetonline.org/link/details/25-1043.00
+Occupations (%),"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,71.9,36,08/2019,48.5024,87.4193,https://www.onetonline.org/link/details/25-1051.00
+Occupations (%),"Chemistry Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,79.42,33,08/2019,55.5889,92.2506,https://www.onetonline.org/link/details/25-1052.00
+Occupations (%),"Environmental Science Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,69.05,52,08/2019,44.8231,85.9687,https://www.onetonline.org/link/details/25-1053.00
+Occupations (%),"Physics Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,84.41,42,08/2019,68.4409,93.1122,https://www.onetonline.org/link/details/25-1054.00
+Occupations (%),"Anthropology and Archeology Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,45.45,22,08/2025,,,https://www.onetonline.org/link/details/25-1061.00
+Occupations (%),"Area, Ethnic, and Cultural Studies Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,62.32,41,08/2019,44.0115,77.6773,https://www.onetonline.org/link/details/25-1062.00
+Occupations (%),"Economics Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,76.76,25,08/2019,46.5848,92.6010,https://www.onetonline.org/link/details/25-1063.00
+Occupations (%),"Geography Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,74.05,38,08/2019,51.5661,88.4411,https://www.onetonline.org/link/details/25-1064.00
+Occupations (%),"Political Science Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,74.86,37,08/2019,52.4802,88.9292,https://www.onetonline.org/link/details/25-1065.00
+Occupations (%),"Psychology Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,66.04,30,08/2019,38.6594,85.7178,https://www.onetonline.org/link/details/25-1066.00
+Occupations (%),"Sociology Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,83.01,34,08/2019,63.6148,93.1777,https://www.onetonline.org/link/details/25-1067.00
+Occupations (%),"Health Specialties Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,66.72,19,08/2019,35.5943,87.9138,https://www.onetonline.org/link/details/25-1071.00
+Occupations (%),"Nursing Instructors and Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,43.07,34,08/2019,21.3640,67.8102,https://www.onetonline.org/link/details/25-1072.00
+Occupations (%),"Education Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,71.41,20,08/2019,39.1313,90.6612,https://www.onetonline.org/link/details/25-1081.00
+Occupations (%),"Library Science Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,97.1,19,08/2019,88.5186,99.3175,https://www.onetonline.org/link/details/25-1082.00
+Occupations (%),"Criminal Justice and Law Enforcement Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,73.09,22,08/2019,42.4761,90.9024,https://www.onetonline.org/link/details/25-1111.00
+Occupations (%),"Law Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,75.0,28,08/2026,,,https://www.onetonline.org/link/details/25-1112.00
+Occupations (%),"Social Work Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,76.18,17,08/2021,46.6940,92.1107,https://www.onetonline.org/link/details/25-1113.00
+Occupations (%),"Art, Drama, and Music Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,54.92,55,08/2019,39.5271,69.4315,https://www.onetonline.org/link/details/25-1121.00
+Occupations (%),"Communications Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,33.33,24,08/2026,,,https://www.onetonline.org/link/details/25-1122.00
+Occupations (%),"English Language and Literature Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,67.66,34,08/2019,38.3654,87.5531,https://www.onetonline.org/link/details/25-1123.00
+Occupations (%),"Foreign Language and Literature Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,57.53,25,08/2019,26.7872,83.3715,https://www.onetonline.org/link/details/25-1124.00
+Occupations (%),"History Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,94.24,22,08/2019,80.9273,98.4392,https://www.onetonline.org/link/details/25-1125.00
+Occupations (%),"Philosophy and Religion Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,71.91,33,08/2019,43.4755,89.4992,https://www.onetonline.org/link/details/25-1126.00
+Occupations (%),"Family and Consumer Sciences Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,62.88,29,08/2019,38.4526,82.1235,https://www.onetonline.org/link/details/25-1192.00
+Occupations (%),"Recreation and Fitness Studies Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,85.27,35,08/2019,66.9070,94.3111,https://www.onetonline.org/link/details/25-1193.00
+Occupations (%),"Career/Technical Education Teachers, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,55.44,43,08/2019,37.8100,71.7993,https://www.onetonline.org/link/details/25-1194.00
+Occupations (%),"Preschool Teachers, Except Special Education","Determine Tasks, Priorities and Goals",A lot of freedom,24.74,31,08/2019,11.3264,45.8238,https://www.onetonline.org/link/details/25-2011.00
+Occupations (%),"Kindergarten Teachers, Except Special Education","Determine Tasks, Priorities and Goals",A lot of freedom,28.62,39,08/2018,14.7633,48.1496,https://www.onetonline.org/link/details/25-2012.00
+Occupations (%),"Elementary School Teachers, Except Special Education","Determine Tasks, Priorities and Goals",A lot of freedom,35.0,21,08/2024,10.8052,70.5238,https://www.onetonline.org/link/details/25-2021.00
+Occupations (%),"Middle School Teachers, Except Special and Career/Technical Education","Determine Tasks, Priorities and Goals",A lot of freedom,72.01,23,08/2024,35.0140,92.4756,https://www.onetonline.org/link/details/25-2022.00
+Occupations (%),"Career/Technical Education Teachers, Middle School","Determine Tasks, Priorities and Goals",A lot of freedom,24.12,26,08/2026,8.9224,50.7835,https://www.onetonline.org/link/details/25-2023.00
+Occupations (%),"Secondary School Teachers, Except Special and Career/Technical Education","Determine Tasks, Priorities and Goals",A lot of freedom,40.3,35,08/2025,29.6645,51.9396,https://www.onetonline.org/link/details/25-2031.00
+Occupations (%),"Career/Technical Education Teachers, Secondary School","Determine Tasks, Priorities and Goals",A lot of freedom,42.86,38,08/2025,25.8495,61.7502,https://www.onetonline.org/link/details/25-2032.00
+Occupations (%),"Special Education Teachers, Preschool","Determine Tasks, Priorities and Goals",A lot of freedom,35.25,24,08/2026,13.6281,65.2676,https://www.onetonline.org/link/details/25-2051.00
+Occupations (%),"Special Education Teachers, Kindergarten","Determine Tasks, Priorities and Goals",A lot of freedom,45.32,26,08/2026,16.8810,77.1880,https://www.onetonline.org/link/details/25-2055.00
+Occupations (%),"Special Education Teachers, Elementary School","Determine Tasks, Priorities and Goals",A lot of freedom,35.53,26,08/2025,15.8461,61.7389,https://www.onetonline.org/link/details/25-2056.00
+Occupations (%),"Special Education Teachers, Middle School","Determine Tasks, Priorities and Goals",A lot of freedom,22.78,28,08/2026,7.8787,50.4356,https://www.onetonline.org/link/details/25-2057.00
+Occupations (%),"Special Education Teachers, Secondary School","Determine Tasks, Priorities and Goals",A lot of freedom,40.4,33,08/2025,18.6955,66.6513,https://www.onetonline.org/link/details/25-2058.00
+Occupations (%),Adapted Physical Education Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,52.38,21,08/2026,,,https://www.onetonline.org/link/details/25-2059.01
+Occupations (%),"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors","Determine Tasks, Priorities and Goals",A lot of freedom,46.1,22,08/2018,22.8075,71.2356,https://www.onetonline.org/link/details/25-3011.00
+Occupations (%),Self-Enrichment Teachers,"Determine Tasks, Priorities and Goals",A lot of freedom,37.78,32,08/2019,11.1522,74.6022,https://www.onetonline.org/link/details/25-3021.00
+Occupations (%),"Substitute Teachers, Short-Term","Determine Tasks, Priorities and Goals",A lot of freedom,38.84,34,08/2025,20.5128,60.9699,https://www.onetonline.org/link/details/25-3031.00
+Occupations (%),Tutors,"Determine Tasks, Priorities and Goals",A lot of freedom,50.0,22,08/2022,,,https://www.onetonline.org/link/details/25-3041.00
+Occupations (%),Archivists,"Determine Tasks, Priorities and Goals",A lot of freedom,22.58,31,08/2024,,,https://www.onetonline.org/link/details/25-4011.00
+Occupations (%),Curators,"Determine Tasks, Priorities and Goals",A lot of freedom,74.29,35,08/2018,54.7008,87.3598,https://www.onetonline.org/link/details/25-4012.00
+Occupations (%),Museum Technicians and Conservators,"Determine Tasks, Priorities and Goals",A lot of freedom,50.0,26,08/2026,,,https://www.onetonline.org/link/details/25-4013.00
+Occupations (%),Librarians and Media Collections Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,18.52,27,08/2026,,,https://www.onetonline.org/link/details/25-4022.00
+Occupations (%),Library Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,48.28,36,07/2017,30.5993,66.3977,https://www.onetonline.org/link/details/25-4031.00
+Occupations (%),Farm and Home Management Educators,"Determine Tasks, Priorities and Goals",A lot of freedom,55.56,27,08/2022,,,https://www.onetonline.org/link/details/25-9021.00
+Occupations (%),Instructional Coordinators,"Determine Tasks, Priorities and Goals",A lot of freedom,34.85,23,08/2018,11.6822,68.3879,https://www.onetonline.org/link/details/25-9031.00
+Occupations (%),"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education","Determine Tasks, Priorities and Goals",A lot of freedom,28.29,22,08/2024,7.3237,66.3344,https://www.onetonline.org/link/details/25-9042.00
+Occupations (%),"Teaching Assistants, Special Education","Determine Tasks, Priorities and Goals",A lot of freedom,0.65,28,08/2025,0.1815,2.3328,https://www.onetonline.org/link/details/25-9043.00
+Occupations (%),"Teaching Assistants, Postsecondary","Determine Tasks, Priorities and Goals",A lot of freedom,39.93,32,07/2016,19.3754,64.7755,https://www.onetonline.org/link/details/25-9044.00
+Occupations (%),Craft Artists,"Determine Tasks, Priorities and Goals",A lot of freedom,65.22,23,08/2025,,,https://www.onetonline.org/link/details/27-1012.00
+Occupations (%),"Fine Artists, Including Painters, Sculptors, and Illustrators","Determine Tasks, Priorities and Goals",A lot of freedom,80.8,17,07/2017,41.1348,96.2063,https://www.onetonline.org/link/details/27-1013.00
+Occupations (%),Special Effects Artists and Animators,"Determine Tasks, Priorities and Goals",A lot of freedom,32.31,20,08/2019,11.1818,64.4181,https://www.onetonline.org/link/details/27-1014.00
+Occupations (%),Commercial and Industrial Designers,"Determine Tasks, Priorities and Goals",A lot of freedom,42.52,18,08/2019,21.7191,66.3624,https://www.onetonline.org/link/details/27-1021.00
+Occupations (%),Fashion Designers,"Determine Tasks, Priorities and Goals",A lot of freedom,30.3,21,08/2024,8.5107,67.0116,https://www.onetonline.org/link/details/27-1022.00
+Occupations (%),Floral Designers,"Determine Tasks, Priorities and Goals",A lot of freedom,9.52,21,08/2026,,,https://www.onetonline.org/link/details/27-1023.00
+Occupations (%),Graphic Designers,"Determine Tasks, Priorities and Goals",A lot of freedom,35.0,20,08/2023,,,https://www.onetonline.org/link/details/27-1024.00
+Occupations (%),Interior Designers,"Determine Tasks, Priorities and Goals",A lot of freedom,20.0,25,08/2024,,,https://www.onetonline.org/link/details/27-1025.00
+Occupations (%),Set and Exhibit Designers,"Determine Tasks, Priorities and Goals",A lot of freedom,33.33,21,08/2021,,,https://www.onetonline.org/link/details/27-1027.00
+Occupations (%),Actors,"Determine Tasks, Priorities and Goals",A lot of freedom,17.14,35,08/2026,,,https://www.onetonline.org/link/details/27-2011.00
+Occupations (%),Producers and Directors,"Determine Tasks, Priorities and Goals",A lot of freedom,45.16,38,08/2022,23.4160,68.9238,https://www.onetonline.org/link/details/27-2012.00
+Occupations (%),Media Programming Directors,"Determine Tasks, Priorities and Goals",A lot of freedom,47.71,19,08/2023,20.1491,76.7434,https://www.onetonline.org/link/details/27-2012.03
+Occupations (%),Talent Directors,"Determine Tasks, Priorities and Goals",A lot of freedom,64.99,20,08/2019,32.6220,87.6806,https://www.onetonline.org/link/details/27-2012.04
+Occupations (%),Media Technical Directors/Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,55.46,17,08/2019,27.9602,79.9828,https://www.onetonline.org/link/details/27-2012.05
+Occupations (%),Athletes and Sports Competitors,"Determine Tasks, Priorities and Goals",A lot of freedom,36.04,24,07/2016,11.3150,71.3361,https://www.onetonline.org/link/details/27-2021.00
+Occupations (%),Coaches and Scouts,"Determine Tasks, Priorities and Goals",A lot of freedom,26.41,39,08/2019,12.3576,47.7264,https://www.onetonline.org/link/details/27-2022.00
+Occupations (%),"Umpires, Referees, and Other Sports Officials","Determine Tasks, Priorities and Goals",A lot of freedom,4.76,21,08/2021,,,https://www.onetonline.org/link/details/27-2023.00
+Occupations (%),Dancers,"Determine Tasks, Priorities and Goals",A lot of freedom,25.8,18,08/2019,9.2754,54.1815,https://www.onetonline.org/link/details/27-2031.00
+Occupations (%),Choreographers,"Determine Tasks, Priorities and Goals",A lot of freedom,33.33,21,08/2024,,,https://www.onetonline.org/link/details/27-2032.00
+Occupations (%),Music Directors and Composers,"Determine Tasks, Priorities and Goals",A lot of freedom,59.87,44,08/2022,34.6597,80.7487,https://www.onetonline.org/link/details/27-2041.00
+Occupations (%),Musicians and Singers,"Determine Tasks, Priorities and Goals",A lot of freedom,13.44,49,08/2022,4.9030,31.8469,https://www.onetonline.org/link/details/27-2042.00
+Occupations (%),"Disc Jockeys, Except Radio","Determine Tasks, Priorities and Goals",A lot of freedom,40.0,25,08/2026,,,https://www.onetonline.org/link/details/27-2091.00
+Occupations (%),Broadcast Announcers and Radio Disc Jockeys,"Determine Tasks, Priorities and Goals",A lot of freedom,24.51,17,08/2025,8.0202,54.7426,https://www.onetonline.org/link/details/27-3011.00
+Occupations (%),"News Analysts, Reporters, and Journalists","Determine Tasks, Priorities and Goals",A lot of freedom,71.31,20,08/2026,47.0348,87.4341,https://www.onetonline.org/link/details/27-3023.00
+Occupations (%),Public Relations Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,13.64,22,08/2022,,,https://www.onetonline.org/link/details/27-3031.00
+Occupations (%),Editors,"Determine Tasks, Priorities and Goals",A lot of freedom,65.03,19,08/2026,31.4949,88.2689,https://www.onetonline.org/link/details/27-3041.00
+Occupations (%),Technical Writers,"Determine Tasks, Priorities and Goals",A lot of freedom,13.84,27,07/2012,4.3776,36.0622,https://www.onetonline.org/link/details/27-3042.00
+Occupations (%),Writers and Authors,"Determine Tasks, Priorities and Goals",A lot of freedom,57.89,19,08/2026,,,https://www.onetonline.org/link/details/27-3043.00
+Occupations (%),"Poets, Lyricists and Creative Writers","Determine Tasks, Priorities and Goals",A lot of freedom,81.82,22,08/2024,,,https://www.onetonline.org/link/details/27-3043.05
+Occupations (%),Interpreters and Translators,"Determine Tasks, Priorities and Goals",A lot of freedom,18.57,19,08/2021,6.3571,43.3739,https://www.onetonline.org/link/details/27-3091.00
+Occupations (%),Court Reporters and Simultaneous Captioners,"Determine Tasks, Priorities and Goals",A lot of freedom,39.13,23,08/2026,,,https://www.onetonline.org/link/details/27-3092.00
+Occupations (%),Audio and Video Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,45.13,22,08/2018,16.7155,77.1156,https://www.onetonline.org/link/details/27-4011.00
+Occupations (%),Broadcast Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,6.24,11,08/2026,0.8776,33.3627,https://www.onetonline.org/link/details/27-4012.00
+Occupations (%),Sound Engineering Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,24.0,25,08/2025,,,https://www.onetonline.org/link/details/27-4014.00
+Occupations (%),Photographers,"Determine Tasks, Priorities and Goals",A lot of freedom,18.18,22,08/2021,,,https://www.onetonline.org/link/details/27-4021.00
+Occupations (%),"Camera Operators, Television, Video, and Film","Determine Tasks, Priorities and Goals",A lot of freedom,15.84,19,08/2019,2.7462,55.6292,https://www.onetonline.org/link/details/27-4031.00
+Occupations (%),Film and Video Editors,"Determine Tasks, Priorities and Goals",A lot of freedom,4.17,20,08/2020,0.8613,17.8604,https://www.onetonline.org/link/details/27-4032.00
+Occupations (%),Chiropractors,"Determine Tasks, Priorities and Goals",A lot of freedom,99.32,18,08/2026,93.6214,99.9307,https://www.onetonline.org/link/details/29-1011.00
+Occupations (%),"Dentists, General","Determine Tasks, Priorities and Goals",A lot of freedom,80.22,20,08/2026,54.1988,93.2917,https://www.onetonline.org/link/details/29-1021.00
+Occupations (%),Oral and Maxillofacial Surgeons,"Determine Tasks, Priorities and Goals",A lot of freedom,44.44,27,08/2026,,,https://www.onetonline.org/link/details/29-1022.00
+Occupations (%),Orthodontists,"Determine Tasks, Priorities and Goals",A lot of freedom,70.18,22,08/2023,42.8753,88.0641,https://www.onetonline.org/link/details/29-1023.00
+Occupations (%),Prosthodontists,"Determine Tasks, Priorities and Goals",A lot of freedom,94.72,15,08/2024,64.9280,99.4269,https://www.onetonline.org/link/details/29-1024.00
+Occupations (%),Dietitians and Nutritionists,"Determine Tasks, Priorities and Goals",A lot of freedom,33.33,30,08/2021,,,https://www.onetonline.org/link/details/29-1031.00
+Occupations (%),Optometrists,"Determine Tasks, Priorities and Goals",A lot of freedom,47.62,21,08/2021,,,https://www.onetonline.org/link/details/29-1041.00
+Occupations (%),Pharmacists,"Determine Tasks, Priorities and Goals",A lot of freedom,14.29,28,08/2026,,,https://www.onetonline.org/link/details/29-1051.00
+Occupations (%),Physician Assistants,"Determine Tasks, Priorities and Goals",A lot of freedom,45.95,37,08/2021,,,https://www.onetonline.org/link/details/29-1071.00
+Occupations (%),Anesthesiologist Assistants,"Determine Tasks, Priorities and Goals",A lot of freedom,7.41,27,08/2026,,,https://www.onetonline.org/link/details/29-1071.01
+Occupations (%),Podiatrists,"Determine Tasks, Priorities and Goals",A lot of freedom,98.78,28,08/2022,94.7147,99.7268,https://www.onetonline.org/link/details/29-1081.00
+Occupations (%),Occupational Therapists,"Determine Tasks, Priorities and Goals",A lot of freedom,59.09,22,08/2021,,,https://www.onetonline.org/link/details/29-1122.00
+Occupations (%),"Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists","Determine Tasks, Priorities and Goals",A lot of freedom,69.57,23,08/2021,,,https://www.onetonline.org/link/details/29-1122.01
+Occupations (%),Physical Therapists,"Determine Tasks, Priorities and Goals",A lot of freedom,47.13,25,08/2020,25.2145,70.2093,https://www.onetonline.org/link/details/29-1123.00
+Occupations (%),Radiation Therapists,"Determine Tasks, Priorities and Goals",A lot of freedom,31.43,36,07/2013,17.9834,48.9315,https://www.onetonline.org/link/details/29-1124.00
+Occupations (%),Recreational Therapists,"Determine Tasks, Priorities and Goals",A lot of freedom,36.84,38,08/2022,,,https://www.onetonline.org/link/details/29-1125.00
+Occupations (%),Respiratory Therapists,"Determine Tasks, Priorities and Goals",A lot of freedom,56.79,15,08/2026,27.3820,82.0854,https://www.onetonline.org/link/details/29-1126.00
+Occupations (%),Speech-Language Pathologists,"Determine Tasks, Priorities and Goals",A lot of freedom,71.59,21,08/2022,38.8012,90.9220,https://www.onetonline.org/link/details/29-1127.00
+Occupations (%),Exercise Physiologists,"Determine Tasks, Priorities and Goals",A lot of freedom,12.0,25,08/2026,,,https://www.onetonline.org/link/details/29-1128.00
+Occupations (%),Art Therapists,"Determine Tasks, Priorities and Goals",A lot of freedom,65.71,35,08/2026,,,https://www.onetonline.org/link/details/29-1129.01
+Occupations (%),Music Therapists,"Determine Tasks, Priorities and Goals",A lot of freedom,46.15,26,08/2021,,,https://www.onetonline.org/link/details/29-1129.02
+Occupations (%),Veterinarians,"Determine Tasks, Priorities and Goals",A lot of freedom,47.48,24,08/2020,27.4804,68.3199,https://www.onetonline.org/link/details/29-1131.00
+Occupations (%),Registered Nurses,"Determine Tasks, Priorities and Goals",A lot of freedom,39.24,34,08/2021,17.6120,66.1134,https://www.onetonline.org/link/details/29-1141.00
+Occupations (%),Acute Care Nurses,"Determine Tasks, Priorities and Goals",A lot of freedom,33.33,21,08/2025,,,https://www.onetonline.org/link/details/29-1141.01
+Occupations (%),Advanced Practice Psychiatric Nurses,"Determine Tasks, Priorities and Goals",A lot of freedom,40.91,22,08/2023,,,https://www.onetonline.org/link/details/29-1141.02
+Occupations (%),Critical Care Nurses,"Determine Tasks, Priorities and Goals",A lot of freedom,28.57,28,08/2021,,,https://www.onetonline.org/link/details/29-1141.03
+Occupations (%),Clinical Nurse Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,42.86,21,08/2025,,,https://www.onetonline.org/link/details/29-1141.04
+Occupations (%),Nurse Anesthetists,"Determine Tasks, Priorities and Goals",A lot of freedom,55.56,27,08/2021,,,https://www.onetonline.org/link/details/29-1151.00
+Occupations (%),Nurse Midwives,"Determine Tasks, Priorities and Goals",A lot of freedom,33.33,33,08/2021,,,https://www.onetonline.org/link/details/29-1161.00
+Occupations (%),Nurse Practitioners,"Determine Tasks, Priorities and Goals",A lot of freedom,39.13,23,08/2021,,,https://www.onetonline.org/link/details/29-1171.00
+Occupations (%),Audiologists,"Determine Tasks, Priorities and Goals",A lot of freedom,31.82,22,08/2021,,,https://www.onetonline.org/link/details/29-1181.00
+Occupations (%),Anesthesiologists,"Determine Tasks, Priorities and Goals",A lot of freedom,24.03,20,08/2026,10.4878,46.0737,https://www.onetonline.org/link/details/29-1211.00
+Occupations (%),Dermatologists,"Determine Tasks, Priorities and Goals",A lot of freedom,83.16,26,08/2021,40.7281,97.2611,https://www.onetonline.org/link/details/29-1213.00
+Occupations (%),Emergency Medicine Physicians,"Determine Tasks, Priorities and Goals",A lot of freedom,40.0,30,08/2025,,,https://www.onetonline.org/link/details/29-1214.00
+Occupations (%),Family Medicine Physicians,"Determine Tasks, Priorities and Goals",A lot of freedom,71.46,21,08/2020,42.9802,89.2695,https://www.onetonline.org/link/details/29-1215.00
+Occupations (%),Neurologists,"Determine Tasks, Priorities and Goals",A lot of freedom,85.35,21,07/2012,55.5896,96.4442,https://www.onetonline.org/link/details/29-1217.00
+Occupations (%),Obstetricians and Gynecologists,"Determine Tasks, Priorities and Goals",A lot of freedom,80.91,18,08/2023,50.6843,94.5894,https://www.onetonline.org/link/details/29-1218.00
+Occupations (%),"Pediatricians, General","Determine Tasks, Priorities and Goals",A lot of freedom,58.42,21,08/2020,24.3889,85.9545,https://www.onetonline.org/link/details/29-1221.00
+Occupations (%),"Physicians, Pathologists","Determine Tasks, Priorities and Goals",A lot of freedom,55.69,24,08/2020,35.7470,73.9471,https://www.onetonline.org/link/details/29-1222.00
+Occupations (%),Psychiatrists,"Determine Tasks, Priorities and Goals",A lot of freedom,27.06,17,08/2026,9.5662,56.5455,https://www.onetonline.org/link/details/29-1223.00
+Occupations (%),Radiologists,"Determine Tasks, Priorities and Goals",A lot of freedom,50.01,22,08/2023,26.6929,73.3186,https://www.onetonline.org/link/details/29-1224.00
+Occupations (%),Allergists and Immunologists,"Determine Tasks, Priorities and Goals",A lot of freedom,51.95,27,08/2022,28.6594,74.4264,https://www.onetonline.org/link/details/29-1229.01
+Occupations (%),Hospitalists,"Determine Tasks, Priorities and Goals",A lot of freedom,40.0,25,08/2021,,,https://www.onetonline.org/link/details/29-1229.02
+Occupations (%),Urologists,"Determine Tasks, Priorities and Goals",A lot of freedom,97.91,15,08/2023,92.3143,99.4570,https://www.onetonline.org/link/details/29-1229.03
+Occupations (%),Physical Medicine and Rehabilitation Physicians,"Determine Tasks, Priorities and Goals",A lot of freedom,56.0,25,08/2026,,,https://www.onetonline.org/link/details/29-1229.04
+Occupations (%),Preventive Medicine Physicians,"Determine Tasks, Priorities and Goals",A lot of freedom,36.84,19,08/2023,,,https://www.onetonline.org/link/details/29-1229.05
+Occupations (%),Sports Medicine Physicians,"Determine Tasks, Priorities and Goals",A lot of freedom,29.03,31,08/2026,,,https://www.onetonline.org/link/details/29-1229.06
+Occupations (%),Acupuncturists,"Determine Tasks, Priorities and Goals",A lot of freedom,77.78,27,08/2025,,,https://www.onetonline.org/link/details/29-1291.00
+Occupations (%),Dental Hygienists,"Determine Tasks, Priorities and Goals",A lot of freedom,29.23,17,08/2021,9.5362,61.8150,https://www.onetonline.org/link/details/29-1292.00
+Occupations (%),Naturopathic Physicians,"Determine Tasks, Priorities and Goals",A lot of freedom,60.0,25,08/2021,,,https://www.onetonline.org/link/details/29-1299.01
+Occupations (%),Orthoptists,"Determine Tasks, Priorities and Goals",A lot of freedom,36.36,33,08/2026,,,https://www.onetonline.org/link/details/29-1299.02
+Occupations (%),Medical and Clinical Laboratory Technologists,"Determine Tasks, Priorities and Goals",A lot of freedom,23.31,32,08/2025,9.7485,46.1136,https://www.onetonline.org/link/details/29-2011.00
+Occupations (%),Cytogenetic Technologists,"Determine Tasks, Priorities and Goals",A lot of freedom,10.0,20,08/2026,,,https://www.onetonline.org/link/details/29-2011.01
+Occupations (%),Cytotechnologists,"Determine Tasks, Priorities and Goals",A lot of freedom,22.73,22,08/2021,,,https://www.onetonline.org/link/details/29-2011.02
+Occupations (%),Histotechnologists,"Determine Tasks, Priorities and Goals",A lot of freedom,14.29,21,08/2024,,,https://www.onetonline.org/link/details/29-2011.04
+Occupations (%),Medical and Clinical Laboratory Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,32.86,21,08/2026,12.7847,62.0325,https://www.onetonline.org/link/details/29-2012.00
+Occupations (%),Histology Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,4.17,24,08/2025,,,https://www.onetonline.org/link/details/29-2012.01
+Occupations (%),Cardiovascular Technologists and Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,45.01,34,07/2014,21.8789,70.5215,https://www.onetonline.org/link/details/29-2031.00
+Occupations (%),Diagnostic Medical Sonographers,"Determine Tasks, Priorities and Goals",A lot of freedom,18.38,22,08/2026,3.9886,54.9667,https://www.onetonline.org/link/details/29-2032.00
+Occupations (%),Nuclear Medicine Technologists,"Determine Tasks, Priorities and Goals",A lot of freedom,49.83,39,07/2013,32.8837,66.8177,https://www.onetonline.org/link/details/29-2033.00
+Occupations (%),Radiologic Technologists and Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,25.0,28,08/2026,,,https://www.onetonline.org/link/details/29-2034.00
+Occupations (%),Magnetic Resonance Imaging Technologists,"Determine Tasks, Priorities and Goals",A lot of freedom,34.78,23,08/2023,,,https://www.onetonline.org/link/details/29-2035.00
+Occupations (%),Medical Dosimetrists,"Determine Tasks, Priorities and Goals",A lot of freedom,45.0,20,08/2024,,,https://www.onetonline.org/link/details/29-2036.00
+Occupations (%),Paramedics,"Determine Tasks, Priorities and Goals",A lot of freedom,25.81,31,08/2026,,,https://www.onetonline.org/link/details/29-2043.00
+Occupations (%),Dietetic Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,47.1,16,08/2021,23.5318,72.0368,https://www.onetonline.org/link/details/29-2051.00
+Occupations (%),Pharmacy Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,7.71,27,08/2021,1.9051,26.4447,https://www.onetonline.org/link/details/29-2052.00
+Occupations (%),Psychiatric Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,39.07,22,08/2023,23.0660,57.8387,https://www.onetonline.org/link/details/29-2053.00
+Occupations (%),Surgical Technologists,"Determine Tasks, Priorities and Goals",A lot of freedom,25.72,19,08/2026,9.7327,52.6634,https://www.onetonline.org/link/details/29-2055.00
+Occupations (%),Veterinary Technologists and Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,27.61,33,08/2020,14.3341,46.5039,https://www.onetonline.org/link/details/29-2056.00
+Occupations (%),Ophthalmic Medical Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,13.64,22,08/2020,,,https://www.onetonline.org/link/details/29-2057.00
+Occupations (%),Licensed Practical and Licensed Vocational Nurses,"Determine Tasks, Priorities and Goals",A lot of freedom,38.06,36,08/2021,24.6957,53.5181,https://www.onetonline.org/link/details/29-2061.00
+Occupations (%),Medical Records Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,43.27,26,08/2026,19.8643,70.1275,https://www.onetonline.org/link/details/29-2072.00
+Occupations (%),"Opticians, Dispensing","Determine Tasks, Priorities and Goals",A lot of freedom,25.0,24,08/2022,,,https://www.onetonline.org/link/details/29-2081.00
+Occupations (%),Orthotists and Prosthetists,"Determine Tasks, Priorities and Goals",A lot of freedom,42.86,21,08/2024,,,https://www.onetonline.org/link/details/29-2091.00
+Occupations (%),Hearing Aid Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,31.31,17,08/2020,8.5951,68.8461,https://www.onetonline.org/link/details/29-2092.00
+Occupations (%),Neurodiagnostic Technologists,"Determine Tasks, Priorities and Goals",A lot of freedom,19.35,31,08/2022,,,https://www.onetonline.org/link/details/29-2099.01
+Occupations (%),Ophthalmic Medical Technologists,"Determine Tasks, Priorities and Goals",A lot of freedom,20.0,20,08/2020,,,https://www.onetonline.org/link/details/29-2099.05
+Occupations (%),Patient Representatives,"Determine Tasks, Priorities and Goals",A lot of freedom,26.92,26,08/2026,,,https://www.onetonline.org/link/details/29-2099.08
+Occupations (%),Athletic Trainers,"Determine Tasks, Priorities and Goals",A lot of freedom,29.53,19,08/2021,6.9796,70.0585,https://www.onetonline.org/link/details/29-9091.00
+Occupations (%),Genetic Counselors,"Determine Tasks, Priorities and Goals",A lot of freedom,28.57,21,08/2026,,,https://www.onetonline.org/link/details/29-9092.00
+Occupations (%),Midwives,"Determine Tasks, Priorities and Goals",A lot of freedom,47.81,22,08/2021,29.4660,66.7699,https://www.onetonline.org/link/details/29-9099.01
+Occupations (%),Home Health Aides,"Determine Tasks, Priorities and Goals",A lot of freedom,18.96,15,08/2026,3.2786,61.7455,https://www.onetonline.org/link/details/31-1121.00
+Occupations (%),Personal Care Aides,"Determine Tasks, Priorities and Goals",A lot of freedom,12.44,24,08/2023,3.6911,34.4901,https://www.onetonline.org/link/details/31-1122.00
+Occupations (%),Nursing Assistants,"Determine Tasks, Priorities and Goals",A lot of freedom,31.42,29,08/2020,11.9766,60.6664,https://www.onetonline.org/link/details/31-1131.00
+Occupations (%),Orderlies,"Determine Tasks, Priorities and Goals",A lot of freedom,20.29,31,07/2016,8.9492,39.7319,https://www.onetonline.org/link/details/31-1132.00
+Occupations (%),Psychiatric Aides,"Determine Tasks, Priorities and Goals",A lot of freedom,35.32,19,08/2023,15.9777,61.0672,https://www.onetonline.org/link/details/31-1133.00
+Occupations (%),Occupational Therapy Assistants,"Determine Tasks, Priorities and Goals",A lot of freedom,65.04,20,08/2022,31.4356,88.3046,https://www.onetonline.org/link/details/31-2011.00
+Occupations (%),Occupational Therapy Aides,"Determine Tasks, Priorities and Goals",A lot of freedom,10.63,18,08/2020,2.8891,32.2193,https://www.onetonline.org/link/details/31-2012.00
+Occupations (%),Physical Therapist Assistants,"Determine Tasks, Priorities and Goals",A lot of freedom,49.51,20,08/2020,18.6807,80.7188,https://www.onetonline.org/link/details/31-2021.00
+Occupations (%),Physical Therapist Aides,"Determine Tasks, Priorities and Goals",A lot of freedom,12.72,21,08/2023,3.5871,36.3242,https://www.onetonline.org/link/details/31-2022.00
+Occupations (%),Massage Therapists,"Determine Tasks, Priorities and Goals",A lot of freedom,57.14,28,08/2026,,,https://www.onetonline.org/link/details/31-9011.00
+Occupations (%),Dental Assistants,"Determine Tasks, Priorities and Goals",A lot of freedom,8.05,19,08/2021,1.6392,31.4848,https://www.onetonline.org/link/details/31-9091.00
+Occupations (%),Medical Assistants,"Determine Tasks, Priorities and Goals",A lot of freedom,19.61,19,08/2021,6.6776,45.4124,https://www.onetonline.org/link/details/31-9092.00
+Occupations (%),Medical Equipment Preparers,"Determine Tasks, Priorities and Goals",A lot of freedom,47.57,16,08/2026,24.4765,71.7492,https://www.onetonline.org/link/details/31-9093.00
+Occupations (%),Pharmacy Aides,"Determine Tasks, Priorities and Goals",A lot of freedom,0.66,15,08/2026,0.0624,6.5185,https://www.onetonline.org/link/details/31-9095.00
+Occupations (%),Veterinary Assistants and Laboratory Animal Caretakers,"Determine Tasks, Priorities and Goals",A lot of freedom,17.87,24,08/2020,4.9754,47.4905,https://www.onetonline.org/link/details/31-9096.00
+Occupations (%),Phlebotomists,"Determine Tasks, Priorities and Goals",A lot of freedom,25.0,24,08/2026,,,https://www.onetonline.org/link/details/31-9097.00
+Occupations (%),Speech-Language Pathology Assistants,"Determine Tasks, Priorities and Goals",A lot of freedom,41.53,17,08/2022,16.6383,71.6551,https://www.onetonline.org/link/details/31-9099.01
+Occupations (%),Endoscopy Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,23.08,26,08/2023,,,https://www.onetonline.org/link/details/31-9099.02
+Occupations (%),First-Line Supervisors of Correctional Officers,"Determine Tasks, Priorities and Goals",A lot of freedom,40.23,28,08/2020,23.6500,59.3999,https://www.onetonline.org/link/details/33-1011.00
+Occupations (%),First-Line Supervisors of Police and Detectives,"Determine Tasks, Priorities and Goals",A lot of freedom,48.72,30,08/2024,20.3464,77.9490,https://www.onetonline.org/link/details/33-1012.00
+Occupations (%),First-Line Supervisors of Firefighting and Prevention Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,47.46,17,08/2026,27.3713,68.4002,https://www.onetonline.org/link/details/33-1021.00
+Occupations (%),First-Line Supervisors of Security Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,72.27,21,08/2025,31.5741,93.6357,https://www.onetonline.org/link/details/33-1091.00
+Occupations (%),Firefighters,"Determine Tasks, Priorities and Goals",A lot of freedom,8.95,28,08/2026,1.1382,45.6504,https://www.onetonline.org/link/details/33-2011.00
+Occupations (%),Fire Inspectors and Investigators,"Determine Tasks, Priorities and Goals",A lot of freedom,70.93,44,08/2022,46.1747,87.4015,https://www.onetonline.org/link/details/33-2021.00
+Occupations (%),Forest Fire Inspectors and Prevention Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,35.49,18,08/2019,10.3902,72.2966,https://www.onetonline.org/link/details/33-2022.00
+Occupations (%),Bailiffs,"Determine Tasks, Priorities and Goals",A lot of freedom,14.21,17,08/2020,1.8609,59.1241,https://www.onetonline.org/link/details/33-3011.00
+Occupations (%),Correctional Officers and Jailers,"Determine Tasks, Priorities and Goals",A lot of freedom,40.94,28,08/2023,16.9872,70.1389,https://www.onetonline.org/link/details/33-3012.00
+Occupations (%),Detectives and Criminal Investigators,"Determine Tasks, Priorities and Goals",A lot of freedom,23.32,22,08/2026,9.1969,47.7423,https://www.onetonline.org/link/details/33-3021.00
+Occupations (%),Police Identification and Records Officers,"Determine Tasks, Priorities and Goals",A lot of freedom,48.1,21,08/2025,24.0936,73.0164,https://www.onetonline.org/link/details/33-3021.02
+Occupations (%),Intelligence Analysts,"Determine Tasks, Priorities and Goals",A lot of freedom,30.43,23,08/2024,,,https://www.onetonline.org/link/details/33-3021.06
+Occupations (%),Fish and Game Wardens,"Determine Tasks, Priorities and Goals",A lot of freedom,42.48,20,08/2026,20.5458,67.8359,https://www.onetonline.org/link/details/33-3031.00
+Occupations (%),Police and Sheriff's Patrol Officers,"Determine Tasks, Priorities and Goals",A lot of freedom,31.28,40,08/2026,19.2714,46.4571,https://www.onetonline.org/link/details/33-3051.00
+Occupations (%),Customs and Border Protection Officers,"Determine Tasks, Priorities and Goals",A lot of freedom,25.65,27,07/2012,12.2117,46.1150,https://www.onetonline.org/link/details/33-3051.04
+Occupations (%),Animal Control Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,38.46,26,08/2025,,,https://www.onetonline.org/link/details/33-9011.00
+Occupations (%),Private Detectives and Investigators,"Determine Tasks, Priorities and Goals",A lot of freedom,59.99,35,07/2015,37.4268,78.9873,https://www.onetonline.org/link/details/33-9021.00
+Occupations (%),Gambling Surveillance Officers and Gambling Investigators,"Determine Tasks, Priorities and Goals",A lot of freedom,40.51,31,08/2019,25.6960,57.2780,https://www.onetonline.org/link/details/33-9031.00
+Occupations (%),Security Guards,"Determine Tasks, Priorities and Goals",A lot of freedom,68.04,20,08/2023,38.1321,88.0299,https://www.onetonline.org/link/details/33-9032.00
+Occupations (%),Crossing Guards and Flaggers,"Determine Tasks, Priorities and Goals",A lot of freedom,47.34,29,07/2016,30.2428,65.0885,https://www.onetonline.org/link/details/33-9091.00
+Occupations (%),"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers","Determine Tasks, Priorities and Goals",A lot of freedom,26.75,32,08/2020,11.3077,51.1220,https://www.onetonline.org/link/details/33-9092.00
+Occupations (%),Transportation Security Screeners,"Determine Tasks, Priorities and Goals",A lot of freedom,3.7,27,06/2009,,,https://www.onetonline.org/link/details/33-9093.00
+Occupations (%),School Bus Monitors,"Determine Tasks, Priorities and Goals",A lot of freedom,34.75,37,08/2026,14.4183,62.7329,https://www.onetonline.org/link/details/33-9094.00
+Occupations (%),Retail Loss Prevention Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,24.66,30,07/2014,4.6677,68.6366,https://www.onetonline.org/link/details/33-9099.02
+Occupations (%),Chefs and Head Cooks,"Determine Tasks, Priorities and Goals",A lot of freedom,4.17,24,08/2025,,,https://www.onetonline.org/link/details/35-1011.00
+Occupations (%),First-Line Supervisors of Food Preparation and Serving Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,13.63,25,08/2025,3.6535,39.6292,https://www.onetonline.org/link/details/35-1012.00
+Occupations (%),"Cooks, Fast Food","Determine Tasks, Priorities and Goals",A lot of freedom,15.41,35,08/2026,5.4738,36.4314,https://www.onetonline.org/link/details/35-2011.00
+Occupations (%),"Cooks, Institution and Cafeteria","Determine Tasks, Priorities and Goals",A lot of freedom,37.63,49,08/2019,20.7919,58.0921,https://www.onetonline.org/link/details/35-2012.00
+Occupations (%),"Cooks, Private Household","Determine Tasks, Priorities and Goals",A lot of freedom,34.62,26,08/2023,,,https://www.onetonline.org/link/details/35-2013.00
+Occupations (%),"Cooks, Restaurant","Determine Tasks, Priorities and Goals",A lot of freedom,27.19,22,08/2025,6.2885,67.5160,https://www.onetonline.org/link/details/35-2014.00
+Occupations (%),"Cooks, Short Order","Determine Tasks, Priorities and Goals",A lot of freedom,8.12,23,08/2025,1.5890,32.6186,https://www.onetonline.org/link/details/35-2015.00
+Occupations (%),Food Preparation Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,6.46,22,08/2024,1.5690,23.0407,https://www.onetonline.org/link/details/35-2021.00
+Occupations (%),Bartenders,"Determine Tasks, Priorities and Goals",A lot of freedom,22.88,23,07/2017,6.5788,55.5524,https://www.onetonline.org/link/details/35-3011.00
+Occupations (%),Fast Food and Counter Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,43.23,38,08/2025,22.9836,66.0151,https://www.onetonline.org/link/details/35-3023.00
+Occupations (%),Baristas,"Determine Tasks, Priorities and Goals",A lot of freedom,13.07,21,08/2026,3.3947,39.1605,https://www.onetonline.org/link/details/35-3023.01
+Occupations (%),Waiters and Waitresses,"Determine Tasks, Priorities and Goals",A lot of freedom,31.13,40,08/2025,14.6977,54.2506,https://www.onetonline.org/link/details/35-3031.00
+Occupations (%),"Food Servers, Nonrestaurant","Determine Tasks, Priorities and Goals",A lot of freedom,29.74,29,08/2020,14.3978,51.5750,https://www.onetonline.org/link/details/35-3041.00
+Occupations (%),Dining Room and Cafeteria Attendants and Bartender Helpers,"Determine Tasks, Priorities and Goals",A lot of freedom,5.48,17,08/2021,1.0457,24.1407,https://www.onetonline.org/link/details/35-9011.00
+Occupations (%),Dishwashers,"Determine Tasks, Priorities and Goals",A lot of freedom,2.81,23,08/2025,0.7301,10.1970,https://www.onetonline.org/link/details/35-9021.00
+Occupations (%),"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop","Determine Tasks, Priorities and Goals",A lot of freedom,33.47,23,08/2025,11.2264,66.6794,https://www.onetonline.org/link/details/35-9031.00
+Occupations (%),First-Line Supervisors of Housekeeping and Janitorial Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,28.63,22,08/2020,9.0853,61.6798,https://www.onetonline.org/link/details/37-1011.00
+Occupations (%),"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers","Determine Tasks, Priorities and Goals",A lot of freedom,62.89,17,08/2021,32.7036,85.5324,https://www.onetonline.org/link/details/37-1012.00
+Occupations (%),"Janitors and Cleaners, Except Maids and Housekeeping Cleaners","Determine Tasks, Priorities and Goals",A lot of freedom,57.52,22,08/2023,27.4784,82.8711,https://www.onetonline.org/link/details/37-2011.00
+Occupations (%),Maids and Housekeeping Cleaners,"Determine Tasks, Priorities and Goals",A lot of freedom,23.72,27,08/2020,8.9107,49.7228,https://www.onetonline.org/link/details/37-2012.00
+Occupations (%),Pest Control Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,50.14,42,07/2015,24.3728,75.8271,https://www.onetonline.org/link/details/37-2021.00
+Occupations (%),Landscaping and Groundskeeping Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,3.66,27,08/2026,0.5996,19.2852,https://www.onetonline.org/link/details/37-3011.00
+Occupations (%),"Pesticide Handlers, Sprayers, and Applicators, Vegetation","Determine Tasks, Priorities and Goals",A lot of freedom,57.88,15,08/2026,22.9298,86.3912,https://www.onetonline.org/link/details/37-3012.00
+Occupations (%),Tree Trimmers and Pruners,"Determine Tasks, Priorities and Goals",A lot of freedom,68.49,18,08/2018,36.5463,89.1340,https://www.onetonline.org/link/details/37-3013.00
+Occupations (%),First-Line Supervisors of Gambling Services Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,27.73,29,08/2022,7.3417,65.0044,https://www.onetonline.org/link/details/39-1013.00
+Occupations (%),"First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services","Determine Tasks, Priorities and Goals",A lot of freedom,45.42,36,08/2026,30.2882,61.4440,https://www.onetonline.org/link/details/39-1014.00
+Occupations (%),First-Line Supervisors of Personal Service Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,80.82,16,08/2024,41.8655,96.1026,https://www.onetonline.org/link/details/39-1022.00
+Occupations (%),Animal Trainers,"Determine Tasks, Priorities and Goals",A lot of freedom,70.93,40,07/2014,52.4087,84.3880,https://www.onetonline.org/link/details/39-2011.00
+Occupations (%),Animal Caretakers,"Determine Tasks, Priorities and Goals",A lot of freedom,28.84,35,08/2019,14.9056,48.3952,https://www.onetonline.org/link/details/39-2021.00
+Occupations (%),Gambling Dealers,"Determine Tasks, Priorities and Goals",A lot of freedom,0.0,25,08/2019,,,https://www.onetonline.org/link/details/39-3011.00
+Occupations (%),Gambling and Sports Book Writers and Runners,"Determine Tasks, Priorities and Goals",A lot of freedom,7.88,26,07/2014,1.2371,36.8786,https://www.onetonline.org/link/details/39-3012.00
+Occupations (%),Motion Picture Projectionists,"Determine Tasks, Priorities and Goals",A lot of freedom,21.64,26,08/2020,10.4055,39.6445,https://www.onetonline.org/link/details/39-3021.00
+Occupations (%),"Ushers, Lobby Attendants, and Ticket Takers","Determine Tasks, Priorities and Goals",A lot of freedom,18.64,20,08/2026,4.8238,50.8766,https://www.onetonline.org/link/details/39-3031.00
+Occupations (%),Amusement and Recreation Attendants,"Determine Tasks, Priorities and Goals",A lot of freedom,2.57,23,08/2020,0.3315,17.2562,https://www.onetonline.org/link/details/39-3091.00
+Occupations (%),Costume Attendants,"Determine Tasks, Priorities and Goals",A lot of freedom,35.2,35,07/2016,14.5943,63.3167,https://www.onetonline.org/link/details/39-3092.00
+Occupations (%),"Locker Room, Coatroom, and Dressing Room Attendants","Determine Tasks, Priorities and Goals",A lot of freedom,32.98,22,08/2026,12.4504,63.0098,https://www.onetonline.org/link/details/39-3093.00
+Occupations (%),Embalmers,"Determine Tasks, Priorities and Goals",A lot of freedom,48.58,19,08/2021,31.8368,65.6404,https://www.onetonline.org/link/details/39-4011.00
+Occupations (%),Funeral Attendants,"Determine Tasks, Priorities and Goals",A lot of freedom,18.84,21,08/2024,4.9191,51.0166,https://www.onetonline.org/link/details/39-4021.00
+Occupations (%),Barbers,"Determine Tasks, Priorities and Goals",A lot of freedom,68.75,32,08/2026,,,https://www.onetonline.org/link/details/39-5011.00
+Occupations (%),"Hairdressers, Hairstylists, and Cosmetologists","Determine Tasks, Priorities and Goals",A lot of freedom,93.99,14,08/2026,64.3407,99.2666,https://www.onetonline.org/link/details/39-5012.00
+Occupations (%),"Makeup Artists, Theatrical and Performance","Determine Tasks, Priorities and Goals",A lot of freedom,45.0,20,08/2025,,,https://www.onetonline.org/link/details/39-5091.00
+Occupations (%),Manicurists and Pedicurists,"Determine Tasks, Priorities and Goals",A lot of freedom,41.27,21,07/2015,13.0127,76.7517,https://www.onetonline.org/link/details/39-5092.00
+Occupations (%),Shampooers,"Determine Tasks, Priorities and Goals",A lot of freedom,21.77,34,06/2008,6.8162,51.4345,https://www.onetonline.org/link/details/39-5093.00
+Occupations (%),Skincare Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,35.09,15,08/2025,14.0397,64.1446,https://www.onetonline.org/link/details/39-5094.00
+Occupations (%),Baggage Porters and Bellhops,"Determine Tasks, Priorities and Goals",A lot of freedom,18.86,16,08/2018,3.1031,62.7817,https://www.onetonline.org/link/details/39-6011.00
+Occupations (%),Concierges,"Determine Tasks, Priorities and Goals",A lot of freedom,59.09,22,08/2025,,,https://www.onetonline.org/link/details/39-6012.00
+Occupations (%),Tour Guides and Escorts,"Determine Tasks, Priorities and Goals",A lot of freedom,43.64,25,08/2020,22.1821,67.7763,https://www.onetonline.org/link/details/39-7011.00
+Occupations (%),Travel Guides,"Determine Tasks, Priorities and Goals",A lot of freedom,88.27,20,08/2022,62.9020,97.0955,https://www.onetonline.org/link/details/39-7012.00
+Occupations (%),Childcare Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,36.39,63,08/2018,22.1849,53.4513,https://www.onetonline.org/link/details/39-9011.00
+Occupations (%),Nannies,"Determine Tasks, Priorities and Goals",A lot of freedom,40.0,25,08/2023,,,https://www.onetonline.org/link/details/39-9011.01
+Occupations (%),Exercise Trainers and Group Fitness Instructors,"Determine Tasks, Priorities and Goals",A lot of freedom,42.86,21,08/2025,,,https://www.onetonline.org/link/details/39-9031.00
+Occupations (%),Recreation Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,47.19,25,07/2017,19.7319,76.4677,https://www.onetonline.org/link/details/39-9032.00
+Occupations (%),Residential Advisors,"Determine Tasks, Priorities and Goals",A lot of freedom,28.99,31,08/2019,12.0295,54.9287,https://www.onetonline.org/link/details/39-9041.00
+Occupations (%),First-Line Supervisors of Retail Sales Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,45.83,23,08/2018,17.4252,77.2292,https://www.onetonline.org/link/details/41-1011.00
+Occupations (%),First-Line Supervisors of Non-Retail Sales Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,54.18,35,08/2020,28.6595,77.6783,https://www.onetonline.org/link/details/41-1012.00
+Occupations (%),Cashiers,"Determine Tasks, Priorities and Goals",A lot of freedom,16.85,20,08/2024,4.2953,47.7807,https://www.onetonline.org/link/details/41-2011.00
+Occupations (%),Gambling Change Persons and Booth Cashiers,"Determine Tasks, Priorities and Goals",A lot of freedom,19.51,30,08/2019,7.1615,43.2411,https://www.onetonline.org/link/details/41-2012.00
+Occupations (%),Counter and Rental Clerks,"Determine Tasks, Priorities and Goals",A lot of freedom,21.26,21,08/2019,7.8755,46.0360,https://www.onetonline.org/link/details/41-2021.00
+Occupations (%),Parts Salespersons,"Determine Tasks, Priorities and Goals",A lot of freedom,25.36,18,08/2023,8.7567,54.5926,https://www.onetonline.org/link/details/41-2022.00
+Occupations (%),Retail Salespersons,"Determine Tasks, Priorities and Goals",A lot of freedom,35.27,30,08/2018,18.7519,56.2573,https://www.onetonline.org/link/details/41-2031.00
+Occupations (%),Advertising Sales Agents,"Determine Tasks, Priorities and Goals",A lot of freedom,59.47,24,08/2026,36.3071,79.0684,https://www.onetonline.org/link/details/41-3011.00
+Occupations (%),Insurance Sales Agents,"Determine Tasks, Priorities and Goals",A lot of freedom,55.64,17,08/2018,22.7588,84.2280,https://www.onetonline.org/link/details/41-3021.00
+Occupations (%),"Securities, Commodities, and Financial Services Sales Agents","Determine Tasks, Priorities and Goals",A lot of freedom,55.06,94,08/2022,37.5260,71.4188,https://www.onetonline.org/link/details/41-3031.00
+Occupations (%),Travel Agents,"Determine Tasks, Priorities and Goals",A lot of freedom,50.85,23,07/2016,26.0567,75.2265,https://www.onetonline.org/link/details/41-3041.00
+Occupations (%),"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel","Determine Tasks, Priorities and Goals",A lot of freedom,40.41,31,08/2026,15.5707,71.3687,https://www.onetonline.org/link/details/41-3091.00
+Occupations (%),"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products","Determine Tasks, Priorities and Goals",A lot of freedom,73.17,29,07/2014,45.3000,89.9780,https://www.onetonline.org/link/details/41-4011.00
+Occupations (%),Solar Sales Representatives and Assessors,"Determine Tasks, Priorities and Goals",A lot of freedom,53.69,18,08/2024,26.7734,78.6098,https://www.onetonline.org/link/details/41-4011.07
+Occupations (%),"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products","Determine Tasks, Priorities and Goals",A lot of freedom,67.41,22,08/2020,31.9499,90.1140,https://www.onetonline.org/link/details/41-4012.00
+Occupations (%),Models,"Determine Tasks, Priorities and Goals",A lot of freedom,0.65,17,08/2021,0.0781,5.2196,https://www.onetonline.org/link/details/41-9012.00
+Occupations (%),Real Estate Brokers,"Determine Tasks, Priorities and Goals",A lot of freedom,72.58,15,08/2026,44.6872,89.6567,https://www.onetonline.org/link/details/41-9021.00
+Occupations (%),Real Estate Sales Agents,"Determine Tasks, Priorities and Goals",A lot of freedom,90.91,22,08/2026,,,https://www.onetonline.org/link/details/41-9022.00
+Occupations (%),Sales Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,44.93,17,08/2022,17.9461,75.2667,https://www.onetonline.org/link/details/41-9031.00
+Occupations (%),Telemarketers,"Determine Tasks, Priorities and Goals",A lot of freedom,37.32,15,08/2023,15.0830,66.6264,https://www.onetonline.org/link/details/41-9041.00
+Occupations (%),"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers","Determine Tasks, Priorities and Goals",A lot of freedom,79.17,24,08/2018,,,https://www.onetonline.org/link/details/41-9091.00
+Occupations (%),First-Line Supervisors of Office and Administrative Support Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,48.18,46,07/2015,30.2091,66.6414,https://www.onetonline.org/link/details/43-1011.00
+Occupations (%),"Switchboard Operators, Including Answering Service","Determine Tasks, Priorities and Goals",A lot of freedom,25.82,27,08/2022,10.5370,50.7176,https://www.onetonline.org/link/details/43-2011.00
+Occupations (%),Telephone Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,33.16,17,08/2024,15.0020,58.2358,https://www.onetonline.org/link/details/43-2021.00
+Occupations (%),Bill and Account Collectors,"Determine Tasks, Priorities and Goals",A lot of freedom,9.31,26,08/2018,2.3622,30.3597,https://www.onetonline.org/link/details/43-3011.00
+Occupations (%),Billing and Posting Clerks,"Determine Tasks, Priorities and Goals",A lot of freedom,43.91,30,08/2026,27.7568,61.4655,https://www.onetonline.org/link/details/43-3021.00
+Occupations (%),"Bookkeeping, Accounting, and Auditing Clerks","Determine Tasks, Priorities and Goals",A lot of freedom,34.52,46,07/2017,16.1236,59.1218,https://www.onetonline.org/link/details/43-3031.00
+Occupations (%),Gambling Cage Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,15.86,23,08/2023,5.3866,38.4378,https://www.onetonline.org/link/details/43-3041.00
+Occupations (%),Payroll and Timekeeping Clerks,"Determine Tasks, Priorities and Goals",A lot of freedom,31.86,24,08/2022,11.6815,62.3113,https://www.onetonline.org/link/details/43-3051.00
+Occupations (%),Tellers,"Determine Tasks, Priorities and Goals",A lot of freedom,31.01,24,08/2018,13.4665,56.4984,https://www.onetonline.org/link/details/43-3071.00
+Occupations (%),Brokerage Clerks,"Determine Tasks, Priorities and Goals",A lot of freedom,35.51,19,07/2014,12.4199,68.1401,https://www.onetonline.org/link/details/43-4011.00
+Occupations (%),Correspondence Clerks,"Determine Tasks, Priorities and Goals",A lot of freedom,59.24,17,08/2023,31.0706,82.4137,https://www.onetonline.org/link/details/43-4021.00
+Occupations (%),"Court, Municipal, and License Clerks","Determine Tasks, Priorities and Goals",A lot of freedom,41.13,19,08/2026,16.5703,71.0852,https://www.onetonline.org/link/details/43-4031.00
+Occupations (%),Customer Service Representatives,"Determine Tasks, Priorities and Goals",A lot of freedom,18.66,27,08/2022,7.6809,38.7577,https://www.onetonline.org/link/details/43-4051.00
+Occupations (%),"Eligibility Interviewers, Government Programs","Determine Tasks, Priorities and Goals",A lot of freedom,20.51,26,08/2023,8.1525,42.8679,https://www.onetonline.org/link/details/43-4061.00
+Occupations (%),File Clerks,"Determine Tasks, Priorities and Goals",A lot of freedom,17.7,22,08/2025,6.7427,39.0241,https://www.onetonline.org/link/details/43-4071.00
+Occupations (%),"Hotel, Motel, and Resort Desk Clerks","Determine Tasks, Priorities and Goals",A lot of freedom,50.6,12,08/2026,34.7954,66.2941,https://www.onetonline.org/link/details/43-4081.00
+Occupations (%),"Interviewers, Except Eligibility and Loan","Determine Tasks, Priorities and Goals",A lot of freedom,47.68,20,08/2021,28.8480,67.1882,https://www.onetonline.org/link/details/43-4111.00
+Occupations (%),"Library Assistants, Clerical","Determine Tasks, Priorities and Goals",A lot of freedom,23.8,31,08/2018,8.5948,50.9205,https://www.onetonline.org/link/details/43-4121.00
+Occupations (%),New Accounts Clerks,"Determine Tasks, Priorities and Goals",A lot of freedom,11.39,17,08/2020,1.2266,57.1122,https://www.onetonline.org/link/details/43-4141.00
+Occupations (%),Order Clerks,"Determine Tasks, Priorities and Goals",A lot of freedom,40.39,20,08/2023,12.2022,76.7603,https://www.onetonline.org/link/details/43-4151.00
+Occupations (%),"Human Resources Assistants, Except Payroll and Timekeeping","Determine Tasks, Priorities and Goals",A lot of freedom,39.44,33,07/2017,18.1288,65.6954,https://www.onetonline.org/link/details/43-4161.00
+Occupations (%),Receptionists and Information Clerks,"Determine Tasks, Priorities and Goals",A lot of freedom,22.48,32,08/2023,7.5916,50.5840,https://www.onetonline.org/link/details/43-4171.00
+Occupations (%),Reservation and Transportation Ticket Agents and Travel Clerks,"Determine Tasks, Priorities and Goals",A lot of freedom,16.15,20,07/2013,2.8586,55.7628,https://www.onetonline.org/link/details/43-4181.00
+Occupations (%),Cargo and Freight Agents,"Determine Tasks, Priorities and Goals",A lot of freedom,57.75,18,08/2021,28.7831,82.2141,https://www.onetonline.org/link/details/43-5011.00
+Occupations (%),Freight Forwarders,"Determine Tasks, Priorities and Goals",A lot of freedom,17.81,17,08/2024,2.4011,65.6057,https://www.onetonline.org/link/details/43-5011.01
+Occupations (%),Couriers and Messengers,"Determine Tasks, Priorities and Goals",A lot of freedom,44.1,21,07/2016,17.8138,74.1629,https://www.onetonline.org/link/details/43-5021.00
+Occupations (%),"Dispatchers, Except Police, Fire, and Ambulance","Determine Tasks, Priorities and Goals",A lot of freedom,40.03,20,08/2021,14.8324,71.8929,https://www.onetonline.org/link/details/43-5032.00
+Occupations (%),"Meter Readers, Utilities","Determine Tasks, Priorities and Goals",A lot of freedom,12.13,18,08/2026,1.8687,50.0136,https://www.onetonline.org/link/details/43-5041.00
+Occupations (%),Postal Service Clerks,"Determine Tasks, Priorities and Goals",A lot of freedom,15.54,35,07/2016,5.1564,38.3644,https://www.onetonline.org/link/details/43-5051.00
+Occupations (%),Postal Service Mail Carriers,"Determine Tasks, Priorities and Goals",A lot of freedom,3.8,44,07/2016,1.2646,10.8646,https://www.onetonline.org/link/details/43-5052.00
+Occupations (%),"Postal Service Mail Sorters, Processors, and Processing Machine Operators","Determine Tasks, Priorities and Goals",A lot of freedom,14.63,44,07/2016,6.5651,29.4907,https://www.onetonline.org/link/details/43-5053.00
+Occupations (%),"Production, Planning, and Expediting Clerks","Determine Tasks, Priorities and Goals",A lot of freedom,57.45,24,08/2022,34.4442,77.6315,https://www.onetonline.org/link/details/43-5061.00
+Occupations (%),"Weighers, Measurers, Checkers, and Samplers, Recordkeeping","Determine Tasks, Priorities and Goals",A lot of freedom,18.78,31,08/2018,7.0584,41.3123,https://www.onetonline.org/link/details/43-5111.00
+Occupations (%),Executive Secretaries and Executive Administrative Assistants,"Determine Tasks, Priorities and Goals",A lot of freedom,73.2,45,07/2017,53.8368,86.4799,https://www.onetonline.org/link/details/43-6011.00
+Occupations (%),Legal Secretaries and Administrative Assistants,"Determine Tasks, Priorities and Goals",A lot of freedom,36.77,22,08/2024,16.6259,62.9153,https://www.onetonline.org/link/details/43-6012.00
+Occupations (%),Medical Secretaries and Administrative Assistants,"Determine Tasks, Priorities and Goals",A lot of freedom,31.73,30,08/2021,12.2031,60.8448,https://www.onetonline.org/link/details/43-6013.00
+Occupations (%),"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive","Determine Tasks, Priorities and Goals",A lot of freedom,60.07,53,08/2019,37.4282,79.1008,https://www.onetonline.org/link/details/43-6014.00
+Occupations (%),Desktop Publishers,"Determine Tasks, Priorities and Goals",A lot of freedom,24.18,22,08/2021,9.7858,48.3935,https://www.onetonline.org/link/details/43-9031.00
+Occupations (%),Insurance Claims and Policy Processing Clerks,"Determine Tasks, Priorities and Goals",A lot of freedom,38.74,52,08/2022,23.6455,56.3609,https://www.onetonline.org/link/details/43-9041.00
+Occupations (%),"Mail Clerks and Mail Machine Operators, Except Postal Service","Determine Tasks, Priorities and Goals",A lot of freedom,54.33,31,07/2016,42.6367,65.5688,https://www.onetonline.org/link/details/43-9051.00
+Occupations (%),"Office Clerks, General","Determine Tasks, Priorities and Goals",A lot of freedom,28.9,79,08/2018,16.1156,46.2468,https://www.onetonline.org/link/details/43-9061.00
+Occupations (%),"Office Machine Operators, Except Computer","Determine Tasks, Priorities and Goals",A lot of freedom,19.98,18,07/2017,6.7309,46.3382,https://www.onetonline.org/link/details/43-9071.00
+Occupations (%),Proofreaders and Copy Markers,"Determine Tasks, Priorities and Goals",A lot of freedom,11.86,18,07/2016,2.2404,44.1148,https://www.onetonline.org/link/details/43-9081.00
+Occupations (%),Statistical Assistants,"Determine Tasks, Priorities and Goals",A lot of freedom,32.0,37,07/2015,12.4930,60.8069,https://www.onetonline.org/link/details/43-9111.00
+Occupations (%),"First-Line Supervisors of Farming, Fishing, and Forestry Workers","Determine Tasks, Priorities and Goals",A lot of freedom,40.86,98,08/2022,25.9787,57.6371,https://www.onetonline.org/link/details/45-1011.00
+Occupations (%),Agricultural Inspectors,"Determine Tasks, Priorities and Goals",A lot of freedom,50.85,31,07/2013,25.3717,75.8985,https://www.onetonline.org/link/details/45-2011.00
+Occupations (%),Animal Breeders,"Determine Tasks, Priorities and Goals",A lot of freedom,79.78,17,08/2018,39.0345,96.0504,https://www.onetonline.org/link/details/45-2021.00
+Occupations (%),"Graders and Sorters, Agricultural Products","Determine Tasks, Priorities and Goals",A lot of freedom,14.77,20,07/2017,3.6656,44.1014,https://www.onetonline.org/link/details/45-2041.00
+Occupations (%),Agricultural Equipment Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,19.42,22,08/2019,3.2396,63.4420,https://www.onetonline.org/link/details/45-2091.00
+Occupations (%),"Farmworkers and Laborers, Crop, Nursery, and Greenhouse","Determine Tasks, Priorities and Goals",A lot of freedom,28.91,50,08/2022,16.8058,45.0060,https://www.onetonline.org/link/details/45-2092.00
+Occupations (%),"Farmworkers, Farm, Ranch, and Aquacultural Animals","Determine Tasks, Priorities and Goals",A lot of freedom,55.46,27,08/2019,28.6867,79.4007,https://www.onetonline.org/link/details/45-2093.00
+Occupations (%),Fishing and Hunting Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,28.57,21,08/2025,,,https://www.onetonline.org/link/details/45-3031.00
+Occupations (%),Forest and Conservation Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,36.26,21,08/2023,12.4945,69.3855,https://www.onetonline.org/link/details/45-4011.00
+Occupations (%),Fallers,"Determine Tasks, Priorities and Goals",A lot of freedom,78.66,13,08/2026,48.3104,93.5663,https://www.onetonline.org/link/details/45-4021.00
+Occupations (%),Logging Equipment Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,18.85,18,07/2017,4.7984,51.6956,https://www.onetonline.org/link/details/45-4022.00
+Occupations (%),Log Graders and Scalers,"Determine Tasks, Priorities and Goals",A lot of freedom,24.18,26,07/2017,8.8544,51.1425,https://www.onetonline.org/link/details/45-4023.00
+Occupations (%),First-Line Supervisors of Construction Trades and Extraction Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,66.04,33,08/2020,39.8448,85.0932,https://www.onetonline.org/link/details/47-1011.00
+Occupations (%),Solar Energy Installation Managers,"Determine Tasks, Priorities and Goals",A lot of freedom,40.86,19,08/2024,16.5599,70.6336,https://www.onetonline.org/link/details/47-1011.03
+Occupations (%),Boilermakers,"Determine Tasks, Priorities and Goals",A lot of freedom,3.99,17,08/2025,0.8818,16.2364,https://www.onetonline.org/link/details/47-2011.00
+Occupations (%),Brickmasons and Blockmasons,"Determine Tasks, Priorities and Goals",A lot of freedom,26.29,16,08/2018,6.8251,63.4648,https://www.onetonline.org/link/details/47-2021.00
+Occupations (%),Stonemasons,"Determine Tasks, Priorities and Goals",A lot of freedom,33.37,18,08/2025,17.6467,53.9221,https://www.onetonline.org/link/details/47-2022.00
+Occupations (%),Carpenters,"Determine Tasks, Priorities and Goals",A lot of freedom,23.26,41,08/2022,11.2124,42.1181,https://www.onetonline.org/link/details/47-2031.00
+Occupations (%),Carpet Installers,"Determine Tasks, Priorities and Goals",A lot of freedom,40.64,22,07/2011,18.4131,67.5012,https://www.onetonline.org/link/details/47-2041.00
+Occupations (%),Floor Sanders and Finishers,"Determine Tasks, Priorities and Goals",A lot of freedom,51.42,17,08/2021,28.0388,74.1918,https://www.onetonline.org/link/details/47-2043.00
+Occupations (%),Tile and Stone Setters,"Determine Tasks, Priorities and Goals",A lot of freedom,25.39,21,08/2023,8.5303,55.3811,https://www.onetonline.org/link/details/47-2044.00
+Occupations (%),Cement Masons and Concrete Finishers,"Determine Tasks, Priorities and Goals",A lot of freedom,24.76,18,08/2018,9.4817,50.8211,https://www.onetonline.org/link/details/47-2051.00
+Occupations (%),Terrazzo Workers and Finishers,"Determine Tasks, Priorities and Goals",A lot of freedom,22.68,21,07/2015,9.3273,45.5506,https://www.onetonline.org/link/details/47-2053.00
+Occupations (%),Construction Laborers,"Determine Tasks, Priorities and Goals",A lot of freedom,0.64,21,08/2020,0.1167,3.4472,https://www.onetonline.org/link/details/47-2061.00
+Occupations (%),"Paving, Surfacing, and Tamping Equipment Operators","Determine Tasks, Priorities and Goals",A lot of freedom,23.99,15,08/2020,5.7039,62.2311,https://www.onetonline.org/link/details/47-2071.00
+Occupations (%),Pile Driver Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,21.12,24,08/2018,8.4400,43.7501,https://www.onetonline.org/link/details/47-2072.00
+Occupations (%),Drywall and Ceiling Tile Installers,"Determine Tasks, Priorities and Goals",A lot of freedom,55.9,15,08/2026,31.9967,77.3539,https://www.onetonline.org/link/details/47-2081.00
+Occupations (%),Tapers,"Determine Tasks, Priorities and Goals",A lot of freedom,29.2,15,08/2026,9.9107,60.7159,https://www.onetonline.org/link/details/47-2082.00
+Occupations (%),Glaziers,"Determine Tasks, Priorities and Goals",A lot of freedom,23.16,26,08/2023,8.4780,49.5088,https://www.onetonline.org/link/details/47-2121.00
+Occupations (%),"Insulation Workers, Floor, Ceiling, and Wall","Determine Tasks, Priorities and Goals",A lot of freedom,24.7,21,07/2015,8.1581,54.7831,https://www.onetonline.org/link/details/47-2131.00
+Occupations (%),"Insulation Workers, Mechanical","Determine Tasks, Priorities and Goals",A lot of freedom,38.47,32,08/2023,25.3244,53.5426,https://www.onetonline.org/link/details/47-2132.00
+Occupations (%),"Painters, Construction and Maintenance","Determine Tasks, Priorities and Goals",A lot of freedom,32.39,20,08/2025,13.0500,60.4586,https://www.onetonline.org/link/details/47-2141.00
+Occupations (%),Paperhangers,"Determine Tasks, Priorities and Goals",A lot of freedom,49.01,27,06/2008,31.1332,67.1480,https://www.onetonline.org/link/details/47-2142.00
+Occupations (%),Pipelayers,"Determine Tasks, Priorities and Goals",A lot of freedom,21.05,14,08/2025,5.7849,53.6529,https://www.onetonline.org/link/details/47-2151.00
+Occupations (%),"Plumbers, Pipefitters, and Steamfitters","Determine Tasks, Priorities and Goals",A lot of freedom,30.24,45,08/2022,20.4603,42.2131,https://www.onetonline.org/link/details/47-2152.00
+Occupations (%),Solar Thermal Installers and Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,45.89,16,07/2015,16.7203,78.1814,https://www.onetonline.org/link/details/47-2152.04
+Occupations (%),Plasterers and Stucco Masons,"Determine Tasks, Priorities and Goals",A lot of freedom,7.51,22,07/2015,0.9928,39.6520,https://www.onetonline.org/link/details/47-2161.00
+Occupations (%),Reinforcing Iron and Rebar Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,33.81,22,07/2015,13.2789,63.0257,https://www.onetonline.org/link/details/47-2171.00
+Occupations (%),Roofers,"Determine Tasks, Priorities and Goals",A lot of freedom,17.79,17,08/2026,3.7029,54.9112,https://www.onetonline.org/link/details/47-2181.00
+Occupations (%),Sheet Metal Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,22.03,15,08/2023,6.8128,52.1899,https://www.onetonline.org/link/details/47-2211.00
+Occupations (%),Structural Iron and Steel Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,47.75,13,08/2026,22.8470,73.8272,https://www.onetonline.org/link/details/47-2221.00
+Occupations (%),Solar Photovoltaic Installers,"Determine Tasks, Priorities and Goals",A lot of freedom,29.21,24,08/2024,11.5269,56.6461,https://www.onetonline.org/link/details/47-2231.00
+Occupations (%),"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters","Determine Tasks, Priorities and Goals",A lot of freedom,34.65,23,07/2013,16.2025,59.2542,https://www.onetonline.org/link/details/47-3011.00
+Occupations (%),Helpers--Carpenters,"Determine Tasks, Priorities and Goals",A lot of freedom,30.03,20,07/2013,8.8097,65.6018,https://www.onetonline.org/link/details/47-3012.00
+Occupations (%),Helpers--Electricians,"Determine Tasks, Priorities and Goals",A lot of freedom,20.26,24,08/2023,6.1935,49.4321,https://www.onetonline.org/link/details/47-3013.00
+Occupations (%),"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons","Determine Tasks, Priorities and Goals",A lot of freedom,9.48,29,06/2007,2.5319,29.7067,https://www.onetonline.org/link/details/47-3014.00
+Occupations (%),"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters","Determine Tasks, Priorities and Goals",A lot of freedom,50.43,12,08/2026,19.4528,81.0792,https://www.onetonline.org/link/details/47-3015.00
+Occupations (%),Helpers--Roofers,"Determine Tasks, Priorities and Goals",A lot of freedom,15.14,17,08/2026,3.3272,48.0348,https://www.onetonline.org/link/details/47-3016.00
+Occupations (%),Construction and Building Inspectors,"Determine Tasks, Priorities and Goals",A lot of freedom,28.0,25,08/2024,,,https://www.onetonline.org/link/details/47-4011.00
+Occupations (%),Energy Auditors,"Determine Tasks, Priorities and Goals",A lot of freedom,27.59,29,08/2022,,,https://www.onetonline.org/link/details/47-4011.01
+Occupations (%),Elevator and Escalator Installers and Repairers,"Determine Tasks, Priorities and Goals",A lot of freedom,43.88,19,08/2023,23.4471,66.6167,https://www.onetonline.org/link/details/47-4021.00
+Occupations (%),Fence Erectors,"Determine Tasks, Priorities and Goals",A lot of freedom,57.91,17,08/2019,39.4812,74.3675,https://www.onetonline.org/link/details/47-4031.00
+Occupations (%),Hazardous Materials Removal Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,51.66,14,08/2026,23.7812,78.5385,https://www.onetonline.org/link/details/47-4041.00
+Occupations (%),Highway Maintenance Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,14.16,27,07/2017,3.2705,44.5734,https://www.onetonline.org/link/details/47-4051.00
+Occupations (%),Rail-Track Laying and Maintenance Equipment Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,38.8,16,08/2026,12.6833,73.4610,https://www.onetonline.org/link/details/47-4061.00
+Occupations (%),Septic Tank Servicers and Sewer Pipe Cleaners,"Determine Tasks, Priorities and Goals",A lot of freedom,36.72,23,07/2017,13.4815,68.3711,https://www.onetonline.org/link/details/47-4071.00
+Occupations (%),Segmental Pavers,"Determine Tasks, Priorities and Goals",A lot of freedom,3.53,18,06/2008,0.6750,16.4637,https://www.onetonline.org/link/details/47-4091.00
+Occupations (%),Weatherization Installers and Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,21.74,23,08/2020,,,https://www.onetonline.org/link/details/47-4099.03
+Occupations (%),"Rotary Drill Operators, Oil and Gas","Determine Tasks, Priorities and Goals",A lot of freedom,35.27,27,12/2005,19.7925,54.6059,https://www.onetonline.org/link/details/47-5012.00
+Occupations (%),"Service Unit Operators, Oil and Gas","Determine Tasks, Priorities and Goals",A lot of freedom,16.5,18,07/2013,3.3525,52.9701,https://www.onetonline.org/link/details/47-5013.00
+Occupations (%),"Excavating and Loading Machine and Dragline Operators, Surface Mining","Determine Tasks, Priorities and Goals",A lot of freedom,33.54,28,07/2013,17.9611,53.7740,https://www.onetonline.org/link/details/47-5022.00
+Occupations (%),"Earth Drillers, Except Oil and Gas","Determine Tasks, Priorities and Goals",A lot of freedom,39.31,20,07/2017,16.9309,67.2945,https://www.onetonline.org/link/details/47-5023.00
+Occupations (%),"Explosives Workers, Ordnance Handling Experts, and Blasters","Determine Tasks, Priorities and Goals",A lot of freedom,8.33,24,06/2006,,,https://www.onetonline.org/link/details/47-5032.00
+Occupations (%),Continuous Mining Machine Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,28.73,21,07/2016,9.5025,60.7405,https://www.onetonline.org/link/details/47-5041.00
+Occupations (%),"Roof Bolters, Mining","Determine Tasks, Priorities and Goals",A lot of freedom,15.0,15,07/2017,2.5282,54.5668,https://www.onetonline.org/link/details/47-5043.00
+Occupations (%),"Loading and Moving Machine Operators, Underground Mining","Determine Tasks, Priorities and Goals",A lot of freedom,33.76,37,08/2022,15.4767,58.6584,https://www.onetonline.org/link/details/47-5044.00
+Occupations (%),"Roustabouts, Oil and Gas","Determine Tasks, Priorities and Goals",A lot of freedom,13.24,17,08/2023,2.0472,52.7189,https://www.onetonline.org/link/details/47-5071.00
+Occupations (%),Helpers--Extraction Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,34.4,16,08/2018,13.4032,63.9788,https://www.onetonline.org/link/details/47-5081.00
+Occupations (%),"First-Line Supervisors of Mechanics, Installers, and Repairers","Determine Tasks, Priorities and Goals",A lot of freedom,65.53,44,08/2021,41.9283,83.3455,https://www.onetonline.org/link/details/49-1011.00
+Occupations (%),"Radio, Cellular, and Tower Equipment Installers and Repairers","Determine Tasks, Priorities and Goals",A lot of freedom,15.6,22,08/2022,4.5354,41.8484,https://www.onetonline.org/link/details/49-2021.00
+Occupations (%),"Telecommunications Equipment Installers and Repairers, Except Line Installers","Determine Tasks, Priorities and Goals",A lot of freedom,56.41,22,08/2026,32.7618,77.4652,https://www.onetonline.org/link/details/49-2022.00
+Occupations (%),Avionics Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,29.18,12,08/2026,6.4510,71.1059,https://www.onetonline.org/link/details/49-2091.00
+Occupations (%),"Electric Motor, Power Tool, and Related Repairers","Determine Tasks, Priorities and Goals",A lot of freedom,39.19,24,07/2017,16.2176,68.2056,https://www.onetonline.org/link/details/49-2092.00
+Occupations (%),"Electrical and Electronics Installers and Repairers, Transportation Equipment","Determine Tasks, Priorities and Goals",A lot of freedom,31.29,17,08/2019,9.4549,66.5035,https://www.onetonline.org/link/details/49-2093.00
+Occupations (%),"Electrical and Electronics Repairers, Commercial and Industrial Equipment","Determine Tasks, Priorities and Goals",A lot of freedom,63.69,20,08/2021,36.3896,84.3192,https://www.onetonline.org/link/details/49-2094.00
+Occupations (%),"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay","Determine Tasks, Priorities and Goals",A lot of freedom,27.22,28,07/2017,8.3564,60.5465,https://www.onetonline.org/link/details/49-2095.00
+Occupations (%),"Electronic Equipment Installers and Repairers, Motor Vehicles","Determine Tasks, Priorities and Goals",A lot of freedom,38.65,24,07/2016,11.9294,74.5496,https://www.onetonline.org/link/details/49-2096.00
+Occupations (%),Aircraft Mechanics and Service Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,30.49,21,08/2025,9.8987,63.6528,https://www.onetonline.org/link/details/49-3011.00
+Occupations (%),Automotive Body and Related Repairers,"Determine Tasks, Priorities and Goals",A lot of freedom,31.67,15,08/2019,9.8051,66.4058,https://www.onetonline.org/link/details/49-3021.00
+Occupations (%),Automotive Glass Installers and Repairers,"Determine Tasks, Priorities and Goals",A lot of freedom,1.72,16,07/2014,0.1908,13.7915,https://www.onetonline.org/link/details/49-3022.00
+Occupations (%),Automotive Service Technicians and Mechanics,"Determine Tasks, Priorities and Goals",A lot of freedom,35.37,23,08/2026,18.4812,56.9090,https://www.onetonline.org/link/details/49-3023.00
+Occupations (%),Bus and Truck Mechanics and Diesel Engine Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,54.66,26,08/2022,27.7410,79.1064,https://www.onetonline.org/link/details/49-3031.00
+Occupations (%),Farm Equipment Mechanics and Service Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,27.55,31,08/2025,15.6128,43.8786,https://www.onetonline.org/link/details/49-3041.00
+Occupations (%),"Mobile Heavy Equipment Mechanics, Except Engines","Determine Tasks, Priorities and Goals",A lot of freedom,25.27,48,07/2017,10.5195,49.3181,https://www.onetonline.org/link/details/49-3042.00
+Occupations (%),Rail Car Repairers,"Determine Tasks, Priorities and Goals",A lot of freedom,21.43,28,08/2019,6.6643,51.0173,https://www.onetonline.org/link/details/49-3043.00
+Occupations (%),Motorboat Mechanics and Service Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,33.72,32,07/2015,17.8480,54.3565,https://www.onetonline.org/link/details/49-3051.00
+Occupations (%),Motorcycle Mechanics,"Determine Tasks, Priorities and Goals",A lot of freedom,61.87,16,08/2021,33.4763,83.9548,https://www.onetonline.org/link/details/49-3052.00
+Occupations (%),Outdoor Power Equipment and Other Small Engine Mechanics,"Determine Tasks, Priorities and Goals",A lot of freedom,39.52,17,08/2018,14.1010,72.2281,https://www.onetonline.org/link/details/49-3053.00
+Occupations (%),Bicycle Repairers,"Determine Tasks, Priorities and Goals",A lot of freedom,62.35,12,08/2026,30.7227,86.0848,https://www.onetonline.org/link/details/49-3091.00
+Occupations (%),Recreational Vehicle Service Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,9.74,21,08/2025,2.2625,33.4795,https://www.onetonline.org/link/details/49-3092.00
+Occupations (%),Tire Repairers and Changers,"Determine Tasks, Priorities and Goals",A lot of freedom,19.85,14,08/2026,3.7473,61.1652,https://www.onetonline.org/link/details/49-3093.00
+Occupations (%),Mechanical Door Repairers,"Determine Tasks, Priorities and Goals",A lot of freedom,24.7,17,08/2026,12.2554,43.5084,https://www.onetonline.org/link/details/49-9011.00
+Occupations (%),"Control and Valve Installers and Repairers, Except Mechanical Door","Determine Tasks, Priorities and Goals",A lot of freedom,30.71,33,07/2017,16.1816,50.4300,https://www.onetonline.org/link/details/49-9012.00
+Occupations (%),"Heating, Air Conditioning, and Refrigeration Mechanics and Installers","Determine Tasks, Priorities and Goals",A lot of freedom,5.82,16,08/2026,1.1882,24.0854,https://www.onetonline.org/link/details/49-9021.00
+Occupations (%),Home Appliance Repairers,"Determine Tasks, Priorities and Goals",A lot of freedom,48.73,26,08/2018,28.7530,69.1128,https://www.onetonline.org/link/details/49-9031.00
+Occupations (%),Industrial Machinery Mechanics,"Determine Tasks, Priorities and Goals",A lot of freedom,15.48,25,08/2021,5.0495,38.6737,https://www.onetonline.org/link/details/49-9041.00
+Occupations (%),"Maintenance Workers, Machinery","Determine Tasks, Priorities and Goals",A lot of freedom,37.57,22,08/2024,18.9901,60.7072,https://www.onetonline.org/link/details/49-9043.00
+Occupations (%),Millwrights,"Determine Tasks, Priorities and Goals",A lot of freedom,4.55,22,08/2024,,,https://www.onetonline.org/link/details/49-9044.00
+Occupations (%),"Refractory Materials Repairers, Except Brickmasons","Determine Tasks, Priorities and Goals",A lot of freedom,22.74,23,06/2007,7.2802,52.4509,https://www.onetonline.org/link/details/49-9045.00
+Occupations (%),Electrical Power-Line Installers and Repairers,"Determine Tasks, Priorities and Goals",A lot of freedom,18.73,23,08/2021,3.4611,59.6939,https://www.onetonline.org/link/details/49-9051.00
+Occupations (%),Telecommunications Line Installers and Repairers,"Determine Tasks, Priorities and Goals",A lot of freedom,45.82,20,08/2026,20.5678,73.4175,https://www.onetonline.org/link/details/49-9052.00
+Occupations (%),Camera and Photographic Equipment Repairers,"Determine Tasks, Priorities and Goals",A lot of freedom,58.19,19,07/2015,33.7214,79.1921,https://www.onetonline.org/link/details/49-9061.00
+Occupations (%),Medical Equipment Repairers,"Determine Tasks, Priorities and Goals",A lot of freedom,49.27,28,08/2023,23.1248,75.8213,https://www.onetonline.org/link/details/49-9062.00
+Occupations (%),Musical Instrument Repairers and Tuners,"Determine Tasks, Priorities and Goals",A lot of freedom,54.55,22,08/2025,,,https://www.onetonline.org/link/details/49-9063.00
+Occupations (%),Watch and Clock Repairers,"Determine Tasks, Priorities and Goals",A lot of freedom,75.33,18,08/2018,37.7547,93.8906,https://www.onetonline.org/link/details/49-9064.00
+Occupations (%),"Maintenance and Repair Workers, General","Determine Tasks, Priorities and Goals",A lot of freedom,51.99,54,08/2021,23.9532,78.8285,https://www.onetonline.org/link/details/49-9071.00
+Occupations (%),Wind Turbine Service Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,3.3,30,08/2021,0.7127,13.9398,https://www.onetonline.org/link/details/49-9081.00
+Occupations (%),"Coin, Vending, and Amusement Machine Servicers and Repairers","Determine Tasks, Priorities and Goals",A lot of freedom,43.68,26,07/2017,34.3831,53.4418,https://www.onetonline.org/link/details/49-9091.00
+Occupations (%),Commercial Divers,"Determine Tasks, Priorities and Goals",A lot of freedom,16.86,19,08/2026,5.3364,42.1844,https://www.onetonline.org/link/details/49-9092.00
+Occupations (%),Locksmiths and Safe Repairers,"Determine Tasks, Priorities and Goals",A lot of freedom,7.69,26,08/2025,,,https://www.onetonline.org/link/details/49-9094.00
+Occupations (%),Riggers,"Determine Tasks, Priorities and Goals",A lot of freedom,9.29,17,08/2020,1.2409,45.5110,https://www.onetonline.org/link/details/49-9096.00
+Occupations (%),Signal and Track Switch Repairers,"Determine Tasks, Priorities and Goals",A lot of freedom,66.74,18,08/2021,30.4137,90.2090,https://www.onetonline.org/link/details/49-9097.00
+Occupations (%),"Helpers--Installation, Maintenance, and Repair Workers","Determine Tasks, Priorities and Goals",A lot of freedom,25.24,32,08/2020,11.5923,46.4910,https://www.onetonline.org/link/details/49-9098.00
+Occupations (%),Geothermal Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,48.05,22,08/2020,18.9463,78.5427,https://www.onetonline.org/link/details/49-9099.01
+Occupations (%),First-Line Supervisors of Production and Operating Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,41.0,34,08/2020,24.6790,59.5700,https://www.onetonline.org/link/details/51-1011.00
+Occupations (%),"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers","Determine Tasks, Priorities and Goals",A lot of freedom,14.94,33,07/2015,3.6525,44.8742,https://www.onetonline.org/link/details/51-2011.00
+Occupations (%),"Coil Winders, Tapers, and Finishers","Determine Tasks, Priorities and Goals",A lot of freedom,24.18,19,07/2017,15.1858,36.2306,https://www.onetonline.org/link/details/51-2021.00
+Occupations (%),Electromechanical Equipment Assemblers,"Determine Tasks, Priorities and Goals",A lot of freedom,11.99,22,07/2017,2.5693,41.3037,https://www.onetonline.org/link/details/51-2023.00
+Occupations (%),Engine and Other Machine Assemblers,"Determine Tasks, Priorities and Goals",A lot of freedom,25.14,38,07/2014,9.9089,50.6312,https://www.onetonline.org/link/details/51-2031.00
+Occupations (%),Structural Metal Fabricators and Fitters,"Determine Tasks, Priorities and Goals",A lot of freedom,21.71,32,08/2024,6.2019,53.7563,https://www.onetonline.org/link/details/51-2041.00
+Occupations (%),Fiberglass Laminators and Fabricators,"Determine Tasks, Priorities and Goals",A lot of freedom,3.02,22,08/2020,0.5132,15.8576,https://www.onetonline.org/link/details/51-2051.00
+Occupations (%),Team Assemblers,"Determine Tasks, Priorities and Goals",A lot of freedom,19.73,33,08/2020,8.1384,40.5385,https://www.onetonline.org/link/details/51-2092.00
+Occupations (%),Bakers,"Determine Tasks, Priorities and Goals",A lot of freedom,56.38,21,08/2026,26.6738,82.1130,https://www.onetonline.org/link/details/51-3011.00
+Occupations (%),Butchers and Meat Cutters,"Determine Tasks, Priorities and Goals",A lot of freedom,26.12,23,07/2016,12.8000,45.9781,https://www.onetonline.org/link/details/51-3021.00
+Occupations (%),"Meat, Poultry, and Fish Cutters and Trimmers","Determine Tasks, Priorities and Goals",A lot of freedom,31.39,17,07/2017,11.8756,60.8263,https://www.onetonline.org/link/details/51-3022.00
+Occupations (%),Slaughterers and Meat Packers,"Determine Tasks, Priorities and Goals",A lot of freedom,14.4,16,07/2017,5.5928,32.3419,https://www.onetonline.org/link/details/51-3023.00
+Occupations (%),"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders","Determine Tasks, Priorities and Goals",A lot of freedom,26.7,27,07/2017,9.5587,55.6706,https://www.onetonline.org/link/details/51-3091.00
+Occupations (%),Food Batchmakers,"Determine Tasks, Priorities and Goals",A lot of freedom,2.97,19,08/2021,0.5047,15.5714,https://www.onetonline.org/link/details/51-3092.00
+Occupations (%),Food Cooking Machine Operators and Tenders,"Determine Tasks, Priorities and Goals",A lot of freedom,75.26,19,08/2021,34.4322,94.6279,https://www.onetonline.org/link/details/51-3093.00
+Occupations (%),"Forging Machine Setters, Operators, and Tenders, Metal and Plastic","Determine Tasks, Priorities and Goals",A lot of freedom,22.27,17,08/2026,5.2926,59.4847,https://www.onetonline.org/link/details/51-4022.00
+Occupations (%),"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic","Determine Tasks, Priorities and Goals",A lot of freedom,26.63,28,08/2018,10.0239,54.1789,https://www.onetonline.org/link/details/51-4023.00
+Occupations (%),"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic","Determine Tasks, Priorities and Goals",A lot of freedom,9.37,17,08/2025,1.0552,50.0643,https://www.onetonline.org/link/details/51-4031.00
+Occupations (%),"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic","Determine Tasks, Priorities and Goals",A lot of freedom,39.0,31,08/2022,27.2547,52.1664,https://www.onetonline.org/link/details/51-4032.00
+Occupations (%),"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic","Determine Tasks, Priorities and Goals",A lot of freedom,14.45,21,08/2026,4.7251,36.5125,https://www.onetonline.org/link/details/51-4033.00
+Occupations (%),"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic","Determine Tasks, Priorities and Goals",A lot of freedom,13.53,25,08/2024,3.5577,39.9108,https://www.onetonline.org/link/details/51-4034.00
+Occupations (%),"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic","Determine Tasks, Priorities and Goals",A lot of freedom,20.69,22,08/2023,7.8148,44.5270,https://www.onetonline.org/link/details/51-4035.00
+Occupations (%),Machinists,"Determine Tasks, Priorities and Goals",A lot of freedom,33.9,31,08/2020,14.3330,61.1227,https://www.onetonline.org/link/details/51-4041.00
+Occupations (%),Metal-Refining Furnace Operators and Tenders,"Determine Tasks, Priorities and Goals",A lot of freedom,25.63,22,08/2018,6.7524,62.1205,https://www.onetonline.org/link/details/51-4051.00
+Occupations (%),"Pourers and Casters, Metal","Determine Tasks, Priorities and Goals",A lot of freedom,28.93,22,08/2024,8.7222,63.4209,https://www.onetonline.org/link/details/51-4052.00
+Occupations (%),"Model Makers, Metal and Plastic","Determine Tasks, Priorities and Goals",A lot of freedom,14.22,19,08/2025,3.5005,43.1204,https://www.onetonline.org/link/details/51-4061.00
+Occupations (%),"Patternmakers, Metal and Plastic","Determine Tasks, Priorities and Goals",A lot of freedom,17.84,19,08/2026,7.1260,38.0623,https://www.onetonline.org/link/details/51-4062.00
+Occupations (%),Foundry Mold and Coremakers,"Determine Tasks, Priorities and Goals",A lot of freedom,25.48,21,08/2023,10.4493,50.0599,https://www.onetonline.org/link/details/51-4071.00
+Occupations (%),"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic","Determine Tasks, Priorities and Goals",A lot of freedom,30.9,32,07/2016,16.4773,50.3449,https://www.onetonline.org/link/details/51-4072.00
+Occupations (%),"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic","Determine Tasks, Priorities and Goals",A lot of freedom,10.18,16,08/2021,1.6457,43.4368,https://www.onetonline.org/link/details/51-4081.00
+Occupations (%),Tool and Die Makers,"Determine Tasks, Priorities and Goals",A lot of freedom,55.63,18,08/2021,26.3303,81.4737,https://www.onetonline.org/link/details/51-4111.00
+Occupations (%),"Welders, Cutters, Solderers, and Brazers","Determine Tasks, Priorities and Goals",A lot of freedom,18.17,43,08/2022,8.3911,34.9776,https://www.onetonline.org/link/details/51-4121.00
+Occupations (%),"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders","Determine Tasks, Priorities and Goals",A lot of freedom,24.26,26,08/2024,9.1077,50.5975,https://www.onetonline.org/link/details/51-4122.00
+Occupations (%),"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic","Determine Tasks, Priorities and Goals",A lot of freedom,22.36,24,07/2016,6.5749,54.1093,https://www.onetonline.org/link/details/51-4191.00
+Occupations (%),"Layout Workers, Metal and Plastic","Determine Tasks, Priorities and Goals",A lot of freedom,10.88,19,08/2018,2.2778,39.0075,https://www.onetonline.org/link/details/51-4192.00
+Occupations (%),"Plating Machine Setters, Operators, and Tenders, Metal and Plastic","Determine Tasks, Priorities and Goals",A lot of freedom,7.16,29,07/2016,2.5239,18.6656,https://www.onetonline.org/link/details/51-4193.00
+Occupations (%),Prepress Technicians and Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,40.23,31,07/2016,22.8766,60.4252,https://www.onetonline.org/link/details/51-5111.00
+Occupations (%),Printing Press Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,34.07,21,08/2020,16.7036,57.1095,https://www.onetonline.org/link/details/51-5112.00
+Occupations (%),Print Binding and Finishing Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,20.99,25,07/2015,5.2311,56.1203,https://www.onetonline.org/link/details/51-5113.00
+Occupations (%),Laundry and Dry-Cleaning Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,13.47,29,08/2026,4.8234,32.3566,https://www.onetonline.org/link/details/51-6011.00
+Occupations (%),Sewing Machine Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,18.63,36,07/2017,8.9000,34.9333,https://www.onetonline.org/link/details/51-6031.00
+Occupations (%),Shoe and Leather Workers and Repairers,"Determine Tasks, Priorities and Goals",A lot of freedom,74.52,17,08/2022,46.4403,90.7973,https://www.onetonline.org/link/details/51-6041.00
+Occupations (%),Shoe Machine Operators and Tenders,"Determine Tasks, Priorities and Goals",A lot of freedom,43.7,20,08/2024,24.5483,64.9280,https://www.onetonline.org/link/details/51-6042.00
+Occupations (%),"Sewers, Hand","Determine Tasks, Priorities and Goals",A lot of freedom,40.04,16,08/2024,18.3563,66.4726,https://www.onetonline.org/link/details/51-6051.00
+Occupations (%),Textile Bleaching and Dyeing Machine Operators and Tenders,"Determine Tasks, Priorities and Goals",A lot of freedom,9.32,15,08/2023,1.6479,38.6674,https://www.onetonline.org/link/details/51-6061.00
+Occupations (%),"Textile Cutting Machine Setters, Operators, and Tenders","Determine Tasks, Priorities and Goals",A lot of freedom,0.0,21,08/2019,,,https://www.onetonline.org/link/details/51-6062.00
+Occupations (%),"Textile Knitting and Weaving Machine Setters, Operators, and Tenders","Determine Tasks, Priorities and Goals",A lot of freedom,28.37,21,08/2023,15.8337,45.4674,https://www.onetonline.org/link/details/51-6063.00
+Occupations (%),"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders","Determine Tasks, Priorities and Goals",A lot of freedom,1.41,22,08/2019,0.3207,5.9687,https://www.onetonline.org/link/details/51-6064.00
+Occupations (%),"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers","Determine Tasks, Priorities and Goals",A lot of freedom,4.06,18,08/2019,0.3813,31.8552,https://www.onetonline.org/link/details/51-6091.00
+Occupations (%),Fabric and Apparel Patternmakers,"Determine Tasks, Priorities and Goals",A lot of freedom,44.16,19,07/2016,28.0952,61.5524,https://www.onetonline.org/link/details/51-6092.00
+Occupations (%),Upholsterers,"Determine Tasks, Priorities and Goals",A lot of freedom,31.66,18,07/2016,9.5307,67.0767,https://www.onetonline.org/link/details/51-6093.00
+Occupations (%),Cabinetmakers and Bench Carpenters,"Determine Tasks, Priorities and Goals",A lot of freedom,45.7,17,08/2026,16.9621,77.6149,https://www.onetonline.org/link/details/51-7011.00
+Occupations (%),Furniture Finishers,"Determine Tasks, Priorities and Goals",A lot of freedom,10.36,20,07/2017,2.3226,35.9933,https://www.onetonline.org/link/details/51-7021.00
+Occupations (%),"Model Makers, Wood","Determine Tasks, Priorities and Goals",A lot of freedom,36.03,16,08/2024,11.8453,70.2431,https://www.onetonline.org/link/details/51-7031.00
+Occupations (%),"Patternmakers, Wood","Determine Tasks, Priorities and Goals",A lot of freedom,34.82,24,08/2021,15.1441,61.5241,https://www.onetonline.org/link/details/51-7032.00
+Occupations (%),"Sawing Machine Setters, Operators, and Tenders, Wood","Determine Tasks, Priorities and Goals",A lot of freedom,36.76,19,07/2013,16.3000,63.4461,https://www.onetonline.org/link/details/51-7041.00
+Occupations (%),"Woodworking Machine Setters, Operators, and Tenders, Except Sawing","Determine Tasks, Priorities and Goals",A lot of freedom,29.1,31,07/2015,14.1328,50.5709,https://www.onetonline.org/link/details/51-7042.00
+Occupations (%),Nuclear Power Reactor Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,5.96,41,07/2014,1.3920,22.1356,https://www.onetonline.org/link/details/51-8011.00
+Occupations (%),Power Distributors and Dispatchers,"Determine Tasks, Priorities and Goals",A lot of freedom,44.75,18,08/2024,26.7042,64.2990,https://www.onetonline.org/link/details/51-8012.00
+Occupations (%),Power Plant Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,13.79,18,08/2024,2.3887,51.1201,https://www.onetonline.org/link/details/51-8013.00
+Occupations (%),Biomass Plant Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,28.81,46,08/2020,13.6022,50.9770,https://www.onetonline.org/link/details/51-8013.03
+Occupations (%),Hydroelectric Plant Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,28.21,32,08/2024,12.8314,51.1852,https://www.onetonline.org/link/details/51-8013.04
+Occupations (%),Stationary Engineers and Boiler Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,26.5,21,08/2023,13.2503,45.9720,https://www.onetonline.org/link/details/51-8021.00
+Occupations (%),Water and Wastewater Treatment Plant and System Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,12.5,24,08/2025,,,https://www.onetonline.org/link/details/51-8031.00
+Occupations (%),Chemical Plant and System Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,33.89,21,08/2026,16.9678,56.2518,https://www.onetonline.org/link/details/51-8091.00
+Occupations (%),Gas Plant Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,34.86,21,08/2023,14.8009,62.2412,https://www.onetonline.org/link/details/51-8092.00
+Occupations (%),"Petroleum Pump System Operators, Refinery Operators, and Gaugers","Determine Tasks, Priorities and Goals",A lot of freedom,43.19,26,08/2023,23.1000,65.8089,https://www.onetonline.org/link/details/51-8093.00
+Occupations (%),Biofuels Processing Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,37.45,23,07/2016,13.4022,69.8480,https://www.onetonline.org/link/details/51-8099.01
+Occupations (%),Chemical Equipment Operators and Tenders,"Determine Tasks, Priorities and Goals",A lot of freedom,22.68,13,08/2026,6.2303,56.4379,https://www.onetonline.org/link/details/51-9011.00
+Occupations (%),"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders","Determine Tasks, Priorities and Goals",A lot of freedom,25.0,12,08/2026,6.6058,61.1035,https://www.onetonline.org/link/details/51-9012.00
+Occupations (%),"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders","Determine Tasks, Priorities and Goals",A lot of freedom,52.3,16,08/2024,21.3872,81.5443,https://www.onetonline.org/link/details/51-9021.00
+Occupations (%),"Grinding and Polishing Workers, Hand","Determine Tasks, Priorities and Goals",A lot of freedom,1.07,18,08/2023,0.2693,4.1623,https://www.onetonline.org/link/details/51-9022.00
+Occupations (%),"Mixing and Blending Machine Setters, Operators, and Tenders","Determine Tasks, Priorities and Goals",A lot of freedom,31.62,18,08/2023,21.0074,44.5696,https://www.onetonline.org/link/details/51-9023.00
+Occupations (%),"Cutters and Trimmers, Hand","Determine Tasks, Priorities and Goals",A lot of freedom,38.83,15,08/2019,13.8893,71.4217,https://www.onetonline.org/link/details/51-9031.00
+Occupations (%),"Cutting and Slicing Machine Setters, Operators, and Tenders","Determine Tasks, Priorities and Goals",A lot of freedom,17.75,17,08/2026,5.7126,43.4712,https://www.onetonline.org/link/details/51-9032.00
+Occupations (%),"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders","Determine Tasks, Priorities and Goals",A lot of freedom,9.54,40,07/2016,2.9186,27.0057,https://www.onetonline.org/link/details/51-9041.00
+Occupations (%),"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders","Determine Tasks, Priorities and Goals",A lot of freedom,32.12,24,07/2015,11.4051,63.4931,https://www.onetonline.org/link/details/51-9051.00
+Occupations (%),"Inspectors, Testers, Sorters, Samplers, and Weighers","Determine Tasks, Priorities and Goals",A lot of freedom,41.88,21,08/2020,24.2244,61.8888,https://www.onetonline.org/link/details/51-9061.00
+Occupations (%),Jewelers and Precious Stone and Metal Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,70.94,18,08/2025,34.4239,91.9056,https://www.onetonline.org/link/details/51-9071.00
+Occupations (%),Dental Laboratory Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,56.49,22,08/2022,40.2075,71.4837,https://www.onetonline.org/link/details/51-9081.00
+Occupations (%),Medical Appliance Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,13.35,15,08/2026,2.9429,43.9248,https://www.onetonline.org/link/details/51-9082.00
+Occupations (%),Ophthalmic Laboratory Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,61.7,27,07/2015,32.7383,84.2105,https://www.onetonline.org/link/details/51-9083.00
+Occupations (%),Packaging and Filling Machine Operators and Tenders,"Determine Tasks, Priorities and Goals",A lot of freedom,25.45,29,07/2017,7.8615,57.7242,https://www.onetonline.org/link/details/51-9111.00
+Occupations (%),"Painting, Coating, and Decorating Workers","Determine Tasks, Priorities and Goals",A lot of freedom,33.57,19,08/2019,12.1586,64.8413,https://www.onetonline.org/link/details/51-9123.00
+Occupations (%),"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders","Determine Tasks, Priorities and Goals",A lot of freedom,9.57,37,08/2022,2.7030,28.7127,https://www.onetonline.org/link/details/51-9124.00
+Occupations (%),Semiconductor Processing Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,42.85,14,08/2026,30.3123,56.3859,https://www.onetonline.org/link/details/51-9141.00
+Occupations (%),Photographic Process Workers and Processing Machine Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,18.06,19,07/2017,5.7999,44.1066,https://www.onetonline.org/link/details/51-9151.00
+Occupations (%),Computer Numerically Controlled Tool Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,35.71,32,08/2023,20.4756,54.5166,https://www.onetonline.org/link/details/51-9161.00
+Occupations (%),Computer Numerically Controlled Tool Programmers,"Determine Tasks, Priorities and Goals",A lot of freedom,50.95,24,08/2025,33.1150,68.5455,https://www.onetonline.org/link/details/51-9162.00
+Occupations (%),Adhesive Bonding Machine Operators and Tenders,"Determine Tasks, Priorities and Goals",A lot of freedom,14.01,22,07/2015,3.8514,39.8621,https://www.onetonline.org/link/details/51-9191.00
+Occupations (%),"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders","Determine Tasks, Priorities and Goals",A lot of freedom,30.53,17,07/2017,6.9681,72.0533,https://www.onetonline.org/link/details/51-9192.00
+Occupations (%),Cooling and Freezing Equipment Operators and Tenders,"Determine Tasks, Priorities and Goals",A lot of freedom,16.57,20,07/2017,2.3915,61.6969,https://www.onetonline.org/link/details/51-9193.00
+Occupations (%),Etchers and Engravers,"Determine Tasks, Priorities and Goals",A lot of freedom,50.72,23,07/2017,27.3810,73.7475,https://www.onetonline.org/link/details/51-9194.00
+Occupations (%),"Stone Cutters and Carvers, Manufacturing","Determine Tasks, Priorities and Goals",A lot of freedom,30.93,32,07/2015,12.0528,59.4089,https://www.onetonline.org/link/details/51-9195.03
+Occupations (%),"Glass Blowers, Molders, Benders, and Finishers","Determine Tasks, Priorities and Goals",A lot of freedom,47.83,23,08/2026,,,https://www.onetonline.org/link/details/51-9195.04
+Occupations (%),"Potters, Manufacturing","Determine Tasks, Priorities and Goals",A lot of freedom,79.62,17,08/2020,53.3267,93.0388,https://www.onetonline.org/link/details/51-9195.05
+Occupations (%),"Paper Goods Machine Setters, Operators, and Tenders","Determine Tasks, Priorities and Goals",A lot of freedom,1.9,27,08/2018,0.5636,6.1916,https://www.onetonline.org/link/details/51-9196.00
+Occupations (%),Tire Builders,"Determine Tasks, Priorities and Goals",A lot of freedom,21.86,17,08/2020,4.3534,63.2361,https://www.onetonline.org/link/details/51-9197.00
+Occupations (%),Helpers--Production Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,39.71,21,08/2026,14.3704,72.1055,https://www.onetonline.org/link/details/51-9198.00
+Occupations (%),Aircraft Cargo Handling Supervisors,"Determine Tasks, Priorities and Goals",A lot of freedom,62.19,18,07/2016,31.4481,85.5059,https://www.onetonline.org/link/details/53-1041.00
+Occupations (%),Recycling Coordinators,"Determine Tasks, Priorities and Goals",A lot of freedom,73.58,19,07/2014,45.8842,90.1443,https://www.onetonline.org/link/details/53-1042.01
+Occupations (%),First-Line Supervisors of Material-Moving Machine and Vehicle Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,67.49,17,08/2023,29.3629,91.2006,https://www.onetonline.org/link/details/53-1043.00
+Occupations (%),First-Line Supervisors of Passenger Attendants,"Determine Tasks, Priorities and Goals",A lot of freedom,21.31,15,08/2026,6.6379,50.7867,https://www.onetonline.org/link/details/53-1044.00
+Occupations (%),"Airline Pilots, Copilots, and Flight Engineers","Determine Tasks, Priorities and Goals",A lot of freedom,28.91,30,08/2021,11.1259,56.9201,https://www.onetonline.org/link/details/53-2011.00
+Occupations (%),Air Traffic Controllers,"Determine Tasks, Priorities and Goals",A lot of freedom,48.2,54,07/2014,31.1629,65.6616,https://www.onetonline.org/link/details/53-2021.00
+Occupations (%),Airfield Operations Specialists,"Determine Tasks, Priorities and Goals",A lot of freedom,76.06,25,08/2021,49.2431,91.2334,https://www.onetonline.org/link/details/53-2022.00
+Occupations (%),Flight Attendants,"Determine Tasks, Priorities and Goals",A lot of freedom,32.21,23,08/2021,17.7631,51.0935,https://www.onetonline.org/link/details/53-2031.00
+Occupations (%),"Ambulance Drivers and Attendants, Except Emergency Medical Technicians","Determine Tasks, Priorities and Goals",A lot of freedom,20.13,23,08/2026,8.0685,41.9781,https://www.onetonline.org/link/details/53-3011.00
+Occupations (%),Driver/Sales Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,28.75,15,08/2020,12.7211,52.7659,https://www.onetonline.org/link/details/53-3031.00
+Occupations (%),Heavy and Tractor-Trailer Truck Drivers,"Determine Tasks, Priorities and Goals",A lot of freedom,43.12,41,08/2022,24.2779,64.1954,https://www.onetonline.org/link/details/53-3032.00
+Occupations (%),Light Truck Drivers,"Determine Tasks, Priorities and Goals",A lot of freedom,21.04,29,08/2023,10.7088,37.1740,https://www.onetonline.org/link/details/53-3033.00
+Occupations (%),"Bus Drivers, School","Determine Tasks, Priorities and Goals",A lot of freedom,29.62,32,08/2026,12.6169,55.0881,https://www.onetonline.org/link/details/53-3051.00
+Occupations (%),"Bus Drivers, Transit and Intercity","Determine Tasks, Priorities and Goals",A lot of freedom,16.94,34,08/2018,5.8739,39.9934,https://www.onetonline.org/link/details/53-3052.00
+Occupations (%),Shuttle Drivers and Chauffeurs,"Determine Tasks, Priorities and Goals",A lot of freedom,28.61,22,08/2025,12.7104,52.4370,https://www.onetonline.org/link/details/53-3053.00
+Occupations (%),Locomotive Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,32.24,20,08/2026,15.5138,55.2170,https://www.onetonline.org/link/details/53-4011.00
+Occupations (%),"Rail Yard Engineers, Dinkey Operators, and Hostlers","Determine Tasks, Priorities and Goals",A lot of freedom,20.04,29,08/2021,7.9025,42.2697,https://www.onetonline.org/link/details/53-4013.00
+Occupations (%),"Railroad Brake, Signal, and Switch Operators and Locomotive Firers","Determine Tasks, Priorities and Goals",A lot of freedom,14.42,17,08/2026,3.2161,46.0663,https://www.onetonline.org/link/details/53-4022.00
+Occupations (%),Subway and Streetcar Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,13.52,29,08/2021,4.3039,35.2030,https://www.onetonline.org/link/details/53-4041.00
+Occupations (%),Sailors and Marine Oilers,"Determine Tasks, Priorities and Goals",A lot of freedom,15.39,15,08/2026,5.8065,34.9202,https://www.onetonline.org/link/details/53-5011.00
+Occupations (%),"Captains, Mates, and Pilots of Water Vessels","Determine Tasks, Priorities and Goals",A lot of freedom,56.32,83,08/2022,39.8370,71.5093,https://www.onetonline.org/link/details/53-5021.00
+Occupations (%),Motorboat Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,57.9,17,08/2023,24.2987,85.4965,https://www.onetonline.org/link/details/53-5022.00
+Occupations (%),Ship Engineers,"Determine Tasks, Priorities and Goals",A lot of freedom,32.6,15,08/2024,10.1807,67.3658,https://www.onetonline.org/link/details/53-5031.00
+Occupations (%),Bridge and Lock Tenders,"Determine Tasks, Priorities and Goals",A lot of freedom,30.0,20,08/2020,,,https://www.onetonline.org/link/details/53-6011.00
+Occupations (%),Parking Attendants,"Determine Tasks, Priorities and Goals",A lot of freedom,5.74,23,07/2015,1.2538,22.5820,https://www.onetonline.org/link/details/53-6021.00
+Occupations (%),Automotive and Watercraft Service Attendants,"Determine Tasks, Priorities and Goals",A lot of freedom,21.17,29,07/2016,9.3860,41.0576,https://www.onetonline.org/link/details/53-6031.00
+Occupations (%),Aircraft Service Attendants,"Determine Tasks, Priorities and Goals",A lot of freedom,9.75,14,08/2026,1.2348,48.2984,https://www.onetonline.org/link/details/53-6032.00
+Occupations (%),Traffic Technicians,"Determine Tasks, Priorities and Goals",A lot of freedom,43.06,12,08/2026,17.3844,73.1090,https://www.onetonline.org/link/details/53-6041.00
+Occupations (%),Aviation Inspectors,"Determine Tasks, Priorities and Goals",A lot of freedom,57.89,16,08/2021,43.6213,70.9442,https://www.onetonline.org/link/details/53-6051.01
+Occupations (%),Crane and Tower Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,20.64,12,08/2026,3.8095,63.0595,https://www.onetonline.org/link/details/53-7021.00
+Occupations (%),Dredge Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,15.48,21,06/2008,5.1089,38.4037,https://www.onetonline.org/link/details/53-7031.00
+Occupations (%),Hoist and Winch Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,15.9,13,08/2026,3.1307,52.5130,https://www.onetonline.org/link/details/53-7041.00
+Occupations (%),Industrial Truck and Tractor Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,49.03,17,08/2021,24.3963,74.1417,https://www.onetonline.org/link/details/53-7051.00
+Occupations (%),Cleaners of Vehicles and Equipment,"Determine Tasks, Priorities and Goals",A lot of freedom,19.67,16,08/2022,4.2722,57.3306,https://www.onetonline.org/link/details/53-7061.00
+Occupations (%),"Laborers and Freight, Stock, and Material Movers, Hand","Determine Tasks, Priorities and Goals",A lot of freedom,51.82,26,08/2024,34.5596,68.6623,https://www.onetonline.org/link/details/53-7062.00
+Occupations (%),Recycling and Reclamation Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,31.38,29,07/2012,19.1494,46.8802,https://www.onetonline.org/link/details/53-7062.04
+Occupations (%),Machine Feeders and Offbearers,"Determine Tasks, Priorities and Goals",A lot of freedom,9.52,39,07/2016,2.9988,26.3833,https://www.onetonline.org/link/details/53-7063.00
+Occupations (%),"Packers and Packagers, Hand","Determine Tasks, Priorities and Goals",A lot of freedom,11.72,22,08/2020,3.1756,34.9479,https://www.onetonline.org/link/details/53-7064.00
+Occupations (%),Stockers and Order Fillers,"Determine Tasks, Priorities and Goals",A lot of freedom,29.68,31,08/2026,19.1740,42.8968,https://www.onetonline.org/link/details/53-7065.00
+Occupations (%),Gas Compressor and Gas Pumping Station Operators,"Determine Tasks, Priorities and Goals",A lot of freedom,44.17,17,07/2017,22.4073,68.4263,https://www.onetonline.org/link/details/53-7071.00
+Occupations (%),"Pump Operators, Except Wellhead Pumpers","Determine Tasks, Priorities and Goals",A lot of freedom,37.36,29,08/2021,15.2142,66.4612,https://www.onetonline.org/link/details/53-7072.00
+Occupations (%),Wellhead Pumpers,"Determine Tasks, Priorities and Goals",A lot of freedom,59.08,19,08/2019,38.0342,77.2529,https://www.onetonline.org/link/details/53-7073.00
+Occupations (%),Refuse and Recyclable Material Collectors,"Determine Tasks, Priorities and Goals",A lot of freedom,38.65,19,08/2023,14.4309,70.1796,https://www.onetonline.org/link/details/53-7081.00
+Occupations (%),"Tank Car, Truck, and Ship Loaders","Determine Tasks, Priorities and Goals",A lot of freedom,26.97,31,08/2019,15.1412,43.3322,https://www.onetonline.org/link/details/53-7121.00
+Work context,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive","Determine Tasks, Priorities and Goals",A lot of freedom,60.07,53,08/2019,37.4282,79.1008,https://www.onetonline.org/link/details/43-6014.00
+Work context,Executive Secretaries and Executive Administrative Assistants,"Determine Tasks, Priorities and Goals",A lot of freedom,73.2,45,07/2017,53.8368,86.4799,https://www.onetonline.org/link/details/43-6011.00
+Work context,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Telephone Conversations,Every day,93.07,54,08/2019,75.1457,98.3533,https://www.onetonline.org/link/details/43-6014.00
+Work context,Executive Secretaries and Executive Administrative Assistants,Telephone Conversations,Every day,99.12,45,07/2017,95.8340,99.8201,https://www.onetonline.org/link/details/43-6011.00
+Work context,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Contact With Others,Constant contact with others,87.31,54,08/2019,60.4676,96.8682,https://www.onetonline.org/link/details/43-6014.00
+Work context,Executive Secretaries and Executive Administrative Assistants,Contact With Others,Constant contact with others,80.41,45,07/2017,61.0992,91.4737,https://www.onetonline.org/link/details/43-6011.00
+Work context,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive","Dealing With Unpleasant, Angry, or Discourteous People",Every day,16.61,54,08/2019,4.6386,44.9069,https://www.onetonline.org/link/details/43-6014.00
+Work context,Executive Secretaries and Executive Administrative Assistants,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,4.62,45,07/2017,1.3027,15.1053,https://www.onetonline.org/link/details/43-6011.00
+Work context,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Conflict Situations,Every day,9.19,53,08/2019,2.3885,29.5013,https://www.onetonline.org/link/details/43-6014.00
+Work context,Executive Secretaries and Executive Administrative Assistants,Conflict Situations,Every day,2.95,45,07/2017,0.4259,17.7706,https://www.onetonline.org/link/details/43-6011.00
+Work context,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",E-Mail,Every day,92.91,53,08/2019,74.5353,98.3217,https://www.onetonline.org/link/details/43-6014.00
+Work context,Executive Secretaries and Executive Administrative Assistants,E-Mail,Every day,97.26,45,07/2017,83.9699,99.5862,https://www.onetonline.org/link/details/43-6011.00
+Response distribution (%),"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive","Determine Tasks, Priorities and Goals",No freedom,5.56,53,08/2019,0.9108,27.3483,https://www.onetonline.org/link/details/43-6014.00
+Response distribution (%),"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive","Determine Tasks, Priorities and Goals",Very little freedom,0.0,53,08/2019,,,https://www.onetonline.org/link/details/43-6014.00
+Response distribution (%),"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive","Determine Tasks, Priorities and Goals",Limited freedom,15.1,53,08/2019,4.7399,38.8477,https://www.onetonline.org/link/details/43-6014.00
+Response distribution (%),"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive","Determine Tasks, Priorities and Goals",Some freedom,19.28,53,08/2019,9.4983,35.2014,https://www.onetonline.org/link/details/43-6014.00
+Response distribution (%),"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive","Determine Tasks, Priorities and Goals",A lot of freedom,60.07,53,08/2019,37.4282,79.1008,https://www.onetonline.org/link/details/43-6014.00
+Importance (1 to 5),"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive","Answer telephones and give information to callers, take messages, or transfer calls to appropriate individuals.",Incumbent,4.33,152,08/2019,,,https://www.onetonline.org/link/details/43-6014.00
+Importance (1 to 5),"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Greet visitors or callers and handle their inquiries or direct them to the appropriate persons according to their needs.,Incumbent,4.32,150,08/2019,,,https://www.onetonline.org/link/details/43-6014.00
+Importance (1 to 5),"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive","Create, maintain, and enter information into databases.",Incumbent,4.22,155,08/2019,,,https://www.onetonline.org/link/details/43-6014.00
+Importance (1 to 5),"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive","Use computers for various applications, such as database management or word processing.",Incumbent,4.22,164,08/2019,,,https://www.onetonline.org/link/details/43-6014.00
+BLS,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Employment,,"1,889,800",,2025,,,https://www.onetonline.org/link/summary/43-6014.00
+BLS,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Annual openings,,"163,900",,2025-35,,,https://www.onetonline.org/link/summary/43-6014.00
+BLS,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Annual median,,"$47,540",,2025,,,https://www.onetonline.org/link/summary/43-6014.00
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Georgia,25th,"$32,130",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=GA
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Georgia,Median,"$41,600",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=GA
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Georgia,75th,"$52,090",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=GA
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Texas,25th,"$36,030",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=TX
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Texas,Median,"$45,140",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=TX
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Texas,75th,"$53,540",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=TX
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",North Carolina,25th,"$38,100",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=NC
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",North Carolina,Median,"$45,790",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=NC
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",North Carolina,75th,"$51,870",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=NC
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Florida,25th,"$37,840",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=FL
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Florida,Median,"$45,900",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=FL
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Florida,75th,"$53,340",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=FL
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Ohio,25th,"$38,170",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=OH
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Ohio,Median,"$46,230",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=OH
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Ohio,75th,"$53,710",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=OH
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Pennsylvania,25th,"$37,980",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=PA
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Pennsylvania,Median,"$46,270",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=PA
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Pennsylvania,75th,"$53,090",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=PA
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Arizona,25th,"$40,510",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=AZ
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Arizona,Median,"$47,940",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=AZ
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Arizona,75th,"$55,860",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=AZ
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Illinois,25th,"$39,050",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=IL
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Illinois,Median,"$48,310",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=IL
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Illinois,75th,"$61,180",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=IL
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Colorado,25th,"$42,840",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=CO
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Colorado,Median,"$48,690",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=CO
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Colorado,75th,"$58,170",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=CO
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",New York,25th,"$43,920",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=NY
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",New York,Median,"$49,600",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=NY
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",New York,75th,"$59,100",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=NY
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",California,25th,"$46,390",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=CA
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",California,Median,"$55,400",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=CA
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",California,75th,"$65,400",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=CA
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Washington,25th,"$48,840",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=WA
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Washington,Median,"$57,330",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=WA
+Annual pay,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Washington,75th,"$64,620",,2025,,,https://www.onetonline.org/link/localwages/43-6014.00?st=WA
