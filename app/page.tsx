@@ -21,7 +21,7 @@ export default function Home() {
       <div className="bva-disclosure container"><span>Philippines-based talent. Your priorities.</span><p>Powered by Stealth Agents. Contact requests go directly to its staffing team.</p></div>
     </section>
     <section className="bva-section container" id="services">
-      <div className="bva-section-head"><h2>Good support starts<br/>with the <span className="bva-inline-photo"><img src="/photos/calendar.webp" alt="A working calendar" width="160" height="90" loading="lazy"/></span> right role.</h2><div><p>From the first meeting to the last follow-up, give recurring work a clear owner and a reliable rhythm.</p><a className="bva-link" href="/services">Explore all services ↗</a></div></div>
+      <div className="bva-section-head"><h2>Good support starts<br/>with the <span className="bva-inline-photo"><img src="/section-images/M-HANDOFF-004.webp" alt="Colleagues reviewing a project together" width="160" height="90" loading="lazy"/></span> right role.</h2><div><p>From the first meeting to the last follow-up, give recurring work a clear owner and a reliable rhythm.</p><a className="bva-link" href="/services">Explore all services ↗</a></div></div>
       <div className="bva-service-accordion">{fleetServices.slice(0,4).map(s=><a href={`/services/${s.slug}`} className="bva-service-slice" key={s.slug}><img src={s.heroImage} alt={s.heroAlt} width="900" height="600" loading="lazy"/><div><h3>{s.name}</h3><p>{s.desc}</p><span>Explore service ↗</span></div></a>)}</div>
       <div className="bva-service-links">{fleetServices.slice(4).map(s=><a href={`/services/${s.slug}`} key={s.slug}>{s.name}<span aria-hidden="true">↗</span></a>)}</div>
     </section>
