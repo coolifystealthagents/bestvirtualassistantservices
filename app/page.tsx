@@ -5,6 +5,8 @@ import { fleetServices } from './fleet-data';
 import { allBlogPosts } from './content-library';
 import { TestimonialsRail } from './booking-components';
 import { HomeMotion } from './redesign-motion';
+import TeamFilm from "./TeamFilm";
+
 
 export const metadata: Metadata = { title: 'Virtual Assistant Service Comparison Guide', alternates: { canonical: '/' } };
 export default function Home() {
@@ -31,5 +33,6 @@ export default function Home() {
     <section className="bva-section container"><div className="bva-section-head"><h2>A little reading.<br/>A better first handoff.</h2><a className="bva-link" href="/blog">Visit the Blog ↗</a></div><div className="bva-blog-grid">{allBlogPosts.slice(0,3).map(post=><a className="bva-blog-card" href={`/blog/${post.slug}`} key={post.slug}><div className="bva-thumb"><img src={post.featuredImage} alt={post.title} width="1200" height="675" loading="lazy"/></div><span>{post.minutes} min read</span><h3>{post.title}</h3><p>{post.excerpt}</p><b>Read the guide ↗</b></a>)}</div></section>
     <section className="bva-section container bva-faq"><h2>A few things<br/>worth asking.</h2><div>{faqs.map(f=><details key={f.q}><summary>{f.q}<span aria-hidden="true">+</span></summary><p>{f.a}</p></details>)}</div></section>
     <CTA/>
-  </main><Footer/></>;
+  <TeamFilm page="home" />
+</main><Footer/></>;
 }
