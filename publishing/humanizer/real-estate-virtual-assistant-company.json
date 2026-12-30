@@ -4,7 +4,7 @@
   "before_path": "publishing/humanizer/real-estate-virtual-assistant-company.before.md",
   "before_sha256": "cb0d8bbd066a66a60f156b5980eb239710edf13855982b36fc9bc545cd93e00e",
   "audit_path": "publishing/humanizer/real-estate-virtual-assistant-company.audit.md",
-  "final_sha256": "f4413750213668a132b3747e01cc01e45c24b8640d996ebb355e84267166ffd8",
+  "final_sha256": "11d659a5ad049e1b1efaf5d5016afe52e56f37bb3ae806f71666438ad24318c1",
   "passes": [
     "humanize",
     "audit",
@@ -12,7 +12,7 @@
   ],
   "reviewed_sections": [
     "Real Estate Virtual Assistant Company",
-    "Introduction to Real Estate Virtual Assistants",
+    "Introduction to the Real Estate Virtual Assistant Company",
     "Services Offered by Real Estate Virtual Assistant Companies",
     "Benefits of Using Managed VA Services in Real Estate",
     "Case Study: Real Estate Virtual Assistant Services in Houston, TX",

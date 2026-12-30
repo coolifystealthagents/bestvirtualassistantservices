@@ -4,6 +4,41 @@
   "posts": [
     {
       "type": "blog",
+      "slug": "real-estate-virtual-assistant-company",
+      "title": "Real Estate Virtual Assistant Company",
+      "path": "content/blog/real-estate-virtual-assistant-company.mdx",
+      "featuredImage": "/blog/images/real-estate-virtual-assistant-company.webp"
+    },
+    {
+      "type": "blog",
+      "slug": "virtual-assistant-services-for-small-business",
+      "title": "Virtual Assistant Services for Small Business",
+      "path": "content/blog/virtual-assistant-services-for-small-business.mdx",
+      "featuredImage": "/blog/images/virtual-assistant-services-for-small-business.webp"
+    },
+    {
+      "type": "blog",
+      "slug": "tasks-for-virtual-assistant",
+      "title": "Tasks for Virtual Assistant",
+      "path": "content/blog/tasks-for-virtual-assistant.mdx",
+      "featuredImage": "/blog/images/tasks-for-virtual-assistant.webp"
+    },
+    {
+      "type": "blog",
+      "slug": "virtual-assistant-pricing",
+      "title": "virtual assistant pricing",
+      "path": "content/blog/virtual-assistant-pricing.mdx",
+      "featuredImage": "/blog/images/virtual-assistant-pricing.webp"
+    },
+    {
+      "type": "blog",
+      "slug": "executive-assistant-services",
+      "title": "Executive Assistant Services",
+      "path": "content/blog/executive-assistant-services.mdx",
+      "featuredImage": "/blog/images/executive-assistant-services.webp"
+    },
+    {
+      "type": "blog",
       "slug": "virtual-assistant-company",
       "title": "Virtual Assistant Company",
       "path": "content/blog/virtual-assistant-company.mdx",
