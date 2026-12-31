@@ -4,6 +4,13 @@
   "posts": [
     {
       "type": "blog",
+      "slug": "hire-a-virtual-assistant-philippines",
+      "title": "Hire a Virtual Assistant in the Philippines",
+      "path": "content/blog/hire-a-virtual-assistant-philippines.mdx",
+      "featuredImage": "/blog/images/hire-a-virtual-assistant-philippines.webp"
+    },
+    {
+      "type": "blog",
       "slug": "real-estate-virtual-assistant-company",
       "title": "Real Estate Virtual Assistant Company",
       "path": "content/blog/real-estate-virtual-assistant-company.mdx",

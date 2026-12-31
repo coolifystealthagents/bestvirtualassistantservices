@@ -4,7 +4,7 @@
   "before_path": "publishing/humanizer/hire-a-virtual-assistant-philippines.before.md",
   "before_sha256": "f59cda29f25f3b52a6452c4bfc26b1d3565180a9494d94c37c8b783a7200a83c",
   "audit_path": "publishing/humanizer/hire-a-virtual-assistant-philippines.audit.md",
-  "final_sha256": "99f39d601fe79c67255a2556eaac61e0de9125c5278b28772ba750feb72a5709",
+  "final_sha256": "2a7998e99aec326155eaa9f596f3e63499141a8ce8b8edee57f7b91a53e010a5",
   "passes": [
     "humanize",
     "audit",
@@ -12,7 +12,7 @@
   ],
   "reviewed_sections": [
     "Hire a Virtual Assistant in the Philippines",
-    "Introduction to Virtual Assistants in the Philippines",
+    "How to Hire a Virtual Assistant in the Philippines: An Introduction",
     "Why the Philippines is a common choice",
     "Benefits of Hiring Filipino Virtual Assistants",
     "Strong English skills",
